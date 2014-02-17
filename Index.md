@@ -60,17 +60,17 @@ Conversion from HTML to MD with the help of this tool: [Fuck Yeah Markdown][17]
    [2]: http://en.wikipedia.org/wiki/UPnP
    [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Introduction
    [4]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Networking
-   [5]: https://dl.dropboxusercontent.com/installation.html
-   [6]: https://dl.dropboxusercontent.com/general_configuration.html
-   [7]: https://dl.dropboxusercontent.com/navigation_share.html
-   [8]: https://dl.dropboxusercontent.com/transcoding.html
+   [5]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Installation
+   [6]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/general_configuration
+   [7]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/navigation_share
+   [8]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/transcoding
    [9]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Applications
-   [10]: https://dl.dropboxusercontent.com/videolan.html
-   [11]: https://dl.dropboxusercontent.com/avisynth.html
-   [12]: https://dl.dropboxusercontent.com/coreavc.html
-   [13]: https://dl.dropboxusercontent.com/plugins.html
+   [10]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/videolan
+   [11]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/avisynth
+   [12]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/coreavc
+   [13]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/plugins
    [14]: http://www.universalmediaserver.com/faq/
-   [15]: https://dl.dropboxusercontent.com/links.html
+   [15]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/links
    [16]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/btn_donateCC_LG.gif
    [17]: http://fuckyeahmarkdown.com/
    [18]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki
