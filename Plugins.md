@@ -18,14 +18,13 @@ Below is a list of popular plugins for UMS.
 
 * * *
 
-  * Next: [Useful Links][3] or [FAQ (External)][4]
-  * Previous: [CoreAVC][5]
-  * Top: [Help][6]
+  * Next: [Useful Links][3]
+  * Previous: [CoreAVC][4]
+  * Top: [Help][5]
 
    [1]: http://ps3mediaserver.org/forum/viewtopic.php?f=4&amp;t=721&amp;p=12810#p12810
    [2]: http://ps3mediaserver.org/forum/viewtopic.php?f=12&amp;t=6117
    [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/links
-   [4]: http://www.ps3mediaserver.org/forum/viewtopic.php?f=6&amp;t=3507
-   [5]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/coreavc
-   [6]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/index
+   [4]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/coreavc
+   [5]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/index
   
