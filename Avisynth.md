@@ -65,7 +65,7 @@ After installing and configuring AviSynth, ffdshow and Haali media splitter you 
    [7]: http://www.cccp-project.net/ (CCCP Codec Pack)
    [8]: http://www.cccp-project.net/download.php?type=cccp (Download CCCP Codec Pack)
    [9]: http://www.cccp-project.net/wiki/index.php?title=FAQ (CCCP Codec Pack FAQ)
-   [10]: https://dl.dropboxusercontent.com/images/pms-engines2.jpg (pms-engines2)
+   [10]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/pms-engines2.jpg (pms-engines2)
    [11]: https://dl.dropboxusercontent.com/coreavc.html
    [12]: https://dl.dropboxusercontent.com/videolan.html
    [13]: https://dl.dropboxusercontent.com/index.html
