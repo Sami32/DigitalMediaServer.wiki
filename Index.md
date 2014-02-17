@@ -22,7 +22,7 @@ Universal Media Server (UMS) is a [DLNA][1] compliant [UPnP][2] Media Server. Or
 
 If you like this program, you can donate here. Thank you for your support!
 
-![btn_donateCC_LG.gif][16]
+[![btn_donateCC_LG.gif][16]][19]
 
 ## Current features
 
@@ -74,3 +74,4 @@ Conversion from HTML to MD with the help of this tool: [Fuck Yeah Markdown][17]
    [16]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/btn_donateCC_LG.gif
    [17]: http://fuckyeahmarkdown.com/
    [18]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki
+   [19]: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=86EZ3CGNMZB5G
