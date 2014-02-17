@@ -61,16 +61,16 @@ Conversion from HTML to MD with the help of this tool: [Fuck Yeah Markdown][17]
    [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Introduction
    [4]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Networking
    [5]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Installation
-   [6]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/general_configuration
-   [7]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/navigation_share
-   [8]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/transcoding
+   [6]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/General_Configuration
+   [7]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Navigation_Share
+   [8]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Tanscoding
    [9]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Applications
-   [10]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/videolan
-   [11]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/avisynth
-   [12]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/coreavc
-   [13]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/plugins
+   [10]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/VideoLAN
+   [11]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/AviSynth
+   [12]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/CoreAVC
+   [13]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Plugins
    [14]: http://www.universalmediaserver.com/faq/
-   [15]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/links
+   [15]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Links
    [16]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/btn_donateCC_LG.gif
    [17]: http://fuckyeahmarkdown.com/
    [18]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki
