@@ -1,0 +1,76 @@
+# Universal Media Server Help
+
+Universal Media Server (UMS) is a [DLNA][1] compliant [UPnP][2] Media Server. Originally written to support the PlayStation 3, it has been expanded to support a range of other media renderers, including Xbox 360 and various Samsung and Sony televisions. Written in Java, it streams or transcodes many different media formats with minimum configuration from many platforms. It is supported by the MPlayer and FFmpeg packages.
+
+## Contents
+
+  * [Introduction][3]
+  * [Networking and technical basics][4]
+  * [Installation and basic configuration][5]
+  * [General configuration][6]
+  * [Navigation / Share settings][7]
+  * [Transcoding settings][8]
+  * [External applications][9]
+    * [VLC media player][10]
+    * [AviSynth][11]
+    * [CoreAVC][12]
+  * [Plugins][13]
+  * [Frequently Asked Questions (FAQ)][14]
+  * [Useful links][15]
+
+## Development
+
+If you like this program, you can donate here. Thank you for your support!
+
+![btn_donateCC_LG.gif][16]
+
+## Current features
+
+  * Ready to launch and play. No codec packs to install. No folder configuration and pre-parsing or this kind of annoying thing. All your folders are directly browsed by the PS3, there's an automatic refresh also.
+  * Real-time video transcoding of MKV/FLV/OGM/AVI, etc.
+  * Direct streaming of DTS / DTS-HD core to the receiver
+  * Remux H.264/MPEG-2 video and all audio tracks to AC-3/DTS/LPCM in real time with tsMuxeR when H.264 is PS3/Level4.1 compliant
+  * Full seeking support when transcoding
+  * DVD ISOs images / VIDEO_TS Folder transcoder
+  * OGG/FLAC/MPC/APE audio transcoding
+  * Thumbnail generation for Videos
+  * You can choose with a virtual folder system your audio/subtitle language on the PS3!
+  * Simple streaming of formats PS3 natively supports: MP3/JPG/PNG/GIF/TIFF, all kind of videos (AVI, MP4, TS, M2TS, MPEG)
+  * Display RAW camera thumbnails (Canon / Nikon, etc.)
+  * ZIP/RAR files as browsable folders
+  * Support for pictures based feeds, such as Flickr and Picasaweb
+  * Internet TV / Web Radio support with VLC, MEncoder or MPlayer
+  * Podcasts audio/ Video feeds support
+  * Basic Xbox360 support
+  * FLAC 96kHz/24bits/5.1 support
+  * Windows Only: DVR-MS remuxer and AviSynth alternative transcoder support
+
+## Credits
+
+These instructions would not exist without the invaluable efforts of Otmanix and meskibob on the forums.
+
+Conversion from HTML to MD with the help of this tool: [Fuck Yeah Markdown][17]
+
+* * *
+
+  * Next: [Introduction][3]
+  * Home: [Home][18]
+
+   [1]: http://en.wikipedia.org/wiki/Digital_Living_Network_Alliance
+   [2]: http://en.wikipedia.org/wiki/UPnP
+   [3]: https://dl.dropboxusercontent.com/introduction.html
+   [4]: https://dl.dropboxusercontent.com/networking.html
+   [5]: https://dl.dropboxusercontent.com/installation.html
+   [6]: https://dl.dropboxusercontent.com/general_configuration.html
+   [7]: https://dl.dropboxusercontent.com/navigation_share.html
+   [8]: https://dl.dropboxusercontent.com/transcoding.html
+   [9]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Applications
+   [10]: https://dl.dropboxusercontent.com/videolan.html
+   [11]: https://dl.dropboxusercontent.com/avisynth.html
+   [12]: https://dl.dropboxusercontent.com/coreavc.html
+   [13]: https://dl.dropboxusercontent.com/plugins.html
+   [14]: http://www.universalmediaserver.com/faq/
+   [15]: https://dl.dropboxusercontent.com/links.html
+   [16]: https://dl.dropboxusercontent.com/images/btn_donateCC_LG.gif
+   [17]: http://fuckyeahmarkdown.com/
+   [18]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki
