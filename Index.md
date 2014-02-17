@@ -71,6 +71,6 @@ Conversion from HTML to MD with the help of this tool: [Fuck Yeah Markdown][17]
    [13]: https://dl.dropboxusercontent.com/plugins.html
    [14]: http://www.universalmediaserver.com/faq/
    [15]: https://dl.dropboxusercontent.com/links.html
-   [16]: https://dl.dropboxusercontent.com/images/btn_donateCC_LG.gif
+   [16]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/btn_donateCC_LG.gif
    [17]: http://fuckyeahmarkdown.com/
    [18]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki
