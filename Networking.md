@@ -60,7 +60,7 @@ Windows only discovers UPnP devices in your home network when [SSDP][28] service
    [1]: http://en.wikipedia.org/wiki/Adsl
    [2]: http://en.wikipedia.org/wiki/Cable_internet
    [3]: http://en.wikipedia.org/wiki/Router
-   [4]: https://dl.dropboxusercontent.com/images/topology_ps3.jpg
+   [4]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/topology_ps3.jpg
    [5]: http://en.wikipedia.org/wiki/Wireless_LAN
    [6]: http://en.wikipedia.org/wiki/Access_point
    [7]: http://en.wikipedia.org/wiki/Network_card
@@ -72,7 +72,7 @@ Windows only discovers UPnP devices in your home network when [SSDP][28] service
    [13]: http://en.wikipedia.org/wiki/Category_5_cable
    [14]: http://en.wikipedia.org/wiki/Network_switch
    [15]: http://en.wikipedia.org/wiki/Autonegotiation
-   [16]: https://dl.dropboxusercontent.com/images/autonegotiation.jpg
+   [16]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/autonegotiation.jpg
    [17]: http://www.devolo.com/consumer/dlan-mains-supply-network-fastest-200-mbit.html
    [18]: http://en.wikipedia.org/wiki/Tcp/ip
    [19]: http://en.wikipedia.org/wiki/Ip_address
@@ -82,11 +82,11 @@ Windows only discovers UPnP devices in your home network when [SSDP][28] service
    [23]: http://en.wikipedia.org/wiki/Domain_Name_System
    [24]: http://en.wikipedia.org/wiki/Dhcp
    [25]: http://en.wikipedia.org/wiki/Internet_Connection_Sharing
-   [26]: https://dl.dropboxusercontent.com/images/netzwerkverbindungen.jpg
+   [26]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/netzwerkverbindungen.jpg
    [27]: http://en.wikipedia.org/wiki/Firewall (Firewall)
    [28]: http://en.wikipedia.org/wiki/Simple_Service_Discovery_Protocol
    [29]: http://support.microsoft.com/?scid=kb%3Ben-us%3B941206&amp;x=13&amp;y=8
-   [30]: https://dl.dropboxusercontent.com/images/ssdp.jpg
+   [30]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/ssdp.jpg
    [31]: https://dl.dropboxusercontent.com/installation.html
    [32]: https://dl.dropboxusercontent.com/introduction.html
    [33]: https://dl.dropboxusercontent.com/index.html
