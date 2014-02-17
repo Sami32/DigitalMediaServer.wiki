@@ -4,4 +4,4 @@ Welcome to the UniversalMediaServer wiki!
 [Help Guide][1]
 
 
-  [1] 
+  [1] [https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index]
