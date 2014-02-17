@@ -190,7 +190,7 @@ Examples:
   * Top: [Help][18]
 
    [1]: http://java.com/en/download/
-   [2]: https://dl.dropboxusercontent.com/images/setupwin1.jpg
+   [2]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/setupwin1.jpg
    [3]: https://dl.dropboxusercontent.com/images/setupwin2.jpg
    [4]: https://dl.dropboxusercontent.com/images/setupwin3.jpg
    [5]: https://dl.dropboxusercontent.com/images/setupwin4.jpg
