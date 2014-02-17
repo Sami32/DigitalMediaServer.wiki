@@ -54,6 +54,7 @@ Conversion from HTML to MD with the help of this tool: [Fuck Yeah Markdown][17]
 * * *
 
   * Next: [Introduction][3]
+  * Home: [Home][18]
 
    [1]: http://en.wikipedia.org/wiki/Digital_Living_Network_Alliance
    [2]: http://en.wikipedia.org/wiki/UPnP
@@ -72,3 +73,4 @@ Conversion from HTML to MD with the help of this tool: [Fuck Yeah Markdown][17]
    [15]: https://dl.dropboxusercontent.com/links.html
    [16]: https://dl.dropboxusercontent.com/images/btn_donateCC_LG.gif
    [17]: http://fuckyeahmarkdown.com/
+   [18]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki
