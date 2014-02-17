@@ -1,4 +1,5 @@
-Welcome to the UniversalMediaServer wiki!
+Welcome to the Universal Media Server wiki!
+
 
 ### Built in Help
 [Help Guide][1]
