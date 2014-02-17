@@ -49,7 +49,7 @@ If you like this program, you can donate here. Thank you for your support!
 
 These instructions would not exist without the invaluable efforts of Otmanix and meskibob on the forums.
 
-Conversion from HTML to MD with the help of this tool: [Fuck Yeah Markdown][17]
+DeFlanko used a Conversion tool "HTML to Markdown" with the help of this tool for the Wiki: [Fuck Yeah Markdown][17]
 
 * * *
 
