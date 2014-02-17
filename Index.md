@@ -64,7 +64,7 @@ Conversion from HTML to MD with the help of this tool: [Fuck Yeah Markdown][17]
    [6]: https://dl.dropboxusercontent.com/general_configuration.html
    [7]: https://dl.dropboxusercontent.com/navigation_share.html
    [8]: https://dl.dropboxusercontent.com/transcoding.html
-   [9]: https://dl.dropboxusercontent.com/applications.html
+   [9]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Applications
    [10]: https://dl.dropboxusercontent.com/videolan.html
    [11]: https://dl.dropboxusercontent.com/avisynth.html
    [12]: https://dl.dropboxusercontent.com/coreavc.html
