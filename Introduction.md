@@ -69,6 +69,6 @@ You should also have enough free RAM, which means about 512 MB. There is also so
    [8]: http://www.universalmediaserver.com
    [9]: http://en.wikipedia.org/wiki/Transcoding
    [10]: http://en.wikipedia.org/wiki/Muxing
-   [11]: https://dl.dropboxusercontent.com/networking.html
-   [12]: https://dl.dropboxusercontent.com/index.html
+   [11]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Networking
+   [12]: index
   
