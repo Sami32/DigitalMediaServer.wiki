@@ -18,5 +18,5 @@ For the details on the exact working of each application, see its manual.
    [2]: https://dl.dropboxusercontent.com/avisynth.html
    [3]: https://dl.dropboxusercontent.com/coreavc.html
    [4]: https://dl.dropboxusercontent.com/transcoding.html
-   [5]: https://dl.dropboxusercontent.com/index.html
+   [5]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
   
