@@ -61,8 +61,8 @@ Conversion from HTML to MD with the help of this tool: [Fuck Yeah Markdown][17]
    [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Introduction
    [4]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Networking
    [5]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Installation
-   [6]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/General_Configuration
-   [7]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Navigation_Share
+   [6]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/General-Configuration
+   [7]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Navigation-Share
    [8]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Tanscoding
    [9]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Applications
    [10]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/VideoLAN
