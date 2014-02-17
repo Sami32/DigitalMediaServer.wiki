@@ -58,7 +58,7 @@ Conversion from HTML to MD with the help of this tool: [Fuck Yeah Markdown][17]
 
    [1]: http://en.wikipedia.org/wiki/Digital_Living_Network_Alliance
    [2]: http://en.wikipedia.org/wiki/UPnP
-   [3]: https://dl.dropboxusercontent.com/introduction.html
+   [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Introduction
    [4]: https://dl.dropboxusercontent.com/networking.html
    [5]: https://dl.dropboxusercontent.com/installation.html
    [6]: https://dl.dropboxusercontent.com/general_configuration.html
