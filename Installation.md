@@ -191,20 +191,20 @@ Examples:
 
    [1]: http://java.com/en/download/
    [2]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/setupwin1.jpg
-   [3]: https://dl.dropboxusercontent.com/images/setupwin2.jpg
-   [4]: https://dl.dropboxusercontent.com/images/setupwin3.jpg
-   [5]: https://dl.dropboxusercontent.com/images/setupwin4.jpg
-   [6]: https://dl.dropboxusercontent.com/images/pms-searching.jpg
-   [7]: https://dl.dropboxusercontent.com/images/pms-eng-status2.jpg
-   [8]: https://dl.dropboxusercontent.com/images/ps3-server.jpg
-   [9]: https://dl.dropboxusercontent.com/images/ps3-browsing.jpg
-   [10]: https://dl.dropboxusercontent.com/images/pms-eng-status1.jpg
-   [11]: https://dl.dropboxusercontent.com/images/pms-eng-general1.jpg
-   [12]: https://dl.dropboxusercontent.com/images/pms-eng-general.jpg
+   [3]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images//setupwin2.jpg
+   [4]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/setupwin3.jpg
+   [5]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/setupwin4.jpg
+   [6]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/pms-searching.jpg
+   [7]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/pms-eng-status2.jpg
+   [8]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/ps3-server.jpg
+   [9]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/ps3-browsing.jpg
+   [10]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/pms-eng-status1.jpg
+   [11]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/pms-eng-general1.jpg
+   [12]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/pms-eng-general.jpg
    [13]: http://ps3mediaserver.org/forum/viewtopic.php?f=6&amp;t=3507&amp;p=16041#p16041
    [14]: http://www.universalmediaserver.com/forum/
    [15]: http://ps3mediaserver.org/forum/viewtopic.php?f=6&amp;t=3507&amp;p=16952#p16952
-   [16]: https://dl.dropboxusercontent.com/general_configuration.html
-   [17]: https://dl.dropboxusercontent.com/networking.html
-   [18]: https://dl.dropboxusercontent.com/index.html
+   [16]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/general_configuration
+   [17]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Networking
+   [18]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
   
