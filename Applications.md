@@ -1,5 +1,3 @@
-# External applications
-
 UMS supports the use of external applications to transcode media. These applications are:
 
   * [VLC media player][1]
