@@ -87,7 +87,7 @@ Windows only discovers UPnP devices in your home network when [SSDP][28] service
    [28]: http://en.wikipedia.org/wiki/Simple_Service_Discovery_Protocol
    [29]: http://support.microsoft.com/?scid=kb%3Ben-us%3B941206&amp;x=13&amp;y=8
    [30]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/ssdp.jpg
-   [31]: https://dl.dropboxusercontent.com/installation.html
-   [32]: https://dl.dropboxusercontent.com/introduction.html
-   [33]: https://dl.dropboxusercontent.com/index.html
+   [31]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Installation
+   [32]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Introduction
+   [33]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
   
