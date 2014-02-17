@@ -70,5 +70,5 @@ You should also have enough free RAM, which means about 512 MB. There is also so
    [9]: http://en.wikipedia.org/wiki/Transcoding
    [10]: http://en.wikipedia.org/wiki/Muxing
    [11]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Networking
-   [12]: index
+   [12]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
   
