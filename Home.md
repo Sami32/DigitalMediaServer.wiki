@@ -1,6 +1,9 @@
 # Welcome to the Universal Media Server Wiki!
+This page is under construction and up for discussion how to be laid out. 
 
-### Built in App Help
+But... _"The Built-in App Help"_ Guide is Ready for use. 
+
+### Built-in App Help
 [Help Guide][1]
 
 ### Todo List
