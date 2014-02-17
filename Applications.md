@@ -12,9 +12,9 @@ For the details on the exact working of each application, see its manual.
   * Previous: [Transcoding Settings][4]
   * Top: [Help][5]
 
-   [1]: https://dl.dropboxusercontent.com/videolan.html
-   [2]: https://dl.dropboxusercontent.com/avisynth.html
-   [3]: https://dl.dropboxusercontent.com/coreavc.html
-   [4]: https://dl.dropboxusercontent.com/transcoding.html
+   [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/VideoLAN
+   [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/AviSynth
+   [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/CoreAVC
+   [4]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Transcoding
    [5]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
   
