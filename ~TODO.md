@@ -5,7 +5,7 @@
 
 * [ X ] Import UniversalMediaServer.com FAQ to GitHub Wiki FAQ
 
-* [___] Import Comparison page (?)
+* [ X ] Import Comparison page (?)
 
 * [___]Clean up Screenshot images  <-- this is a big one.
 
