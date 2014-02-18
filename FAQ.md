@@ -252,7 +252,7 @@ You can fix it by reverting to an older version of the PS3 firmware or just by r
    [3]: http://www.universalmediaserver.com/forum/
    [4]: https://github.com/UniversalMediaServer/UniversalMediaServer/issues?state=open
    [5]: https://github.com/UniversalMediaServer/UniversalMediaServer/
-   [6]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/FAQ#General
+   [6]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/FAQ#wiki-general-1
    [7]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/FAQ#General1
    [8]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/FAQ#General2
    [9]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/FAQ#General3
