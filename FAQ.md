@@ -247,7 +247,7 @@ Be sure to share your working results on the [Alternative Media Renderers][27] f
 This is a bug caused by a PS3 firmware update and was first reported in early June 2012.
 You can fix it by reverting to an older version of the PS3 firmware or just by restarting your PS3.
 
-Home:[Home][23]
+Home: [Home][23]
 
    [1]: http://www.universalmediaserver.com/faq/?ModPagespeed=noscript
    [2]: http://www.universalmediaserver.com/faq/
