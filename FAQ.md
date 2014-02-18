@@ -40,7 +40,7 @@ UMS was started with the belief that more can be achieved with a fresh start wit
 
 Donations are very appreciated, they help us with server costs. You can use the button below:
 
-[![btn_donateCC_LG.gif][19]][28]
+[![btn_donateCC_LG.gif][28]][29]
 
 Another way to contribute is to donate hardware so we can test it ourselves, so if you are upgrading to a new device and have no need for the old one please consider it.
 
@@ -269,10 +269,11 @@ You can fix it by reverting to an older version of the PS3 firmware or just by r
    [20]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/faq#wiki-my-device-is-not-supported-by-ums-how-can-i-create-a-custom-rendererconf-to-make-ums-recognize-my-device
    [21]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/faq#wiki-if-my-ps3-has-been-on-for-a-while-and-then-i-start-ums-they-do-not-connect-with-eachother
    [22]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/FAQ#FAQMenu
-   [23]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/btn_donateCC_LG.gif
+   [23]: 
    [24]: http://www.codecguide.com/download_k-lite_codec_pack_mega.htm
    [25]: http://en.wikipedia.org/wiki/Environment_variable
    [26]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/renderers/PS3.conf
    [27]: http://www.universalmediaserver.com/forum/viewforum.php?f=5
-   [28]: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=86EZ3CGNMZB5G
+   [28]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/btn_donateCC_LG.gif
+   [29]: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=86EZ3CGNMZB5G
   
