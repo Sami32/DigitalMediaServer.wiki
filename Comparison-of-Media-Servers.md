@@ -22,6 +22,8 @@ Feature|Universal Media Server|PS3 Media Server|Serviio|KooRaRoo|Plex
 **3D SBS video support** _Most if not all renderers do not support receiving full 3D SBS video over a network, but we work around that._|Yes|Partial|No|?|Yes|
 **High-quality video thumbnails** _Display the maximum quality and resolution thumbnails that your device can take._|Yes|Yes|Yes|No|Yes|
 
+Home: [Home][9]
+
    [1]: http://www.universalmediaserver.com/comparison/?ModPagespeed=noscript
    [2]: http://www.universalmediaserver.com/faq/
    [3]: http://www.universalmediaserver.com/forum/
@@ -30,3 +32,4 @@ Feature|Universal Media Server|PS3 Media Server|Serviio|KooRaRoo|Plex
    [6]: http://www.spirton.com/interframe/
    [7]: http://avisynth.org/
    [8]: http://www.svp-team.com/
+   [9]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki
