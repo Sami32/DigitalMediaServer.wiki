@@ -8,24 +8,19 @@ Feature|Universal Media Server|PS3 Media Server|Serviio|KooRaRoo|Plex
 **DTS support** _Pass along full quality DTS instead of downmixing it to another format._|Yes|Yes|Yes|No|No|
 **Live subtitles** _If you don't have the subtitles for your file, UMS will download and add them for you via options on your device._|Yes|No|No|No|No|
 **H.264 transcoding** _H.264 transcoding achieves the same quality as the traditional codec MPEG-2 with much lower filesize, making it a good option for wireless networks._|Yes|No|Yes|Yes|Yes|
-**Free** _UMS is and will always be free._|Yes|Yes|_Partial_[1]|No|Yes|
+**Free** _UMS is and will always be free._|Yes|Yes|_Partial_ <img= src="https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/resources/images/icon-status-warning.png" Title="Free and paid editions exist" width="32" height="18"/>|No|Yes|
 **True Motion (frame interpolation)** _This takes regular framerates, usually 24fps or 25fps, and adds frames in between to make the motion smoother and more realistic. This is done using [InterFrame][6], which is an [AviSynth][7] plugin that uses [SVP][8] libraries._ |Yes|No|No|No|No|
-**Overscan compensation** _If your TV has overscan - which means it cuts off the edges of videos - we can compensate so you see the whole video. Many people watch with overscan and never realize what they are missing._|Yes|Partial 2|No|No|No|
+**Overscan compensation** _If your TV has overscan - which means it cuts off the edges of videos - we can compensate so you see the whole video. Many people watch with overscan and never realize what they are missing._|Yes|_Partial_ <img= src="https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/resources/images/icon-status-warning.png" Title="No subtitle position correction" width="32" height="18"/>|No|No|No|
 **Automatic plugin download/install** _Download and install plugins automatically from within the program._|Yes|No|No|No|No|
 **Unlimited folders on PS3 & Xbox** _PS3 and Xbox 360 can only display a limited number of folders, but we work around that._|Yes|No|No|No|Yes|
-**AviSynth support** _AviSynth is a powerful and flexible video and audio serving program._|Yes|Partial 3|No|No|No|
+**AviSynth support** _AviSynth is a powerful and flexible video and audio serving program._|Yes|Partial <img= src="https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/resources/images/icon-status-warning.png" Title="No multithreading support" width="32" height="18"/>|No|No|No|
 **iTunes support** _Browse your iTunes library by playlist, artist, album and genre._|Yes|Yes|?|?|?|
 **Renderer search support** _We support renderers with search capability._|Yes|No|?|?|?|
-**Maximum network bandwidth setting** _This allows you to set the speed of your network to ensure smooth playing._|Yes|Partial 5|No|No|No|
+**Maximum network bandwidth setting** _This allows you to set the speed of your network to ensure smooth playing._|Yes|Partial <img= src="https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/resources/images/icon-status-warning.png" Title="Not as accurate as the UMS one" width="32" height="18"/>|No|No|No|
 **DVD support** _We support playing DVDs whether they are in your DVD drive or on your hard drive._|Yes|Yes|No|Yes|No|
 **Archive support** _Support for browsing archives like ZIP, RAR, GZ, etc._|Yes|Partial|No|?|?|
 **3D SBS video support** _Most if not all renderers do not support receiving full 3D SBS video over a network, but we work around that._|Yes|Partial|No|?|Yes|
 **High-quality video thumbnails** _Display the maximum quality and resolution thumbnails that your device can take._|Yes|Yes|Yes|No|Yes|
-
-1 - Free and paid editions exist
-2 - No subtitle position correction
-3 - No multithreading support
-4 - Not as accurate as the UMS one
 
    [1]: http://www.universalmediaserver.com/comparison/?ModPagespeed=noscript
    [2]: http://www.universalmediaserver.com/faq/
@@ -35,4 +30,3 @@ Feature|Universal Media Server|PS3 Media Server|Serviio|KooRaRoo|Plex
    [6]: http://www.spirton.com/interframe/
    [7]: http://avisynth.org/
    [8]: http://www.svp-team.com/
-   
