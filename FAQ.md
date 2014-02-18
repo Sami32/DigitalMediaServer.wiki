@@ -247,6 +247,8 @@ Be sure to share your working results on the [Alternative Media Renderers][27] f
 This is a bug caused by a PS3 firmware update and was first reported in early June 2012.
 You can fix it by reverting to an older version of the PS3 firmware or just by restarting your PS3.
 
+Home:[Home][23]
+
    [1]: http://www.universalmediaserver.com/faq/?ModPagespeed=noscript
    [2]: http://www.universalmediaserver.com/faq/
    [3]: http://www.universalmediaserver.com/forum/
@@ -269,7 +271,7 @@ You can fix it by reverting to an older version of the PS3 firmware or just by r
    [20]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/faq#wiki-my-device-is-not-supported-by-ums-how-can-i-create-a-custom-rendererconf-to-make-ums-recognize-my-device
    [21]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/faq#wiki-if-my-ps3-has-been-on-for-a-while-and-then-i-start-ums-they-do-not-connect-with-eachother
    [22]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/FAQ#FAQMenu
-   [23]: 
+   [23]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki
    [24]: http://www.codecguide.com/download_k-lite_codec_pack_mega.htm
    [25]: http://en.wikipedia.org/wiki/Environment_variable
    [26]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/renderers/PS3.conf
