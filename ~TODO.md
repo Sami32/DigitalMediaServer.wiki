@@ -8,3 +8,6 @@
 * [___] Import Comparison page (?)
 
 * [___]Clean up Screenshot images  <-- this is a big one.
+
+Home: [Home][1]
+   [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki
