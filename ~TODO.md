@@ -3,4 +3,8 @@
 * [ X ] Need to convert all index.html to wiki pages; All Pointers should be pointed back to:
 **https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/**
 
+* [ X ] Import UniversalMediaServer.com FAQ to GitHub Wiki FAQ
+
+* [___] Import Comparison page (?)
+
 * [___]Clean up Screenshot images  <-- this is a big one.
