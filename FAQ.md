@@ -1,5 +1,3 @@
-## FAQ
-
 The following is a list of frequently asked questions for Universal Media Server.
 Click on the questions below to see the answer. You can then click on the name of the question above its answer to go back to the menu.
 
