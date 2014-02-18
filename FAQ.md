@@ -253,21 +253,21 @@ You can fix it by reverting to an older version of the PS3 firmware or just by r
    [4]: https://github.com/UniversalMediaServer/UniversalMediaServer/issues?state=open
    [5]: https://github.com/UniversalMediaServer/UniversalMediaServer/
    [6]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/FAQ#wiki-general-1
-   [7]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/FAQ#General1
-   [8]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/FAQ#General2
-   [9]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/FAQ#General3
-   [10]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/FAQ#General4
-   [11]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/FAQ#Setup
-   [12]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/FAQ#Setup1
-   [13]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/FAQ#Setup2
-   [14]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/FAQ#Setup3
-   [15]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/FAQ#Video
-   [16]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/FAQ#Video1
-   [17]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/FAQ#Video2
-   [18]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/FAQ#Video3
-   [19]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/FAQ#RendererSupport
-   [20]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/FAQ#RendererSupport1
-   [21]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/FAQ#RendererSupport2
+   [7]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/FAQ#wiki-is-ums-open-source
+   [8]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/FAQ#wiki-is-ums-free
+   [9]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/faq#wiki-what-are-the-reasons-for-developing-ums-instead-of-pms
+   [10]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/faq#wiki-how-can-i-donate-to-the-project
+   [11]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/faq#wiki-setup-1
+   [12]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/faq#wiki-which-codecs-or-codec-packs-should-i-install-for-the-best-file-support
+   [13]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/faq#wiki-how-can-i-launch-ums-with-a-custom-profile
+   [14]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/faq#wiki-the-program-will-not-start
+   [15]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/faq#wiki-video-problems
+   [16]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/faq#wiki-how-can-i-stop-videos-from-stuttering
+   [17]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/faq#wiki-why-arent-live-subtitles-showing-up-for-my-language
+   [18]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/faq#wiki-why-arent-my-subtitles-working
+   [19]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/faq#wiki-renderer-support-1
+   [20]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/faq#wiki-my-device-is-not-supported-by-ums-how-can-i-create-a-custom-rendererconf-to-make-ums-recognize-my-device
+   [21]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/faq#wiki-if-my-ps3-has-been-on-for-a-while-and-then-i-start-ums-they-do-not-connect-with-eachother
    [22]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/FAQ#FAQMenu
    [23]: http://1-ps.googleusercontent.com/h/www.universalmediaserver.com/images/btn_donateCC_LG.gif.pagespeed.ce.yC53sOAjt_.gif
    [24]: http://www.codecguide.com/download_k-lite_codec_pack_mega.htm
