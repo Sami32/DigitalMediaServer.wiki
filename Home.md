@@ -1,4 +1,4 @@
-### **Welcome to the Universal Media Server Wiki!**
+# **Welcome to the Universal Media Server Wiki!**
 ***
 _This page is under construction and up for discussion how to be laid out._
 
@@ -9,7 +9,7 @@ _This page is under construction and up for discussion how to be laid out._
 ### [FAQ][3]
 
 ### [Todo List][20]
-
+***
    [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Comparison-of-Media-Servers
    [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
    [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/FAQ
