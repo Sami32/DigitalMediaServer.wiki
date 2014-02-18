@@ -6,8 +6,12 @@ But... _"The Built-in App Help"_ Guide is Ready for use.
 ### Built-in App Help
 [Help Guide][1]
 
+### FAQ
+[FAQ][2]
+
 ### Todo List
-[Todo][2]
+[Todo][20]
 
    [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
-   [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/~TODO
+   [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/FAQ
+   [20]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/~TODO
