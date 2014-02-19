@@ -204,7 +204,7 @@ Examples:
    [13]: http://ps3mediaserver.org/forum/viewtopic.php?f=6&amp;t=3507&amp;p=16041#p16041
    [14]: http://www.universalmediaserver.com/forum/
    [15]: http://ps3mediaserver.org/forum/viewtopic.php?f=6&amp;t=3507&amp;p=16952#p16952
-   [16]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/general_configuration
+   [16]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/General-Configuration
    [17]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Networking
    [18]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
   
