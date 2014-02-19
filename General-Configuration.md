@@ -42,7 +42,7 @@ Here you will find buttons for the plugins that are installed. See the section [
   * Top: [Help][4]
 
    [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/plugins
-   [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/navigation_share
+   [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Navigation-Share
    [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/installation
    [4]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/index
   
