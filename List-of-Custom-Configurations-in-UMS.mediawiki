@@ -82,32 +82,32 @@ This table can also be used to cross reference "User-Agents" and see if yours wi
 |-
 | SonyBluray.conf || Sony Blu-ray Players (2010 Bravia Internet Video-enabled models) || <nowiki> X-AV-Client-Info | (cn="Sony Corporation"; mn="Blu-ray Disc Player") </nowiki>
 |-
-| SonyHomeTheatreSystem.conf || Sony Home Theatre Systems || 
+| SonyHomeTheatreSystem.conf || Sony Home Theatre Systems || <nowiki> BD/DVD HOME THEATRE SYSTEM | X-AV-Client-Info | BD/DVD HOME THEATRE SYSTEM </nowiki>
 |-
-| SonySTR-5800ES.conf || Sony STR-DA5800ES || 
+| SonySTR-5800ES.conf || Sony STR-DA5800ES || <nowiki> STR-DA5800ES | X-AV-Client-Info | STR-DA5800ES </nowiki
 |-
-| Streamium.conf || Philips Streamium || 
+| Streamium.conf || Philips Streamium || KnOS/3.2
 |-
-| TelstraTbox.conf || Telstra T-Box || 
+| TelstraTbox.conf || Telstra T-Box || telstra
 |-
-| VideoWebTV.conf || VideoWeb TV || 
+| VideoWebTV.conf || VideoWeb TV || <nowiki> friendlyName.dlna.org | VideoWeb </nowiki>
 |-
-| VizioSmartTV.conf || Vizio Smart TV || 
+| VizioSmartTV.conf || Vizio Smart TV || IPI/1.0 UPnP/1.0 DLNADOC/1.50
 |-
-| WDTVLive.conf || WD TV Live || 
+| WDTVLive.conf || WD TV Live || <nowiki> alphanetworks|INTEL_NMPR/2.1 DLNADOC/1.50 Intel MicroStack/1.0.1423 </nowiki>
 |-
-| WMP.conf || Windows Media Player || 
+| WMP.conf || Windows Media Player || <nowiki> Windows-Media-Player-DMS|Microsoft-Windows </nowiki>
 |-
-| XBMC.conf || Xbox Media Center || 
+| XBMC.conf || Xbox Media Center || <nowiki> Neptune|Platinum|XBMC </nowiki>
 |-
-| XBOX360.conf || Xbox 360 || 
+| XBOX360.conf || Xbox 360 || <nowiki> XBOX|XENON </nowiki>
 |-
-| YamahaRXA1010.conf || Yamaha RX-A1010 || 
+| YamahaRXA1010.conf || Yamaha RX-A1010 || <nowiki> RX-A1010 | AV_Reciever/3.1 </nowiki>
 |-
-| YamahaRXV3900.conf || Yamaha RX-V3900 || 
+| YamahaRXV3900.conf || Yamaha RX-V3900 || <nowiki> RX-V3900 | AV_Reciever/3.1 </nowiki>
 |-
-| YamahaRXV671.conf || Yamaha RX-V671 || 
+| YamahaRXV671.conf || Yamaha RX-V671 || <nowiki> RX-V671 | AV_Reciever/3.1 </nowiki>
 |-
-| iPad-iPhone.conf || Apple iPad, iPhone, and iPod || 
+| iPad-iPhone.conf || Apple iPad, iPhone, and iPod || <nowiki> 8player|yxplayer2|MPlayer |NSPlayer/|AirAV|AcePlayer </nowiki>
 |-
 |}
