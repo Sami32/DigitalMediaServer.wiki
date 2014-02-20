@@ -80,11 +80,11 @@ This table can also be used to cross reference "User-Agents" and see if yours wi
 |-
 | Showtime4.conf || Showtime 4 || Showtime PS3 4
 |-
-| SonyBluray.conf || Sony Blu-ray Players (2010 Bravia Internet Video-enabled models) || 
+| SonyBluray.conf || Sony Blu-ray Players (2010 Bravia Internet Video-enabled models) || <nowiki> X-AV-Client-Info | (cn="Sony Corporation"; mn="Blu-ray Disc Player") </nowiki>
 |-
 | SonyHomeTheatreSystem.conf || Sony Home Theatre Systems || 
 |-
-| SonySTR-5800ES.conf || Sony STR-DA5800ES || <nowiki> X-AV-Client-Info | (cn="Sony Corporation"; mn="Blu-ray Disc Player") </nowiki>
+| SonySTR-5800ES.conf || Sony STR-DA5800ES || 
 |-
 | Streamium.conf || Philips Streamium || 
 |-
