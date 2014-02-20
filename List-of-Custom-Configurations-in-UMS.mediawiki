@@ -1,0 +1,113 @@
+These configurations can be found [https://github.com/UniversalMediaServer/UniversalMediaServer/tree/master/src/main/external-resources/renderers here]
+
+This table can also be used to cross reference "User-Agents" and see if yours will potentially conflict what whats already been created.  If so then please use the Renderer selection tool in UMS to disable the conflicting renderer. 
+
+{| class="wikitable sortable"  
+|-
+! Renderer File !! Supported Hardware !! Renderer's User-Agent, Additional Header, or Header Search Setting
+|-
+| AirPlayer.conf || iPhone App || <nowiki>AirPlayer/|Lavf</nowiki>
+|-
+| Android.conf || Android in General || Android
+|-
+| BlackBerryPlayBook-KalemSoftMP.conf || KalemSoft Media Player on BlackBerry PlayBook || KalemSoft
+|-
+| Bravia4500.conf || Sony Bravia 4500 Series || <nowiki>X-AV-Client-Info | BRAVIA KDL.+4[0-9]{3}</nowiki>
+|-
+| Bravia5500.conf || Sony Bravia 5500 Series || <nowiki>X-AV-Client-Info | (BRAVIA KDL.+5[0-9]{3})|(BRAVIA KDL.+WE5)|(BRAVIA KDL-[0-9]{2}XBR9)</nowiki>
+|-
+| BraviaEX.conf || Sony Bravia EX500/EX700 series || <nowiki>X-AV-Client-Info | (BRAVIA KDL.+EX[3457])|(BRAVIA KDL.+[CN]X[578])</nowiki>
+|-
+| BraviaEX620.conf || Sony Bravia EX620 series || <nowiki>X-AV-Client-Info | (BRAVIA KDL.+EX620)</nowiki>
+|-
+| BraviaHX.conf || Sony Bravia HX series TVs || <nowiki>X-AV-Client-Info | BRAVIA KDL.+HX</nowiki>
+|-
+| BraviaW.conf || Sony Bravia W series TVs || <nowiki>X-AV-Client-Info | BRAVIA KDL-[0-9][0-9]W(6|8|9)[0-9][0-9]A</nowiki>
+|-
+| DLinkDSM510.conf || D-Link DSM-510 || 
+|-
+| DirecTVHR.conf || H23-600, H25-500, HR34-700 (Genie), HR24-500 (DVR) || 
+|-
+| FreeboxHD.conf || Freebox HD || 
+|-
+| FreecomMusicPal.conf || Freecom MusicPal webradio client || 
+|-
+| Kuro.conf || Pioneer Kuro || 
+|-
+| LG-42LA644V.conf || LG 42LA644V Smart TV || 
+|-
+| LGST600.conf || LG 600ST Smart TV Upgrader || 
+|-
+| N900.conf || Nokia N900 || 
+|-
+| NetgearNeoTV.conf || Netgear NeoTV || 
+|-
+| OPPOBDP83.conf || OPPO BDP-83 || 
+|-
+| OPPOBDP93.conf || OPPO BDP-93 || 
+|-
+| OnkyoTX-NR717.conf || Onkyo TX-NR717 || 
+|-
+| PS3.conf || Sony Playstation 3 || 
+|-
+| Panasonic.conf || Panasonic TVs || 
+|-
+| PanasonicTX-L32V10E.conf || Panasonic TX-L32V10E TV || 
+|-
+| Philips.conf || Philips Aurea TV and Net TV || 
+|-
+| PhilipsPFL.conf || Philips PFL (40pfl8605h_12) || 
+|-
+| PopcornHour.conf || Popcorn Hour || 
+|-
+| Realtek.conf || Realtek media players (Asus O!Play, Xtreamer, AC Ryan PlayOn!HD, Brite-view CinemaTube.) || 
+|-
+| SMP-N100.conf || Sony SMP-N100 || 
+|-
+| Samsung-SMT-G7400.conf || Samsung SMT-G7400 (a.k.a. UPC Horizon) || 
+|-
+| SamsungAllShare-D7000.conf || Samsung D7000 TVs || 
+|-
+| SamsungAllShare.conf || Samsung TVs with AllShare DLNA || 
+|-
+| SamsungMobile.conf || Samsung Mobile Series - Galaxy S3, S4, Note, Note 2, and Note 3 || 
+|-
+| SamsungWiseLink.conf || Samsung WiseLink || 
+|-
+| SharpAquos.conf || Sharp Aquos TVs || 
+|-
+| Showtime3.conf || Showtime 3 || 
+|-
+| Showtime4.conf || Showtime 4 || 
+|-
+| SonyBluray.conf || Sony Blu-ray Players (2010 Bravia Internet Video-enabled models) || 
+|-
+| SonyHomeTheatreSystem.conf || Sony Home Theatre Systems || 
+|-
+| SonySTR-5800ES.conf || Sony STR-DA5800ES || 
+|-
+| Streamium.conf || Philips Streamium || 
+|-
+| TelstraTbox.conf || Telstra T-Box || 
+|-
+| VideoWebTV.conf || VideoWeb TV || 
+|-
+| VizioSmartTV.conf || Vizio Smart TV || 
+|-
+| WDTVLive.conf || WD TV Live || 
+|-
+| WMP.conf || Windows Media Player || 
+|-
+| XBMC.conf || Xbox Media Center || 
+|-
+| XBOX360.conf || Xbox 360 || 
+|-
+| YamahaRXA1010.conf || Yamaha RX-A1010 || 
+|-
+| YamahaRXV3900.conf || Yamaha RX-V3900 || 
+|-
+| YamahaRXV671.conf || Yamaha RX-V671 || 
+|-
+| iPad-iPhone.conf || Apple iPad, iPhone, and iPod || 
+|-
+|}
