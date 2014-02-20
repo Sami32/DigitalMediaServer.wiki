@@ -2,6 +2,8 @@ These configurations can be found [https://github.com/UniversalMediaServer/Unive
 
 This table can also be used to cross reference "User-Agents" and see if yours will potentially conflict what whats already been created.  If so then please use the Renderer selection tool in UMS to disable the conflicting renderer. 
 
+For help with building your own Custom Configuration please see [https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/faq#wiki-renderer-support-1 Renderer Support]
+
 {| class="wikitable sortable"  
 |-
 ! Renderer File !! Supported Hardware !! Renderer's User-Agent, Additional Header, or Header Search Setting
