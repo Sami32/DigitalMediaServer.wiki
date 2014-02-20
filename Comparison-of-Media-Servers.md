@@ -1,7 +1,7 @@
 The following is a list comparing UMS to other popular media servers.
 
 Feature|Universal Media Server|PS3 Media Server|Serviio|KooRaRoo|Plex
----|---|---|---|---|---
+:--|:-:|:-:|:-:|:-:|:-:
 **Automatic maximum quality** _100% video and audio quality is maintained when possible by muxing - not transcoding - compatible files._|Yes|No|Yes|Yes|?|
 **Instant browsing** _View your files without having to wait for the folders to be scanned, which can take minutes or hours with large libraries._|Yes|Yes|No|No|No
 **Subtitles on all devices** _When your device does not support the subtitle format in the video, we add it to the video stream to allow you to view them anyway._|Yes|Yes|Yes|No|No|
