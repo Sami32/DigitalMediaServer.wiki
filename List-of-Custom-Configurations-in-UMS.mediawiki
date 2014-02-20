@@ -24,31 +24,31 @@ This table can also be used to cross reference "User-Agents" and see if yours wi
 |-
 | BraviaW.conf || Sony Bravia W series TVs || <nowiki>X-AV-Client-Info | BRAVIA KDL-[0-9][0-9]W(6|8|9)[0-9][0-9]A</nowiki>
 |-
-| DLinkDSM510.conf || D-Link DSM-510 || 
+| DLinkDSM510.conf || D-Link DSM-510 || DLNADOC/1.50 INTEL_NMPR/2.1
 |-
-| DirecTVHR.conf || H23-600, H25-500, HR34-700 (Genie), HR24-500 (DVR) || 
+| DirecTVHR.conf || H23-600, H25-500, HR34-700 (Genie), HR24-500 (DVR) || <nowiki> DIRECTV | DLNADOC/1.00 DIRECTV VIIV devices INTEL_NMPR/2.1 </nowiki>
 |-
-| FreeboxHD.conf || Freebox HD || 
+| FreeboxHD.conf || Freebox HD || <nowiki> fbxupnpav|libfbxhttp </nowiki>
 |-
-| FreecomMusicPal.conf || Freecom MusicPal webradio client || 
+| FreecomMusicPal.conf || Freecom MusicPal webradio client || pvConnect DLNADOC/1.50
 |-
-| Kuro.conf || Pioneer Kuro || 
+| Kuro.conf || Pioneer Kuro || POSIX UPnP/1.0 DLNADOC/1.50 UPnP SDK/1.6.0
 |-
-| LG-42LA644V.conf || LG 42LA644V Smart TV || 
+| LG-42LA644V.conf || LG 42LA644V Smart TV || <nowiki>LGE_DLNA_SDK | 42LA644V </nowiki>
 |-
-| LGST600.conf || LG 600ST Smart TV Upgrader || 
+| LGST600.conf || LG 600ST Smart TV Upgrader || LGE_DLNA_SDK
 |-
-| N900.conf || Nokia N900 || 
+| N900.conf || Nokia N900 || GUPnP
 |-
-| NetgearNeoTV.conf || Netgear NeoTV || 
+| NetgearNeoTV.conf || Netgear NeoTV || <nowiki> friendlyName.dlna.org | BD-Player </nowiki>
 |-
-| OPPOBDP83.conf || OPPO BDP-83 || 
+| OPPOBDP83.conf || OPPO BDP-83 || BDP-83
 |-
-| OPPOBDP93.conf || OPPO BDP-93 || 
+| OPPOBDP93.conf || OPPO BDP-93 || OPPO PLAYER
 |-
-| OnkyoTX-NR717.conf || Onkyo TX-NR717 || 
+| OnkyoTX-NR717.conf || Onkyo TX-NR717 || Mediabolic-IMHTTP/1.8.225
 |-
-| PS3.conf || Sony Playstation 3 || 
+| PS3.conf || Sony Playstation 3 || <nowiki> PLAYSTATION | | </nowiki>
 |-
 | Panasonic.conf || Panasonic TVs || 
 |-
