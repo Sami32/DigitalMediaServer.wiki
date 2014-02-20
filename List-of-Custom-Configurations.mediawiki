@@ -1,4 +1,3 @@
-<div class="mw-collapsible-content">
 {| class="wikitable sortable"  
 |-
 ! Renderer File !! Supported Hardware
@@ -108,5 +107,3 @@
 | iPad-iPhone.conf || Apple iPad, iPhone, and iPod
 |-
 |}
-</div>
-</div>
