@@ -48,43 +48,43 @@ This table can also be used to cross reference "User-Agents" and see if yours wi
 |-
 | OnkyoTX-NR717.conf || Onkyo TX-NR717 || Mediabolic-IMHTTP/1.8.225
 |-
-| PS3.conf || Sony Playstation 3 || <nowiki> PLAYSTATION | | </nowiki>
+| PS3.conf || Sony Playstation 3 || <nowiki> PLAYSTATION | X-AV-Client-Info | PLAYSTATION </nowiki>
 |-
-| Panasonic.conf || Panasonic TVs || 
+| Panasonic.conf || Panasonic TVs || Panasonic MIL DLNA
 |-
-| PanasonicTX-L32V10E.conf || Panasonic TX-L32V10E TV || 
+| PanasonicTX-L32V10E.conf || Panasonic TX-L32V10E TV || Panasonic MIL DLNA 
 |-
-| Philips.conf || Philips Aurea TV and Net TV || 
+| Philips.conf || Philips Aurea TV and Net TV || Allegro-Software-WebClient
 |-
-| PhilipsPFL.conf || Philips PFL (40pfl8605h_12) || 
+| PhilipsPFL.conf || Philips PFL (40pfl8605h_12) || PhilipsIntelSDK
 |-
-| PopcornHour.conf || Popcorn Hour || 
+| PopcornHour.conf || Popcorn Hour || <nowiki> POSIX|SYABAS|SMP8634|Firefox/0\.8\.0|C200 </nowiki>
 |-
-| Realtek.conf || Realtek media players (Asus O!Play, Xtreamer, AC Ryan PlayOn!HD, Brite-view CinemaTube.) || 
+| Realtek.conf || Realtek media players (Asus O!Play, Xtreamer, AC Ryan PlayOn!HD, Brite-view CinemaTube.) || <nowiki> REALTEK | RealtekMediaCenter | RealtekVOD </nowiki>
 |-
-| SMP-N100.conf || Sony SMP-N100 || 
+| SMP-N100.conf || Sony SMP-N100 || <nowiki> X-AV-Client-Info | (cn="Sony Corporation"; mn="Media Player") </nowiki>
 |-
-| Samsung-SMT-G7400.conf || Samsung SMT-G7400 (a.k.a. UPC Horizon) || 
+| Samsung-SMT-G7400.conf || Samsung SMT-G7400 (a.k.a. UPC Horizon) || NDS_MHF
 |-
-| SamsungAllShare-D7000.conf || Samsung D7000 TVs || 
+| SamsungAllShare-D7000.conf || Samsung D7000 TVs || SEC_HHP_UE\d{2}D7000
 |-
-| SamsungAllShare.conf || Samsung TVs with AllShare DLNA || 
+| SamsungAllShare.conf || Samsung TVs with AllShare DLNA || <nowiki> X-AV-Client-Info | (\w{3}_\w{3}_\w{2}-\w{2}\d{2}\w\d{4}/\d.\d)|(\w{3}_\w{3}_\[\w{2}\]-\w{2}\d{2}\w\d{4}/\d.\d)|(\w{3}_\w{3}_\w{2}-\w{2}\d{2}\w\d{3}/\d.\d)|(\w{3}_\w{3}_\[\w{2}\]-\w{2}\d{2}\w\d{3}/\d.\d) </nowiki>
 |-
-| SamsungMobile.conf || Samsung Mobile Series - Galaxy S3, S4, Note, Note 2, and Note 3 || 
+| SamsungMobile.conf || Samsung Mobile Series - Galaxy S3, S4, Note, Note 2, and Note 3 || <nowiki> SGH-T999|SGH-I747|SPH-L710|SGH-I337 | Dalvik | SGH-T999|SGH-I747|SPH-L710|SGH-I337 </nowiki>
 |-
-| SamsungWiseLink.conf || Samsung WiseLink || 
+| SamsungWiseLink.conf || Samsung WiseLink || wiselink
 |-
-| SharpAquos.conf || Sharp Aquos TVs || 
+| SharpAquos.conf || Sharp Aquos TVs || SHARP-AQUOS-DMP
 |-
-| Showtime3.conf || Showtime 3 || 
+| Showtime3.conf || Showtime 3 || <nowiki> Showtime 3.0 | X-AV-Client-Info | Showtime 3.0 </nowiki>
 |-
-| Showtime4.conf || Showtime 4 || 
+| Showtime4.conf || Showtime 4 || Showtime PS3 4
 |-
 | SonyBluray.conf || Sony Blu-ray Players (2010 Bravia Internet Video-enabled models) || 
 |-
 | SonyHomeTheatreSystem.conf || Sony Home Theatre Systems || 
 |-
-| SonySTR-5800ES.conf || Sony STR-DA5800ES || 
+| SonySTR-5800ES.conf || Sony STR-DA5800ES || <nowiki> X-AV-Client-Info | (cn="Sony Corporation"; mn="Blu-ray Disc Player") </nowiki>
 |-
 | Streamium.conf || Philips Streamium || 
 |-
