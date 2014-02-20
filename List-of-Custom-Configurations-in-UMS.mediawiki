@@ -84,7 +84,7 @@ This table can also be used to cross reference "User-Agents" and see if yours wi
 |-
 | SonyHomeTheatreSystem.conf || Sony Home Theatre Systems || <nowiki> BD/DVD HOME THEATRE SYSTEM | X-AV-Client-Info | BD/DVD HOME THEATRE SYSTEM </nowiki>
 |-
-| SonySTR-5800ES.conf || Sony STR-DA5800ES || <nowiki> STR-DA5800ES | X-AV-Client-Info | STR-DA5800ES </nowiki
+| SonySTR-5800ES.conf || Sony STR-DA5800ES || <nowiki> STR-DA5800ES | X-AV-Client-Info | STR-DA5800ES </nowiki>
 |-
 | Streamium.conf || Philips Streamium || KnOS/3.2
 |-
