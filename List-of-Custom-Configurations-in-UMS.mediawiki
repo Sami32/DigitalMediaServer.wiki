@@ -111,3 +111,5 @@ This table can also be used to cross reference "User-Agents" and see if yours wi
 | iPad-iPhone.conf || Apple iPad, iPhone, and iPod || <nowiki> 8player|yxplayer2|MPlayer |NSPlayer/|AirAV|AcePlayer </nowiki>
 |-
 |}
+
+Home: [https://github.com/UniversalMediaServer/UniversalMediaServer/wiki Home]
