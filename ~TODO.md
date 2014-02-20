@@ -5,7 +5,9 @@
 
 * [ X ] Import UniversalMediaServer.com FAQ to GitHub Wiki FAQ
 
-* [ X ] Import Comparison page (?)
+* [ X ] Import Comparison of Media Servers Matrix
+
+* [ X ] Build Custom Renderer Matrix
 
 * [___]Clean up Screenshot images  <-- this is a big one.
 
