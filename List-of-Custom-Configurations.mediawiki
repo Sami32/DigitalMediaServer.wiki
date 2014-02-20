@@ -37,75 +37,75 @@
 |-
 | N900.conf || Nokia N900
 |-
-| NetgearNeoTV.conf || 
+| NetgearNeoTV.conf || Netgear NeoTV
 |-
-| OPPOBDP83.conf || 
+| OPPOBDP83.conf || OPPO BDP-83
 |-
-| OPPOBDP93.conf || 
+| OPPOBDP93.conf || OPPO BDP-93
 |-
-| OnkyoTX-NR717.conf || 
+| OnkyoTX-NR717.conf || Onkyo TX-NR717
 |-
-| PS3.conf || 
+| PS3.conf || Sony Playstation 3
 |-
-| Panasonic.conf || 
+| Panasonic.conf || Panasonic TVs
 |-
-| PanasonicTX-L32V10E.conf || 
+| PanasonicTX-L32V10E.conf || Panasonic TX-L32V10E TV
 |-
-| Philips.conf || 
+| Philips.conf || Philips Aurea TV and Net TV
 |-
-| PhilipsPFL.conf || 
+| PhilipsPFL.conf || Philips PFL (40pfl8605h_12)
 |-
-| PopcornHour.conf || 
+| PopcornHour.conf || Popcorn Hour
 |-
-| Realtek.conf || 
+| Realtek.conf || Realtek media players (Asus O!Play, Xtreamer, AC Ryan PlayOn!HD, Brite-view CinemaTube.)
 |-
-| SMP-N100.conf || 
+| SMP-N100.conf || Sony SMP-N100
 |-
-| Samsung-SMT-G7400.conf || 
+| Samsung-SMT-G7400.conf || Samsung SMT-G7400 (a.k.a. UPC Horizon)
 |-
-| SamsungAllShare-D7000.conf || 
+| SamsungAllShare-D7000.conf || Samsung D7000 TVs
 |-
-| SamsungAllShare.conf || 
+| SamsungAllShare.conf || Samsung TVs with AllShare DLNA
 |-
-| SamsungMobile.conf || 
+| SamsungMobile.conf || Samsung Mobile Series - Galaxy S3, S4, Note, Note 2, and Note 3
 |-
-| SamsungWiseLink.conf || 
+| SamsungWiseLink.conf || Samsung WiseLink
 |-
-| SharpAquos.conf || 
+| SharpAquos.conf || Sharp Aquos TVs
 |-
-| Showtime3.conf || 
+| Showtime3.conf || Showtime 3
 |-
-| Showtime4.conf || 
+| Showtime4.conf || Showtime 4
 |-
-| SonyBluray.conf || 
+| SonyBluray.conf || Sony Blu-ray Players (2010 Bravia Internet Video-enabled models)
 |-
-| SonyHomeTheatreSystem.conf || 
+| SonyHomeTheatreSystem.conf || Sony Home Theatre Systems
 |-
-| SonySTR-5800ES.conf || 
+| SonySTR-5800ES.conf || Sony STR-DA5800ES
 |-
-| Streamium.conf || 
+| Streamium.conf || Philips Streamium
 |-
-| TelstraTbox.conf || 
+| TelstraTbox.conf || Telstra T-Box
 |-
-| VideoWebTV.conf || 
+| VideoWebTV.conf || VideoWeb TV
 |-
-| VizioSmartTV.conf || 
+| VizioSmartTV.conf || Vizio Smart TV
 |-
-| WDTVLive.conf || 
+| WDTVLive.conf || WD TV Live
 |-
-| WMP.conf || 
+| WMP.conf || Windows Media Player
 |-
-| XBMC.conf || 
+| XBMC.conf || Xbox Media Center
 |-
-| XBOX360.conf || 
+| XBOX360.conf || Xbox 360
 |-
-| YamahaRXA1010.conf || 
+| YamahaRXA1010.conf || Yamaha RX-A1010
 |-
-| YamahaRXV3900.conf || 
+| YamahaRXV3900.conf || Yamaha RX-V3900
 |-
-| YamahaRXV671.conf || 
+| YamahaRXV671.conf || Yamaha RX-V671
 |-
-| iPad-iPhone.conf || 
+| iPad-iPhone.conf || Apple iPad, iPhone, and iPod
 |-
 |}
 </div>
