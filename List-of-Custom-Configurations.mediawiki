@@ -1,0 +1,112 @@
+<div class="mw-collapsible-content">
+{| class="wikitable sortable"  
+|-
+! Renderer File !! Supported Hardware
+|-
+| AirPlayer.conf || iPhone App
+|-
+| Android.conf || Android in General
+|-
+| BlackBerryPlayBook-KalemSoftMP.conf || KalemSoft Media Player on BlackBerry PlayBook
+|-
+| Bravia4500.conf || Sony Bravia 4500 Series
+|-
+| Bravia5500.conf || Sony Bravia 5500 Series
+|-
+| BraviaEX.conf || Sony Bravia EX500/EX700 series
+|-
+| BraviaEX620.conf || Sony Bravia EX620 series
+|-
+| BraviaHX.conf || Sony Bravia HX series TVs
+|-
+| BraviaW.conf || Sony Bravia W series TVs
+|-
+| DLinkDSM510.conf || D-Link DSM-510
+|-
+| DirecTVHR.conf || H23-600, H25-500, HR34-700 (Genie), HR24-500 (DVR)
+|-
+| FreeboxHD.conf || Freebox HD
+|-
+| FreecomMusicPal.conf || Freecom MusicPal webradio client
+|-
+| Kuro.conf || Pioneer Kuro
+|-
+| LG-42LA644V.conf || LG 42LA644V Smart TV
+|-
+| LGST600.conf || LG 600ST Smart TV Upgrader
+|-
+| N900.conf || Nokia N900
+|-
+| NetgearNeoTV.conf || 
+|-
+| OPPOBDP83.conf || 
+|-
+| OPPOBDP93.conf || 
+|-
+| OnkyoTX-NR717.conf || 
+|-
+| PS3.conf || 
+|-
+| Panasonic.conf || 
+|-
+| PanasonicTX-L32V10E.conf || 
+|-
+| Philips.conf || 
+|-
+| PhilipsPFL.conf || 
+|-
+| PopcornHour.conf || 
+|-
+| Realtek.conf || 
+|-
+| SMP-N100.conf || 
+|-
+| Samsung-SMT-G7400.conf || 
+|-
+| SamsungAllShare-D7000.conf || 
+|-
+| SamsungAllShare.conf || 
+|-
+| SamsungMobile.conf || 
+|-
+| SamsungWiseLink.conf || 
+|-
+| SharpAquos.conf || 
+|-
+| Showtime3.conf || 
+|-
+| Showtime4.conf || 
+|-
+| SonyBluray.conf || 
+|-
+| SonyHomeTheatreSystem.conf || 
+|-
+| SonySTR-5800ES.conf || 
+|-
+| Streamium.conf || 
+|-
+| TelstraTbox.conf || 
+|-
+| VideoWebTV.conf || 
+|-
+| VizioSmartTV.conf || 
+|-
+| WDTVLive.conf || 
+|-
+| WMP.conf || 
+|-
+| XBMC.conf || 
+|-
+| XBOX360.conf || 
+|-
+| YamahaRXA1010.conf || 
+|-
+| YamahaRXV3900.conf || 
+|-
+| YamahaRXV671.conf || 
+|-
+| iPad-iPhone.conf || 
+|-
+|}
+</div>
+</div>
