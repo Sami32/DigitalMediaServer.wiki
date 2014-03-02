@@ -1,1 +1,0 @@
-@subjunk, @sharkhunter or @skeptical or @valib or even @optimus
