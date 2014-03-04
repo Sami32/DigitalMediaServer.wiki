@@ -10,7 +10,7 @@
 ## Install [UMSBuilder][2]
 Extract the contents to a folder that you can remember to. 
 
-Run one time the **Build for Windows.bat** so that the **Code** gets pulled fomr the Repo and built locally on your machine. 
+Run one time the `Build for Windows.bat` so that the **Code** gets pulled from the Repo and built locally on your machine. 
 
 ## Install [Netbeans][1]
 There are several flavors to download and install:
