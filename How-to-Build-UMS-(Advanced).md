@@ -24,6 +24,14 @@ I chose ALL because "why not right?"
 
 ![Open Code folder](http://content.screencast.com/users/DeFlanko/folders/Snagit/media/4cdfa828-2498-47b6-b9be-d08d34292329/03.04.2014-14.00.png)
 
+![Fetch all Branches](http://content.screencast.com/users/DeFlanko/folders/Snagit/media/23836499-35b0-4f10-b6ee-fc3d6e8985d7/03.04.2014-14.03.png)
+
+![Fetch 2](http://content.screencast.com/users/DeFlanko/folders/Snagit/media/c24692e8-e10b-42fb-9295-fd27e86561e1/03.04.2014-14.04.png)
+
+![Fetch 3](http://content.screencast.com/users/DeFlanko/folders/Snagit/media/b1a1adae-d868-473d-a5e8-8f788b4539aa/03.04.2014-14.05.png)
+
+
+
 
 [1]:https://netbeans.org/downloads/
 [2]:http://sourceforge.net/projects/unimediaserver/files/Official%20Releases/Windows/UMSBuilder-1.6.zip/download
