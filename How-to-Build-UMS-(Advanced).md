@@ -6,8 +6,10 @@
 * Slight knowledge on [how GitHub works][3]...
 
 ## Install [Netbeans][1]
-there are several flavors to download and install
+There are several flavors to download and install:
+
 **Java SE**, **Java EE,** **C/C++**, **HTML5 & PHP**, and **All**
+
 I chose ALL because "why not right?"
 
 ## Configure Netbeans to look to the UMS repo
