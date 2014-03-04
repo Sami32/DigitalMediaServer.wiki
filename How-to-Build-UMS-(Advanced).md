@@ -20,7 +20,9 @@ There are several flavors to download and install:
 I chose ALL because "why not right?"
 
 ## Configure Netbeans to look to the Code Folder
+![Open Project](http://content.screencast.com/users/DeFlanko/folders/Snagit/media/cde09078-54c2-4339-b981-1cd00e7e62d6/03.04.2014-13.57.png)
 
+![Open Code folder](http://content.screencast.com/users/DeFlanko/folders/Snagit/media/4cdfa828-2498-47b6-b9be-d08d34292329/03.04.2014-14.00.png)
 
 
 [1]:https://netbeans.org/downloads/
