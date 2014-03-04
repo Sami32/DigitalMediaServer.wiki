@@ -36,7 +36,7 @@ I chose ALL because "why not right?"
 
 ![Build Success](http://content.screencast.com/users/DeFlanko/folders/Snagit/media/ce6aab7d-4e38-4c96-a986-d6d8ca0f1115/03.04.2014-15.17.png)
 
-
+![Double click to install](http://content.screencast.com/users/DeFlanko/folders/Snagit/media/a031537d-95bc-49a0-aca5-4adf96d1aeb5/03.04.2014-15.19.png)
 
 
 [1]:https://netbeans.org/downloads/
