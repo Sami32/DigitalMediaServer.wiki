@@ -34,6 +34,8 @@ I chose ALL because "why not right?"
 
 ![Wait for MAKENSIS](http://content.screencast.com/users/DeFlanko/folders/Snagit/media/d049c554-bf2b-4e98-a53f-4855fc413fdf/03.04.2014-15.16.png)
 
+![Build Success](http://content.screencast.com/users/DeFlanko/folders/Snagit/media/ce6aab7d-4e38-4c96-a986-d6d8ca0f1115/03.04.2014-15.17.png)
+
 
 
 
