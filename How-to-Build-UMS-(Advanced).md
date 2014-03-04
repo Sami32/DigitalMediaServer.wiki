@@ -30,6 +30,10 @@ I chose ALL because "why not right?"
 
 ![Fetch 3](http://content.screencast.com/users/DeFlanko/folders/Snagit/media/b1a1adae-d868-473d-a5e8-8f788b4539aa/03.04.2014-14.05.png)
 
+![Build with Dependencies ](http://content.screencast.com/users/DeFlanko/folders/Snagit/media/28c92f9a-5fc3-4bbe-a2c1-1d1e25c16435/03.04.2014-15.15.png)
+
+![Wait for MAKENSIS](http://content.screencast.com/users/DeFlanko/folders/Snagit/media/d049c554-bf2b-4e98-a53f-4855fc413fdf/03.04.2014-15.16.png)
+
 
 
 
