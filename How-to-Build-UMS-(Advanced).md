@@ -71,7 +71,7 @@ _same steps as above, just this time_
 
 ![Select Branch](http://content.screencast.com/users/DeFlanko/folders/Snagit/media/e4555fc5-5962-4d3f-8b6b-d6cf93cdc44d/03.04.2014-18.49.png)
 
-* Compile like above at this point...
+* [Compile like above][5] at this point...
 
 * Done!
 
@@ -80,3 +80,4 @@ _same steps as above, just this time_
 [2]:http://sourceforge.net/projects/unimediaserver/files/Official%20Releases/Windows/UMSBuilder-1.6.zip/download
 [3]:https://github.com/UniversalMediaServer/UniversalMediaServer.git
 [4]:http://bit.ly/1fFdP0I
+[5]:https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/How-to-Build-UMS-(Advanced)#wiki-build-ums
