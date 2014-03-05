@@ -9,7 +9,7 @@ _This page is under construction and up for discussion how to be laid out._
 
 ### [FAQ][3]
 
-### [How to Complie UMS][5]
+### [How to Compile UMS][5]
 
 ### [Todo List][20]
 ***
