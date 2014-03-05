@@ -10,7 +10,7 @@
 ## Install [UMSBuilder][2]
 Extract the contents to a folder that you can remember to. 
 
-Run one time the `Build for Windows.bat` so that the **Code** gets pulled from the Repo and built locally on your machine. 
+Run one time the `Build for Windows.bat` so that the **Code** gets pulled from the Repo and built locally on your machine. (This step is a must for the first time Netbeans/UMS builder/user as this will setup all external dependencies. If you miss this step you will not be able to build UMS in Netbeans)  
 
 ## Install [Netbeans][1]
 There are several flavors to download and install:
