@@ -63,7 +63,18 @@ I chose ALL because "why not right?"
 
 _same steps as above, just this time_
 
-Right Click on `Universal Media Server`-->`Git`-->`Branch\Tag`-->`Switch To Branch` 
+* Right Click on `Universal Media Server`-->`Git`-->`Branch\Tag`-->`Switch To Branch`
+
+![Switch Branch](http://content.screencast.com/users/DeFlanko/folders/Snagit/media/850074a5-e40e-487f-8ab7-916db05b98c9/03.04.2014-18.47.png)
+
+* Click the `Branch` dropdown and select the Branch you desire.
+
+![Select Branch](http://content.screencast.com/users/DeFlanko/folders/Snagit/media/e4555fc5-5962-4d3f-8b6b-d6cf93cdc44d/03.04.2014-18.49.png)
+
+* Compile like above at this point...
+
+* Done!
+
 
 [1]:https://netbeans.org/downloads/
 [2]:http://sourceforge.net/projects/unimediaserver/files/Official%20Releases/Windows/UMSBuilder-1.6.zip/download
