@@ -7,7 +7,7 @@ _This page is under construction and up for discussion how to be laid out._
 
 ### [Built-in App Help][2]
 
-### [FAQ][3]
+### [Application FAQ][3]
 
 ### [How to Compile UMS][5]
 
