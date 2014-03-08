@@ -6,13 +6,14 @@ UMS can be extended with plugins. A plugin file can be installed by copying it i
 
 Below is a list of popular plugins for UMS.
 
-  * Channel: 
-  * GrooveShark: 
-  * Last.fm: [http://ps3mediaserver.org/forum/viewtopic.php?f=4&amp;t=721&amp;p=12810#p12810][1]
-  * Media monkey: 
+  * [Jumpy][6] - [Forum Support Thread][7]
+  * [Channels Plugin][8] - [Forum Support Thread][9]
+  * [GrooveShark][10] - [Forum Support Thread][11]
+  * [Last.fm][1]
+  * [MediaMonkey][12]
   * MovieInfo: 
   * PMSEncoder: 
-  * Shutdown (Windows only): [http://ps3mediaserver.org/forum/viewtopic.php?f=12&amp;t=6117][2]
+  * [Shutdown (Windows only)][2]
   * Soundcloud: 
   * Uitzending Gemist (Dutch TV web streams): 
 
@@ -27,4 +28,12 @@ Below is a list of popular plugins for UMS.
    [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/links
    [4]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/coreavc
    [5]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/index
+   [6]: https://github.com/skeptical/jumpy
+   [7]: http://www.universalmediaserver.com/forum/viewtopic.php?f=6&t=288
+   [8]: https://github.com/SharkHunter/Channel/
+   [9]: http://www.universalmediaserver.com/forum/viewtopic.php?f=6&t=78
+   [10]: https://github.com/SharkHunter/GSPMS/downloads
+   [11]: http://www.universalmediaserver.com/forum/viewtopic.php?f=6&t=291&hilit=GrooveShark
+   [12]: https://sites.google.com/site/elbotijomm/home/ps3mediaserver-mods
+   
   
