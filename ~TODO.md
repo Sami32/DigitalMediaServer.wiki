@@ -11,8 +11,7 @@
 
 * [___] Clean up Screenshot images  <-- this is a big one.
 
-* [___] Move Image fiels form Screencast.com to "somwhere else..."
-        -- Currently they have bandwidth restrictions on, this is an issue. 
+* [ X ] Move "NEW" Image files from Screencast.com to Universalmediaserver.com
 
 Home: [Home][1]
    [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki
