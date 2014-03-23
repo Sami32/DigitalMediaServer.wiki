@@ -13,5 +13,7 @@
 
 * [ X ] Move "NEW" Image files from Screencast.com to Universalmediaserver.com
 
+* [   ] Figure out how to move locally hosted Helpfiles out of the Application and point to The wiki (??)
+
 Home: [Home][1]
    [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki
