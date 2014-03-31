@@ -38,9 +38,9 @@
 
 # Build instructions
 
-The latest release of PS3 Media Server can be downloaded from: http://www.ps3mediaserver.org/
+The latest release of Universal Media Server can be downloaded from: http://www.universalmediaserver.com/
 
-This document describes how to build PS3 Media Server from the source files.
+This document describes how to build Universal Media Server from the source files.
 The following software packages are required:
 
 * The Java JDK (the JRE is not enough)
@@ -56,8 +56,8 @@ install all required software and how to build PMS for each operating system.
 If all required software packages are installed, the following commands will
 download the latest sources and build PMS:
 
-    git clone git://github.com/ps3mediaserver/ps3mediaserver.git
-    cd ps3mediaserver
+    git clone git://github.com/universalmediaserver/universalmediaserver.git
+    cd universalmediaserver
     mvn package
 
 The result will be built in the "target" directory:
@@ -152,8 +152,8 @@ Nothing to do.
 
 ## 5. Download the PMS source code
 
-    git clone git://github.com/ps3mediaserver/ps3mediaserver.git
-    cd ps3mediaserver
+    git clone git://github.com/universalmediaserver/universalmediaserver.git
+    cd universalmediaserver
 
 ## 6. Resolve and install external libraries
 
@@ -186,14 +186,14 @@ These last two commands can easily be automated using a script e.g.:
 ### Windows
 
     rem build-pms.bat
-    start /D ps3mediaserver /wait /b git pull
-    start /D ps3mediaserver /wait /b mvn package
+    start /D universalmediaserver /wait /b git pull
+    start /D universalmediaserver /wait /b mvn package
 
 ### Linux, Mac OS X &c.
 
     #!/bin/sh
     # build-pms.sh
-    cd ps3mediaserver
+    cd universalmediaserver
     git pull
     mvn package
 
@@ -265,4 +265,4 @@ the "osx" profile explicity:
 
 Now that you have a build environment set up, you can start hacking on
 PMS. Instructions and tips for developing/patching PMS can be found
-[here](https://github.com/ps3mediaserver/ps3mediaserver/blob/master/DEVELOP.md).
+[here](https://github.com/universalmediaserver/universalmediaserver/wiki/DEVELOP.md).
