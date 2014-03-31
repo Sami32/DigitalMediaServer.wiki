@@ -107,7 +107,7 @@ On Windows:
 
 For more information, see http://help.github.com/line-endings/
 
-See [BUILD.md](https://github.com/universalmediaserver/universalmediaserver/blob/master/BUILD.md)
+See [BUILD](https://github.com/universalmediaserver/universalmediaserver/wiki/BUILD)
 for instructions on how to set up your local development environment.
 
 ## Thanks and acknowledgements
@@ -118,3 +118,4 @@ Thanks to the following developers and companies for providing tools used in UMS
 * ej-technologies for [JProfiler](http://www.ej-technologies.com/products/jprofiler/overview.html) - Java Profiler [Open Source License](http://www.ej-technologies.com/buy/jprofiler/openSource/enter)
 * JetBrains for [IntelliJ IDEA](https://www.jetbrains.com/idea/) - Java IDE [Open Source Project Development License](https://www.jetbrains.com/idea/opensource/license.html)
 * [IzPack](http://izpack.org/) - used to package the Mac OS X application
+* PS3 Media Server Community
