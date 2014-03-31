@@ -2,13 +2,13 @@
 
 ## Instructions for developers
 
-The [build instructions](https://github.com/ps3mediaserver/ps3mediaserver/blob/master/BUILD.md)
-describe how to build the latest version of PMS from its
+The [build instructions](https://github.com/universalmediaserver/universalmediaserver/blob/master/BUILD.md)
+describe how to build the latest version of UMS from its
 sources. For most people this will be enough to keep up to date with the latest
 official developments. However, GitHub also makes it very simple for developers
-to fork their own version of the official PMS sources to add their own tweaks
+to fork their own version of the official UMS sources to add their own tweaks
 or features. GitHub facilitates submitting these features as "Pull Requests" to
-the official PMS development team.
+the official UMS development team.
 
 This section describes how to set up your own fork and how to work with it from
 Eclipse (other IDEs should require similar configuration).
@@ -19,7 +19,7 @@ Eclipse (other IDEs should require similar configuration).
 
 * Fix the Git line endings on your machine (http://help.github.com/line-endings/).
 
-* Go to the GitHub PMS repo (https://github.com/ps3mediaserver/ps3mediaserver)
+* Go to the GitHub UMS repo (https://github.com/universalmediaserver/universalmediaserver)
    and press the "Fork" button on the top right of the page to create your own
    forked repository of the official sources.
 
@@ -27,7 +27,7 @@ Eclipse (other IDEs should require similar configuration).
    on the main page of your repository. It should be something like this
    (replace YOURNAME with your actual GitHub name):
 
-        git clone git@github.com:YOURNAME/ps3mediaserver.git YOURNAME
+        git clone git@github.com:YOURNAME/universalmediaserver.git YOURNAME
 
 You now have the new repository on your local machine. It is time to set up an
 integrated development environment to work with it. The steps below explain how
@@ -66,17 +66,17 @@ Verify that your project is now under Git control. Press the right mouse
 button on the project and under "Team" you now see all options to work with
 Git.
 
-You can build PMS from Eclipse:
+You can build UMS from Eclipse:
 
 * Create a new run configuration under "Run > Run Configurations...", right
-   mouse button on "Maven Build", select "New", Name: `Build PMS`, Goals:
+   mouse button on "Maven Build", select "New", Name: `Build UMS`, Goals:
    `package`. Select the tab "JRE" and add the following VM arguments
    `-Xmx1500m -XX:MaxPermSize=256m`. Finally, press the "Apply" button.
 
-You will want to run PMS from Eclipse while developing. This is how you do it:
+You will want to run UMS from Eclipse while developing. This is how you do it:
 
 * Create a new run configuration under "Run > Run Configurations...", right
-   mouse button on "Maven Build", select "New", Name: `Run PMS`, Base
+   mouse button on "Maven Build", select "New", Name: `Run UMS`, Base
    directory: `${project_loc}`, Goals: "test", Profiles: `run-from-eclipse`.
    Select the tab "JRE" and add VM arguments `-Xmx1500m -XX:MaxPermSize=256m`.
    Finally, press the "Apply" button.
@@ -90,7 +90,7 @@ When you are satisfied with your commits and want to publish them to your
 repository at GitHub, you can press the right mouse button on the project and
 select "Team > Push to Upstream".
 
-If you would like to contribute to the PMS project, you can send a "Pull
+If you would like to contribute to the UMS project, you can send a "Pull
 Request" to the development team. See the help on GitHub for more details
 (http://help.github.com/send-pull-requests/).
 
@@ -109,12 +109,12 @@ On Windows:
 
 For more information, see http://help.github.com/line-endings/
 
-See [BUILD.md](https://github.com/ps3mediaserver/ps3mediaserver/blob/master/BUILD.md)
+See [BUILD.md](https://github.com/universalmediaserver/universalmediaserver/blob/master/BUILD.md)
 for instructions on how to set up your local development environment.
 
 ## Thanks and acknowledgements
 
-Thanks to the following developers and companies for providing tools used in PMS development:
+Thanks to the following developers and companies for providing tools used in UMS development:
 
 * [DocToc](https://github.com/thlorenz/doctoc) - a tool used to generate TOCs for some of our Markdown documents
 * ej-technologies for [JProfiler](http://www.ej-technologies.com/products/jprofiler/overview.html) - Java Profiler [Open Source License](http://www.ej-technologies.com/buy/jprofiler/openSource/enter)
