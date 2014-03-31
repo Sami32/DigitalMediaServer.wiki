@@ -19,10 +19,10 @@
 		- [Windows](#windows-3)
 		- [Linux](#linux-3)
 		- [Mac OS X](#mac-os-x-3)
-	- [5. Download the PMS source code](#5-download-the-pms-source-code)
+	- [5. Download the UMS source code](#5-download-the-UMS-source-code)
 	- [6. Resolve and install external libraries](#6-resolve-and-install-external-libraries)
 	- [7. Update to the latest source (optional)](#7-update-to-the-latest-source-optional)
-	- [8. Compile the latest version of PMS](#8-compile-the-latest-version-of-pms)
+	- [8. Compile the latest version of UMS](#8-compile-the-latest-version-of-UMS)
 	- [Automatic builds](#automatic-builds)
 		- [Windows](#windows-4)
 		- [Linux, Mac OS X &c.](#linux-mac-os-x-&c)
@@ -49,12 +49,12 @@ The following software packages are required:
 * External libraries
 
 Read the [Full instructions](#full-instructions) section for a complete explanation of how to
-install all required software and how to build PMS for each operating system.
+install all required software and how to build UMS for each operating system.
 
 # Short instructions
 
 If all required software packages are installed, the following commands will
-download the latest sources and build PMS:
+download the latest sources and build UMS:
 
     git clone git://github.com/universalmediaserver/universalmediaserver.git
     cd universalmediaserver
@@ -62,9 +62,9 @@ download the latest sources and build PMS:
 
 The result will be built in the "target" directory:
 
-* Windows: `PMS-setup-full.exe`, `PMS-setup-full-x64.exe` and `PMS-setup-without-jre.exe`
-* Linux: `pms-linux-generic-x.xx.x.tar.gz`
-* Mac OS X: `pms-setup-macosx-x.xx.x.tar.gz`
+* Windows: `UMS-setup-full.exe`, `UMS-setup-full-x64.exe` and `UMS-setup-without-jre.exe`
+* Linux: `UMS-linux-generic-x.xx.x.tar.gz`
+* Mac OS X: `UMS-setup-macosx-x.xx.x.tar.gz`
 
 # Full instructions
 
@@ -150,7 +150,7 @@ Nothing to do.
 
 Nothing to do.
 
-## 5. Download the PMS source code
+## 5. Download the UMS source code
 
     git clone git://github.com/universalmediaserver/universalmediaserver.git
     cd universalmediaserver
@@ -163,21 +163,21 @@ These are needed by the build process:
     mvn com.savage7.maven.plugins:maven-external-dependency-plugin:install-external
 
 At this point all required software packages are present.
-PMS is now ready to be built.
+UMS is now ready to be built.
 
 ## 7. Update to the latest source (optional)
 
     git pull
 
-## 8. Compile the latest version of PMS
+## 8. Compile the latest version of UMS
 
     mvn package
 
 The resulting binaries will be built in the "target" directory:
 
-* Windows: `PMS-setup-full.exe`, `PMS-setup-full-x64.exe` and `PMS-setup-without-jre.exe`
-* Linux:   `pms-linux-generic-x.xx.x.tar.gz`
-* Mac OS X: `pms-setup-macosx-x.xx.x.tar.gz`
+* Windows: `UMS-setup-full.exe`, `UMS-setup-full-x64.exe` and `UMS-setup-without-jre.exe`
+* Linux:   `UMS-linux-generic-x.xx.x.tar.gz`
+* Mac OS X: `UMS-setup-macosx-x.xx.x.tar.gz`
 
 ## Automatic builds
 
@@ -185,14 +185,14 @@ These last two commands can easily be automated using a script e.g.:
 
 ### Windows
 
-    rem build-pms.bat
+    rem build-UMS.bat
     start /D universalmediaserver /wait /b git pull
     start /D universalmediaserver /wait /b mvn package
 
 ### Linux, Mac OS X &c.
 
     #!/bin/sh
-    # build-pms.sh
+    # build-UMS.sh
     cd universalmediaserver
     git pull
     mvn package
@@ -200,14 +200,14 @@ These last two commands can easily be automated using a script e.g.:
 # Cross-compilation
 
 By default, `mvn package` builds an installer or distibution file for the
-platform it is being compiled on e.g. `PMS-setup-full.exe` on Windows and a tarball on Linux.
+platform it is being compiled on e.g. `UMS-setup-full.exe` on Windows and a tarball on Linux.
 
 As an optional step, releases for other platforms can be built.
 
 ## Building the Windows binaries
 
-The Windows installers (`PMS-setup-full.exe`, `PMS-setup-full-x64.exe` and `PMS-setup-without-jre.exe`) and Windows executable
-(`PMS.exe`) can be built on non-Windows platforms.
+The Windows installers (`UMS-setup-full.exe`, `UMS-setup-full-x64.exe` and `UMS-setup-without-jre.exe`) and Windows executable
+(`UMS.exe`) can be built on non-Windows platforms.
 
 First of all, you'll need to have the `makensis` binary installed. On Debian/Ubuntu,
 this can be done with:
@@ -264,5 +264,5 @@ the "osx" profile explicity:
 # Instructions for developers
 
 Now that you have a build environment set up, you can start hacking on
-PMS. Instructions and tips for developing/patching PMS can be found
+UMS. Instructions and tips for developing/patching UMS can be found
 [here](https://github.com/universalmediaserver/universalmediaserver/wiki/DEVELOP.md).
