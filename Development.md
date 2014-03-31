@@ -1,5 +1,3 @@
-# Development
-
 ## Instructions for developers
 
 The [build instructions](https://github.com/universalmediaserver/universalmediaserver/wiki/BUILD)
