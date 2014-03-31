@@ -1,6 +1,6 @@
 ##### Please note this is for advanced users
 
-**Prerequisite(s)**
+**Prerequisites**
 * Install [Netbeans][1]
 * Install [UMSBuilder][2]
 * The UMS GitHub Repo path that can be copied from [here][3]
