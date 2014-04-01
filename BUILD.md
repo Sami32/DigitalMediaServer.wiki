@@ -62,7 +62,7 @@ download the latest sources and build UMS:
 
 The result will be built in the "target" directory:
 
-* Windows: `UMS-setup-full.exe`, `UMS-setup-full-x64.exe` and `UMS-setup-without-jre.exe`
+* Windows: `UMS-setup.exe`
 * Linux: `UMS-linux-generic-x.xx.x.tar.gz`
 * Mac OS X: `UMS-setup-macosx-x.xx.x.tar.gz`
 
@@ -175,7 +175,7 @@ UMS is now ready to be built.
 
 The resulting binaries will be built in the "target" directory:
 
-* Windows: `UMS-setup-full.exe`, `UMS-setup-full-x64.exe` and `UMS-setup-without-jre.exe`
+* Windows: `UMS-setup.exe`
 * Linux:   `UMS-linux-generic-x.xx.x.tar.gz`
 * Mac OS X: `UMS-setup-macosx-x.xx.x.tar.gz`
 
@@ -206,7 +206,7 @@ As an optional step, releases for other platforms can be built.
 
 ## Building the Windows binaries
 
-The Windows installers (`UMS-setup-full.exe`, `UMS-setup-full-x64.exe` and `UMS-setup-without-jre.exe`) and Windows executable
+The Windows installers (`UMS-setup.exe`) and Windows executable
 (`UMS.exe`) can be built on non-Windows platforms.
 
 First of all, you'll need to have the `makensis` binary installed. On Debian/Ubuntu,
