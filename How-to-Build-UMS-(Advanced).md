@@ -1,12 +1,15 @@
 ##### Please note this is for advanced users
 
 **Prerequisites**
+* Install [Java JDK] [6]
 * Install [Netbeans][1]
 * Install [UMSBuilder][2]
 * The UMS GitHub Repo path that can be copied from [here][3]
 * Slight knowledge on [how GitHub works][4]...
 
 ***
+## Install [Java JDK] [6]
+
 ## Install [UMSBuilder][2]
 Extract the contents to a folder that you can remember to. 
 
@@ -81,3 +84,4 @@ _same steps as above, just this time_
 [3]:https://github.com/UniversalMediaServer/UniversalMediaServer.git
 [4]:http://bit.ly/1fFdP0I
 [5]:https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/How-to-Build-UMS-(Advanced)#wiki-build-ums
+[6]:http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html
