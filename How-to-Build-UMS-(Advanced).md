@@ -19,7 +19,7 @@ There are several flavors to download and install:
 
 I chose ALL because "why not right?"
 
-You can install Netbeans with the commandline argument "--javahome XXX" to use the JDK downloaded with UMSBuilder-1.6
+You can install Netbeans with the commandline argument "--javahome XXX" to use the JDK downloaded with UMSBuilder-1.6. For example:
 
 `netbeans-8.0-windows.exe --javahome C:\path-to-extracted-UMSBuilder-1.6\JDK-1.7.25\`
 
