@@ -10,6 +10,7 @@ After installing Java Runtime you can install Universal Media Server. Double-cli
 
 ![UMS Welcome Screen](https://raw.githubusercontent.com/Optimusprimeums/UniversalMediaServer/new_images/src/main/external-resources/documentation/images/Welcome.png)
 ![UMS Install Destination](https://raw.githubusercontent.com/Optimusprimeums/UniversalMediaServer/new_images/src/main/external-resources/documentation/images/Install_Destination.png)
+
 If you want to put UMS somewhere other than it's default location enter it here, if not select **Next**
 ***
 
