@@ -11,8 +11,9 @@ After installing Java Runtime you can install Universal Media Server. Double-cli
 ![UMS Welcome Screen](https://raw.githubusercontent.com/Optimusprimeums/UniversalMediaServer/new_images/src/main/external-resources/documentation/images/Welcome.png)
 ![UMS Install Destination](https://raw.githubusercontent.com/Optimusprimeums/UniversalMediaServer/new_images/src/main/external-resources/documentation/images/Install_Destination.png)
 
-![setupwin3.jpg][4]
-
+![UMS Advanced Settings](https://raw.githubusercontent.com/Optimusprimeums/UniversalMediaServer/new_images/src/main/external-resources/documentation/images/Advanced_settings.png)
+This Setup page allows advanced users to change the Java Heap values and conduct a clean UMS install (wipes out any previous UMS saved values, e.g Shared Folders etc.).
+Caution: Only change Java Heap values if you know what your doing, UMS uses default values that have been tested over time.   
 ![setupwin4.jpg][5]
 
 ## Installation and start of UMS on Linux
