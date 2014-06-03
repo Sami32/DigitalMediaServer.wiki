@@ -18,12 +18,15 @@ If you want to put UMS somewhere other than it's default location enter it here,
 
 This Setup page allows advanced users to change the Java Heap values and conduct a clean UMS install (wipes out any previous UMS saved values, e.g Shared Folders etc.). Select **Next** to continue
 
-Caution: Only change Java Heap values if you know what your doing, UMS uses default values that have been tested over time. 
+**Caution**: Only change Java Heap values if you know what your doing, UMS uses default values that have been tested over time. 
 ***
 ![UMS Installing](https://raw.githubusercontent.com/Optimusprimeums/UniversalMediaServer/new_images/src/main/external-resources/documentation/images/Installing.png)
 
 UMS will Install, this process could take 2-3 mins.
 ***
+![UMS Finished Installing](https://raw.githubusercontent.com/Optimusprimeums/UniversalMediaServer/new_images/src/main/external-resources/documentation/images/Finished.png)
+
+UMS has finished installing. Select **Finish** to run UMS, To create a shortcut Check the appropriate Check box and Select **Finish**.
 ## Installation and start of UMS on Linux
 
 You also need to have Java installed on Linux. You should set environment variable JAVA_HOME to JRE installation path. After that you have to decompress the setup archive for Linux with:
@@ -47,15 +50,15 @@ You can either use packages from your Linux distrubution or compile the tools by
 
 First start up and login to your PS3 or other viewing device. This will allow UMS to detect it on the network.
 
-After your device has started up, start UMS. UMS tries to detect available media renderers:
+After your device has started up, start UMS. UMS tries to detect available Media Devices:
 
-![pms-searching.jpg][6]
+![UMS Start Searching for Renderers](https://raw.githubusercontent.com/Optimusprimeums/UniversalMediaServer/new_images/src/main/external-resources/documentation/images/UMS_Start_search.png)
 
 UMS should automatically detect your device. After about 10 seconds, you should see this message:
 
-![pms-eng-status2.jpg][7]
+![UMS Connected](https://raw.githubusercontent.com/Optimusprimeums/UniversalMediaServer/new_images/src/main/external-resources/documentation/images/UMS_Connected.png)
 
-UMS has sucessfully detected your PS3 and connected with it. As a result, UMS should now appear on the cross media bar (XMB) of your PS3:
+UMS has sucessfully detected your Media Device and connected with it. As a result, UMS should now appear on the cross media bar (XMB) of your PS3 or your connected Media Device (TV etc.) :
 
 ![ps3-server.jpg][8]
 
@@ -71,9 +74,9 @@ For example: if you choose "Photo" and open your media server you will see a fol
 
 # Troubleshooting
 
-UMS should automatically detect your device and display it. In some cases UMS does not detect your PS3:
+UMS should automatically detect your device and display it. In some cases UMS does not detect your PS3/Media Device:
 
-![pms-eng-status1.jpg][10]
+![UMS Not Connected](https://raw.githubusercontent.com/Optimusprimeums/UniversalMediaServer/new_images/src/main/external-resources/documentation/images/UMS-eng-status1.png)
 
 ## Basic analysis
 
