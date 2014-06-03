@@ -8,7 +8,7 @@ Java programming language is a requirement for UMS. Therefore you need to instal
 
 After installing Java Runtime you can install Universal Media Server. Double-click the setup file and follow the instructions.
 
-![https://raw.githubusercontent.com/Optimusprimeums/UniversalMediaServer/new_images/src/main/external-resources/documentation/images/Welcome.png][2]
+![](https://raw.githubusercontent.com/Optimusprimeums/UniversalMediaServer/new_images/src/main/external-resources/documentation/images/Welcome.png)
 
 ![setupwin2.jpg][3]
 
