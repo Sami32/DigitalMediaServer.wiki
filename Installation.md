@@ -20,9 +20,10 @@ This Setup page allows advanced users to change the Java Heap values and conduct
 
 Caution: Only change Java Heap values if you know what your doing, UMS uses default values that have been tested over time. 
 ***
-  
-![setupwin4.jpg][5]
+![UMS Installing](https://raw.githubusercontent.com/Optimusprimeums/UniversalMediaServer/new_images/src/main/external-resources/documentation/images/Installing.png)
 
+UMS will Install, this process could take 2-3 mins.
+***
 ## Installation and start of UMS on Linux
 
 You also need to have Java installed on Linux. You should set environment variable JAVA_HOME to JRE installation path. After that you have to decompress the setup archive for Linux with:
