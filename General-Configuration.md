@@ -23,7 +23,7 @@ Use IP-filter
 ## Advanced HTTP and system settings
 
 HTTP Engine V2
-    New engine to improve network performance and provide better support for alternate streaming clients. The code is still considered to be unstable, so use with caution.
+    New engine to improve network performance and provide better support for alternate streaming clients. 
 Prevent OS from sleeping when streaming
     Checking this checkbox will make sure that the computer will not go to standby mode while streaming.
 Default renderer when automatic detection fails
