@@ -51,7 +51,7 @@ hide_video_settings = false
 * **UMS.deny**
 
    The whitelist can only modify the rootfolder appearance. But if you have mixed things (you have 10 folder but only one should be restricted to the kids). To control access to individual folders (or media) you can use the UMS.deny. It works as follows:
-Add a file called *UMS.deny* to the same dir as your *UMS.conf* and to that file add ```tag.[name|file|sys]=regex```
+Add a file called **UMS.deny** to the same dir as your *UMS.conf* and to that file add ```tag.[name|file|sys]=regex```
 For each folder/file that should be added UMS will apply the regexp to the name, filename or system name and if the regexp matches the folder/file will NOT be added.
    For example 
    ```ini
@@ -72,7 +72,7 @@ etc.
 * **Pin-code**
 
    All the above methods restricts access from various renders. But if you can get access to a render that is allowed to see a folder those methods will not help you (if the kids has access to the living room tv which have access to all media then they have access to that media). The Pin-code solves this issue. It allows you to hide folders/media behind a pin code which you must enter FROM the render. By default the input is a sequence of digits (0-9) just like an ATM code. I strongly suggests that you use digit based codes as it becomes hard to "type" in from the render. But if you are extra paranoid you can add letters. It works as follows:
-   Add a file called *UMS.codes* to the same dir as your *UMS.conf* and to that file add ```regexp,code``` where regexp is a regular expression just like in UMS.deny and code is the code that will grant access to the folder/media.
+   Add a file called **UMS.codes** to the same dir as your *UMS.conf* and to that file add ```regexp,code``` where regexp is a regular expression just like in UMS.deny and code is the code that will grant access to the folder/media.
    There is no length regulation on the code.
    For example:
    ```ini
