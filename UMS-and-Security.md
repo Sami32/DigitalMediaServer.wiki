@@ -108,6 +108,6 @@ folders = c:\kids\stuff, c:\kids\otherstuff
   * Previous: [General Configuration][2]
   * Top: [Help][3]
 
-   [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Navigation-Share
-   [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/General-Configuration
-   [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/index
+[1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Navigation-Share
+[2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/General-Configuration
+[3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/index
