@@ -101,13 +101,13 @@ device = uuid:7744ff6c-541f-48a8-0878-05fdebf240db
 server_name = Kid Stuff
 folders = c:\kids\stuff, c:\kids\otherstuff
 ```
-
+ 
 * * *
 
   * Next: [Navigation Share][1]
   * Previous: [General Configuration][2]
   * Top: [Help][3]
 
-[1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Navigation-Share
-[2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/General-Configuration
-[3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/index
+   [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Navigation-Share
+   [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/General-Configuration
+   [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/index
