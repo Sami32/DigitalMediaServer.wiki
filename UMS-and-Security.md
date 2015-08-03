@@ -12,7 +12,7 @@ UMS is a DLNA server (as you might know). Now DLNA is a protocol that doesn't ha
 
    Whitelisting is a method that allows you to customize the rootfolder on a per render basis. This makes it possible to share different folder sets to different renders. It works as follow:
 To your *UMS.conf* (currently no GUI options) you add lines of format ```tag.option = value```
-where tag is either an IP address or a render name. The render name should with spaces changed to **_** (underscore) instead.
+where tag is either an IP address or a render name. The render name should be with spaces changed to **_** (underscore) instead.
    The option is one of 
    ```ini
 folders
