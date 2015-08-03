@@ -3,12 +3,12 @@ UMS is a DLNA server (as you might know). Now DLNA is a protocol that doesn't ha
 ## UMS 4+
 
 
-* **IP-Filter**
+* ### **IP-Filter**
 
    IP-filtering is the most restrictive method that UMS provides. To use you supply a list of IP-addresses that will simply be blocked. A render whose address matches an address in the list will simply gets it's traffic discarded (very early by UMS). It will not be able to access ANY folders (it will not even see a root folder). Use this method to block out the kids altogether.
 
 
-* **Whitelist**
+* ### **Whitelist**
 
    Whitelisting is a method that allows you to customize the rootfolder on a per render basis. This makes it possible to share different folder sets to different renders. It works as follow:
 To your *UMS.conf* (currently no GUI options) you add lines of format ```tag.option = value```
@@ -48,7 +48,7 @@ hide_video_settings = false
    If an option is not present it will fallback to the "global" config or if that isn't present to the default value.
 
 
-* **UMS.deny**
+* ### **UMS.deny**
 
    The whitelist can only modify the rootfolder appearance. But if you have mixed things (you have 10 folder but only one should be restricted to the kids). To control access to individual folders (or media) you can use the UMS.deny. It works as follows:
 Add a file called **UMS.deny** to the same dir as your *UMS.conf* and to that file add ```tag.[name|file|sys]=regex```
@@ -69,7 +69,7 @@ etc.
 
 ## UMS 5+
 
-* **Pin-code**
+* ### **Pin-code**
 
    All the above methods restricts access from various renders. But if you can get access to a render that is allowed to see a folder those methods will not help you (if the kids has access to the living room tv which have access to all media then they have access to that media). The Pin-code solves this issue. It allows you to hide folders/media behind a pin code which you must enter FROM the render. By default the input is a sequence of digits (0-9) just like an ATM code. I strongly suggests that you use digit based codes as it becomes hard to "type" in from the render. But if you are extra paranoid you can add letters. It works as follows:
    Add a file called **UMS.codes** to the same dir as your *UMS.conf* and to that file add ```regexp,code``` where regexp is a regular expression just like in UMS.deny and code is the code that will grant access to the folder/media.
@@ -83,7 +83,7 @@ etc.
 
 
 
-* **Custom Device Configuration** *(experimental)*
+* ### **Custom Device Configuration**
 
    Any configuration property can also be set on a per-device basis by creating a custom device configuration to override the default UMS settings (for full details see [Creating a Custom Device Configuration](https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Creating-a-custom-device-configuration)). For example, to customize the kids' TV:
   * Click the '*Customize this device*' button in the top right of the renderer's gui popup panel and specify a name for the configuration.
