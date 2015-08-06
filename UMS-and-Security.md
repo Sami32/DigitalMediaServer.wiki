@@ -5,7 +5,7 @@ UMS is a DLNA server (as you might know). Now DLNA is a protocol that doesn't ha
 
 * ### **IP-Filter**
 
-   IP-filtering is the most restrictive method that UMS provides. To use you supply a list of IP-addresses that will simply be blocked. A render whose address matches an address in the list will simply gets it's traffic discarded (very early by UMS). It will not be able to access ANY folders (it will not even see a root folder). Use this method to block out the kids altogether.
+   IP-filtering is the most restrictive method that UMS provides. To use you supply a list of IP-addresses that will simply be blocked. A render whose address matches an address in the list will simply gets its traffic discarded (very early by UMS). It will not be able to access ANY folders (it will not even see a root folder). Use this method to block out the kids altogether.
 
 
 * ### **Whitelist**
@@ -79,7 +79,7 @@ etc.
 .*private.*,1234
 ```
    Will force you to enter a code if the folder/media contains the word "private" and the correct code is 1234.
-   The code then stays vaild for 4 hours (if you don't change that time).
+   The code then stays valid for 4 hours (if you don't change that time).
 
 
 
