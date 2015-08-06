@@ -1,20 +1,15 @@
 UMS is a DLNA server (as you might know). Now DLNA is a protocol that doesn't have any real notion of a "user". You don't have to "logon" to your TV for example. This leads to that all renders gets access to the same data. This might not be what you want. For example if you have two folders kids_safe and kids_unsafe you might want restrict the renders in the kids room to only have access to the kids_safe folder. UMS provides a number of methods to control the access.
 
-## UMS 4+
+UMS 4+
 
+IP-Filter
 
-* ### **IP-Filter**
+IP-filtering is the most restrictive method that UMS provides. To use you supply a list of IP-addresses that will simply be blocked. A render whose address matches an address in the list will simply gets its traffic discarded (very early by UMS). It will not be able to access ANY folders (it will not even see a root folder). Use this method to block out the kids altogether.
 
-   IP-filtering is the most restrictive method that UMS provides. To use you supply a list of IP-addresses that will simply be blocked. A render whose address matches an address in the list will simply gets it's traffic discarded (very early by UMS). It will not be able to access ANY folders (it will not even see a root folder). Use this method to block out the kids altogether.
+Whitelist
 
+Whitelisting is a method that allows you to customize the rootfolder on a per render basis. This makes it possible to share different folder sets to different renders. It works as follow: To your UMS.conf (currently no GUI options) you add lines of format tag.option = value where tag is either an IP address or a render name. The render name should be with spaces changed to _ (underscore) instead. The option is one of
 
-* ### **Whitelist**
-
-   Whitelisting is a method that allows you to customize the rootfolder on a per render basis. This makes it possible to share different folder sets to different renders. It works as follow:
-To your *UMS.conf* (currently no GUI options) you add lines of format ```tag.option = value```
-where tag is either an IP address or a render name. The render name should be with spaces changed to **_** (underscore) instead.
-   The option is one of 
-   ```ini
 folders
 vfolders
 plugins
@@ -22,92 +17,53 @@ web
 recent
 new_media
 hide_set
-```
-   The value is option dependent. The last 4 are boolean values. for folders and virtualfolders it is a list of folders. for plugins it's a list of allowed plugins
+The value is option dependent. The last 4 are boolean values. for folders and virtualfolders it is a list of folders. for plugins it's a list of allowed plugins
 
-   Example
-   ```ini
+Example
+
 folders = 
 hide_video_settings = false
 192.168.1.1.folders = c:\\child_safe
 192.168.1.1.plugins = SafePlugin
 192.168.1.1.hide_set = true
 192.168.1.1.recent = true
-```
-   This will for IP address *192.168.1.1*:
-  * Share the folder *c:\child_safe*
-  * Only allow it to use plugin *SafePlugin*
-  * Hide the *Server Settings* folder
-  * Hide the *Recently played* list
+This will for IP address 192.168.1.1:
 
-   All other renders will use the "global" settings i.e. see all folders, and the *Server Settings* and all Plugins.
+Share the folder c:\child_safe
+Only allow it to use plugin SafePlugin
+Hide the Server Settings folder
+Hide the Recently played list
+All other renders will use the "global" settings i.e. see all folders, and the Server Settings and all Plugins.
 
-   Note that the plugin list (a comma separated list) is which plugins are ALLOWED and case sensitive. To allow all plugins except on you have to list all except the one that shouldn't be there
-(If you have plugins A,B,C,D and want to allow access to A,C,D then add ```192.168.1.1.plugins = A,C,D```).
+Note that the plugin list (a comma separated list) is which plugins are ALLOWED and case sensitive. To allow all plugins except on you have to list all except the one that shouldn't be there (If you have plugins A,B,C,D and want to allow access to A,C,D then add 192.168.1.1.plugins = A,C,D).
 
-   If an option is not present it will fallback to the "global" config or if that isn't present to the default value.
+If an option is not present it will fallback to the "global" config or if that isn't present to the default value.
 
+UMS.deny
 
-* ### **UMS.deny**
+The whitelist can only modify the rootfolder appearance. But if you have mixed things (you have 10 folder but only one should be restricted to the kids). To control access to individual folders (or media) you can use the UMS.deny. It works as follows: Add a file called UMS.deny to the same dir as your UMS.conf and to that file add tag.[name|file|sys]=regex For each folder/file that should be added UMS will apply the regexp to the name, filename or system name and if the regexp matches the folder/file will NOT be added. For example
 
-   The whitelist can only modify the rootfolder appearance. But if you have mixed things (you have 10 folder but only one should be restricted to the kids). To control access to individual folders (or media) you can use the UMS.deny. It works as follows:
-Add a file called **UMS.deny** to the same dir as your *UMS.conf* and to that file add ```tag.[name|file|sys]=regex```
-For each folder/file that should be added UMS will apply the regexp to the name, filename or system name and if the regexp matches the folder/file will NOT be added.
-   For example 
-   ```ini
 192.168.1.1.name=.*private.*
-```
-   will remove all folders/files which has the word *private* in it.
-   ```ini
+will remove all folders/files which has the word private in it.
+
 192.168.1.1.file=c:\\tst.*
-```
-   will remove all files that have *c:\tst* in their path
-etc.
+will remove all files that have c:\tst in their path etc.
 
-   If no rule in the deny file matches the file/folder is added.
+If no rule in the deny file matches the file/folder is added.
 
+UMS 5+
 
-## UMS 5+
+Pin-code
 
-* ### **Pin-code**
+All the above methods restricts access from various renders. But if you can get access to a render that is allowed to see a folder those methods will not help you (if the kids has access to the living room tv which have access to all media then they have access to that media). The Pin-code solves this issue. It allows you to hide folders/media behind a pin code which you must enter FROM the render. By default the input is a sequence of digits (0-9) just like an ATM code. I strongly suggests that you use digit based codes as it becomes hard to "type" in from the render. But if you are extra paranoid you can add letters. It works as follows: Add a file called UMS.code to the same dir as your UMS.conf and to that file add regexp,code where regexp is a regular expression just like in UMS.deny and code is the code that will grant access to the folder/media. There is no length regulation on the code. For example:
 
-   All the above methods restricts access from various renders. But if you can get access to a render that is allowed to see a folder those methods will not help you (if the kids has access to the living room tv which have access to all media then they have access to that media). The Pin-code solves this issue. It allows you to hide folders/media behind a pin code which you must enter FROM the render. By default the input is a sequence of digits (0-9) just like an ATM code. I strongly suggests that you use digit based codes as it becomes hard to "type" in from the render. But if you are extra paranoid you can add letters. It works as follows:
-   Add a file called **UMS.code** to the same dir as your *UMS.conf* and to that file add ```regexp,code``` where regexp is a regular expression just like in UMS.deny and code is the code that will grant access to the folder/media.
-   There is no length regulation on the code.
-   For example:
-   ```ini
 .*private.*,1234
-```
-   Will force you to enter a code if the folder/media contains the word "private" and the correct code is 1234.
-   The code then stays vaild for 4 hours (if you don't change that time).
+Will force you to enter a code if the folder/media contains the word "private" and the correct code is 1234. The code then stays valid for 4 hours (if you don't change that time).
 
+Custom Device Configuration
 
+Any configuration property can also be set on a per-device basis by creating a custom device configuration to override the default UMS settings (for full details see Creating a Custom Device Configuration). For example, to customize the kids' TV:
 
-* ### **Custom Device Configuration**
+Click the 'Customize this device' button in the top right of the renderer's gui popup panel and specify a name for the configuration.
+In the new conf file that opens up add any settings you wish to override for the TV, e.g. to change the server name and specify different folders:
 
-   Any configuration property can also be set on a per-device basis by creating a custom device configuration to override the default UMS settings (for full details see [Creating a Custom Device Configuration](https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Creating-a-custom-device-configuration)). For example, to customize the kids' TV:
-  * Click the '*Customize this device*' button in the top right of the renderer's gui popup panel and specify a name for the configuration.
-  * In the new conf file that opens up add any settings you wish to override for the TV, e.g. to change the server name and specify different folders:
-    ```ini
-#----------------------------------------------------------------------------
-# Custom Device profile
-# See PS3.conf for descriptions of all possible renderer options
-# and UMS.conf for program options.
-
-# Options in this file override the default settings for the specific Sony Bravia EX device(s) listed below.
-# Specify devices by uuid (or address if no uuid), separated by commas if more than one.
-
-device = uuid:7744ff6c-541f-48a8-0878-05fdebf240db
-server_name = Kid Stuff
-folders = c:\kids\stuff, c:\kids\otherstuff
-```
- 
-* * *
-
-  * Next: [Navigation Share][1]
-  * Previous: [General Configuration][2]
-  * Top: [Help][3]
-
-   [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Navigation-Share
-   [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/General-Configuration
-   [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/index
