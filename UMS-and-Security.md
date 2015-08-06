@@ -55,7 +55,7 @@ Add a file called **UMS.deny** to the same dir as your *UMS.conf* and to that fi
 For each folder/file that should be added UMS will apply the regexp to the name, filename or system name and if the regexp matches the folder/file will NOT be added.
    For example 
    ```ini
-192.168.1.1.name=*.private.*
+192.168.1.1.name=.*private.*
 ```
    will remove all folders/files which has the word *private* in it.
    ```ini
@@ -72,11 +72,11 @@ etc.
 * ### **Pin-code**
 
    All the above methods restricts access from various renders. But if you can get access to a render that is allowed to see a folder those methods will not help you (if the kids has access to the living room tv which have access to all media then they have access to that media). The Pin-code solves this issue. It allows you to hide folders/media behind a pin code which you must enter FROM the render. By default the input is a sequence of digits (0-9) just like an ATM code. I strongly suggests that you use digit based codes as it becomes hard to "type" in from the render. But if you are extra paranoid you can add letters. It works as follows:
-   Add a file called **UMS.codes** to the same dir as your *UMS.conf* and to that file add ```regexp,code``` where regexp is a regular expression just like in UMS.deny and code is the code that will grant access to the folder/media.
+   Add a file called **UMS.code** to the same dir as your *UMS.conf* and to that file add ```regexp,code``` where regexp is a regular expression just like in UMS.deny and code is the code that will grant access to the folder/media.
    There is no length regulation on the code.
    For example:
    ```ini
-*.private.*,1234
+.*private.*,1234
 ```
    Will force you to enter a code if the folder/media contains the word "private" and the correct code is 1234.
    The code then stays vaild for 4 hours (if you don't change that time).
