@@ -157,7 +157,7 @@ Nothing to do.
 
 ## 6. Resolve and install external libraries
 
-These are needed by the build process:
+This is needed by the build process:
 
     mvn external:install
 
