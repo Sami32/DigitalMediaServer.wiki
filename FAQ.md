@@ -151,7 +151,7 @@ The steps below explain how to create a basic .conf file.
   1. Shut down UMS.
   2. Create a directory named "backup" and copy all .conf files in the "renderers" directory to it.
   3. Remove all .conf files from the "renderers" directory.
-  4. Choose the .conf file that matches your device most. For example, if your Samsung TV is not recognized, "Samsung.conf" might be a good place to start from. If you do not know which one to choose, pick "PS3.conf" as starting point.
+  4. Choose the .conf file that matches your device most. For example, if your Samsung TV is not recognized, "Samsung.conf" might be a good place to start from. If you do not know which one to choose, pick "DefaultRenderer.conf" as starting point.
 
   5. Copy the chosen .conf file to the "renderers" directory and rename it as your device.
   6. Open your .conf file with your favorite text editor. Look for the line that defines "UserAgentSearch" and change it to:
