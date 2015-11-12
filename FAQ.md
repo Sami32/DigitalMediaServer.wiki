@@ -143,7 +143,7 @@ When UMS does not recognize your device properly, it means none of the renderer 
 The result is that UMS displays an "Unknown Renderer" or an unrelated device, and since it does not know the possibilities of your renderer, it cannot provide optimized output for your device.
 
 **Solution:**
-You can try creating your own renderer configuration file. For a detailed description of all available options in a configuration file, examine the file "[PS3.conf][26]".
+You can try creating your own renderer configuration file. For a detailed description of all available options in a configuration file, examine the file "[DefaultRenderer.conf][26]".
 The steps below explain how to create a basic .conf file.
 
 
@@ -274,7 +274,7 @@ Home: [Home][23]
    [23]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki
    [24]: http://www.codecguide.com/download_k-lite_codec_pack_mega.htm
    [25]: http://en.wikipedia.org/wiki/Environment_variable
-   [26]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/renderers/PS3.conf
+   [26]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/renderers/DefaultRenderer.conf
    [27]: http://www.universalmediaserver.com/forum/viewforum.php?f=5
    [28]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/btn_donateCC_LG.gif
    [29]: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=86EZ3CGNMZB5G
