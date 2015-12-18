@@ -234,7 +234,7 @@ You can uncomment other settings if you are not sure they would work for your de
 
 
   15. Start UMS and connect your device to it. UMS should recognize it now. If your device is not recognized, return to step 14
-  16. Try to open media. If it does not work, try different settings for the "TranscodeVideo" and "TranscodeAudio" options in your .conf file. See "[PS3.conf][26]" for a detailed description of the options.
+  16. Try to open media. If it does not work, try different settings for the "TranscodeVideo" and "TranscodeAudio" options in your .conf file. See "[DefaultRenderer.conf][26]" for a detailed description of the options.
 
 From there on, you can tune your .conf file by adding "Supported" lines and configuring more options. Use the backup .conf files of similar devices for inspiration.
 
