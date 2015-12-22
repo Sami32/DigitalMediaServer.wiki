@@ -34,7 +34,7 @@ You also need to have Java installed on Linux. You should set environment variab
 &gt;
 &gt;     tar xzf filename.tgz
 
-You have to install MPlayer, MEncoder, FFmpeg and tsMuxeR. If you like to stream web content also install VLC. Make sure that all binaries of these tools can be found via PATH variable. Start a shell, cd to your installation directory and start UMS with:
+Installing MPlayer (with MEncoder) is recommended for subtitles and DVD support. If you like to stream web content also install VLC. Make sure that all binaries of these tools can be found via PATH variable. Start a shell, cd to your installation directory and start UMS with:
 
 &gt;
 &gt;     ./UMS.sh
