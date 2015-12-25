@@ -34,7 +34,12 @@ You also need to have Java installed on Linux. You should set environment variab
 &gt;
 &gt;     tar xzf filename.tgz
 
-Installing MPlayer (with MEncoder) is recommended for subtitles and DVD support. If you like to stream web content also install VLC. Make sure that all binaries of these tools can be found via PATH variable. Start a shell, cd to your installation directory and start UMS with:
+The following packages are recommended and will automatically be used by UMS if they are installed:
+* **[MediaInfo](http://mediaarea.net/en/MediaInfo)** is recommended for more accurate detection of media information.
+* **[MPlayer](http://www.mplayerhq.hu/design7/news.html)** (with MEncoder) is recommended for subtitles and DVD support.
+* **[VLC Media Player](http://www.videolan.org/vlc/index.html)** is recommended for web content streaming.
+
+Make sure that all binaries of these tools can be found via PATH variable. Start a shell, cd to your installation directory and start UMS with:
 
 &gt;
 &gt;     ./UMS.sh
@@ -43,8 +48,6 @@ Check permissions and set them if necessary with:
 
 &gt;
 &gt;     chmod ug%2Bx UMS.sh
-
-You can either use packages from your Linux distrubution or compile the tools by yourself. Sometimes distributors do not set important compiler options, e.g. scaling support for FFmpeg. So I recommend you to compile it from source.
 
 ## Starting UMS
 
