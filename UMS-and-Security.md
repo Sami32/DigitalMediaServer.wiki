@@ -5,9 +5,9 @@ UMS is a DLNA server (as you might know). Now DLNA is a protocol that doesn't ha
 
 * ### **IP-Filter**
 
-   IP-filtering is the most restrictive method that UMS provides. To use you supply a comma-separated list of IP-addresses that will simply be blocked. A render whose address matches an address in the list will simply gets its traffic discarded (very early by UMS). It will not be able to access ANY folders (it will not even see a root folder). Use this method to block out the kids altogether. See description of ```ip_filter``` in [UMS.conf](https://github.com/UniversalMediaServer/UniversalMediaServer/blob/master/src/main/external-resources/UMS.conf) for more details.
+   IP-filtering is the most restrictive method that UMS provides. To use you supply a comma-separated list of IP-addresses that are allowed to connect. A render whose address does not match the entries in the list will simply get its traffic discarded (very early by UMS). It will not be able to access ANY folders (it will not even see a root folder). Use this method to block out the kids altogether. See description of ```ip_filter``` in [UMS.conf](https://github.com/UniversalMediaServer/UniversalMediaServer/blob/master/src/main/external-resources/UMS.conf) for more details.
 
-   Example to block 2 addresses
+   Example to allow only 2 addresses
    ```ini
 ip_filter = 192.168.1.4, 192.168.1.32
    ```
