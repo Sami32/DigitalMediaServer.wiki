@@ -95,7 +95,7 @@ etc.
     ```ini
 #----------------------------------------------------------------------------
 # Custom Device profile
-# See PS3.conf for descriptions of all possible renderer options
+# See DefaultRenderer.conf for descriptions of all possible renderer options
 # and UMS.conf for program options.
 
 # Options in this file override the default settings for the specific Sony Bravia EX device(s) listed below.
