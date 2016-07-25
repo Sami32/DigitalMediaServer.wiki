@@ -1,6 +1,6 @@
 UMS can be launched with command line arguments. These arguments can either be used from the command line directly, be used from scripts or be used from shortcuts. The Universal Media Server (Select Profile) shortcut made by the Universal Media Server Windows installer is an example of this (launched with the profiles argument).  UMS  will be used as an abbreviation for Universal Media Server in the rest of this document.
 
-# **Arguments**
+### Arguments
 
 * `headless` - This starts UMS without a GUI. It can be useful for running UMS in the background without any user interface, but be aware that under Windows there is no other way than using the task manager to stop UMS again. This option in most useful under Linux, where you can stop UMS again simply by pressing Ctrl + c. If no graphical environment is available, UMS will automatically start in this mode.
 * `console` - This is identical to headless.
