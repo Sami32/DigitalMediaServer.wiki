@@ -15,6 +15,7 @@ Universal Media Server (UMS) is a [DLNA][1] compliant [UPnP][2] Media Server. Or
     * [VLC media player][10]
     * [AviSynth][11]
     * [CoreAVC][12]
+  * [Command line arguments][22]
   * [Plugins][13]
   * [Pushing Media to a Renderer][21]
   * [Frequently Asked Questions (FAQ)][14]
@@ -79,3 +80,4 @@ DeFlanko used a Conversion tool "HTML to Markdown" with the help of this tool fo
    [19]: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=86EZ3CGNMZB5G
    [20]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/UMS-and-Security
    [21]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Pushing-Media-to-a-Renderer
+   [22]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Command line arguments
