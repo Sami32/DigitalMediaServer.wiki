@@ -31,5 +31,4 @@ Other files will be looked for in `~/.config/UMS`
 
 **N.B.** It's only a work in progress...
 
-You could also have a look at the forum:
-http://www.universalmediaserver.com/forum/viewtopic.php?f=10&t=8518
+You could also have a look at the [forum](http://www.universalmediaserver.com/forum/viewtopic.php?f=10&t=8518).
