@@ -1,7 +1,5 @@
-Installers for Windows and Mac OS X and tarballs for Linux can be found at:
-
-    http://sourceforge.net/projects/unimediaserver/files/Official%20Releases/
-
+Installers for Windows and Mac OS X and tarballs for Linux can be found
+[here](http://sourceforge.net/projects/unimediaserver/files/Official%20Releases/)
 ***
 
 To install UMS from the tarball on Linux, open a terminal and enter the
