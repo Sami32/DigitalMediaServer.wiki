@@ -4,7 +4,8 @@ Installers for Windows and Mac OS X and tarballs for Linux can be found
 
 To install UMS from the tarball on Linux, open a terminal and enter the
 following commands (replace <version> with the version you're installing):
-Note: These instructions have been tested on Ubuntu 12.04, but something similar
+
+(Note: These instructions have been tested on Ubuntu 12.04, but something similar
 should work on most Unix distributions)
 
 #### 1. Install the dependencies (this only needs to be done once):
@@ -27,6 +28,7 @@ should work on most Unix distributions)
     ./UMS.sh
 
 UMS accesses some files in the ums-<version> directory (the working directory).
+
 Other files will be looked for in `~/.config/UMS`
 
 **N.B.** It's only a work in progress...
