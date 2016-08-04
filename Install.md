@@ -75,5 +75,5 @@ If wget isn't installed, run: sudo apt-get install wget
 UMS accesses some files in the ums-<version> directory (the working directory).  
 Other files will be looked for in `~/.config/UMS`
 
-**N.B.** It's only a work in progress...  
+:warning: It's only a work in progress...  
 You could also have a look on the [forum](http://www.universalmediaserver.com/forum/viewtopic.php?f=10&t=8518).
