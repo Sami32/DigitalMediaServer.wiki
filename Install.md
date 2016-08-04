@@ -3,8 +3,7 @@ Installers for Windows and Mac OS X and tarballs for Linux can be found
 ***
 
 To install UMS from the tarball on Linux, open a terminal and enter the
-following commands (replace <version> with the version you're installing):
-
+following commands (replace <version> with the version you're installing):  
 (Note: These instructions have been tested on Ubuntu 12.04, but something similar
 should work on most Unix distributions)
 
@@ -27,10 +26,8 @@ should work on most Unix distributions)
     cd ums-<version>
     ./UMS.sh
 
-UMS accesses some files in the ums-<version> directory (the working directory).
-
+UMS accesses some files in the ums-<version> directory (the working directory).  
 Other files will be looked for in `~/.config/UMS`
 
-**N.B.** It's only a work in progress...
-
+**N.B.** It's only a work in progress...  
 You could also have a look on the [forum](http://www.universalmediaserver.com/forum/viewtopic.php?f=10&t=8518).
