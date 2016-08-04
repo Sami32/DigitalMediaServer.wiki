@@ -7,22 +7,18 @@ following commands (replace <version> with the version you're installing):
 (Note: These instructions have been tested on Ubuntu 12.04, but something similar
 should work on most Unix distributions)
 
-#### 1. Install the dependencies (this only needs to be done once):
-
+#### 1. Install the dependencies (this only needs to be done once):  
     sudo apt-get install mediainfo openjdk-7-jre
     # you can also optionally install dcraw and VLC: sudo apt-get install dcraw vlc
 
-#### 2. Download the tarball:
-
+#### 2. Download the tarball:  
     # if wget isn't installed, run: sudo apt-get install wget
     wget http://sourceforge.net/projects/unimediaserver/files/Official%20Releases/Windows/UMS-<version>.tgz/download
 
-#### 3. Extract the tarball into a ums-<version> directory:
-
+#### 3. Extract the tarball into a ums-<version> directory:  
     tar xzvf ums-<version>.tgz
 
-#### 4. Run (note: UMS should NOT be run as root):
-
+#### 4. Run (note: UMS should NOT be run as root):  
     cd ums-<version>
     ./UMS.sh
 
