@@ -15,12 +15,12 @@ If the package isn't found, make sure to run ```apt-get update``` to make sure t
 To install openjdk-7 run:  
 `sudo apt-get install openjdk-7-jre`  
 To install openjdk-8 run:  
-`sudo apt-get install openjdk-8-jre`
+`sudo apt-get install openjdk-8-jre`  
 - Install JVM on **Fedora, OpenSUSE, Mandriva, Red Hat/Centos** and derivates: The epel repo might be needed on some platforms.  
- To install openjdk-7 run:  
+   To install openjdk-7 run:  
 `sudo yum install java-1.7.0-openjdk`  
 To install openjdk-8 run:  
-`sudo yum install java-1.8.0-openjdk ` 
+`sudo yum install java-1.8.0-openjdk`  
 - Install JVM on **Arch**:  
 To install openjdk-7 run:  
 `sudo pacman -S jre7-openjdk`  
@@ -39,7 +39,7 @@ To install openjdk-8 run:
 Just omit one if you don't want that.  
 - Install dcraw and VLC on **Debian/Ubuntu** and derivates:  
 `sudo apt-get install dcraw vlc`  
-Install dcraw and VLC on **Fedora, OpenSUSE, Mandriva, Red Hat/Centos** and derivates:  
+- Install dcraw and VLC on **Fedora, OpenSUSE, Mandriva, Red Hat/Centos** and derivates:  
 `sudo yum install dcraw vlc`  
 - Install dcraw and VLC on **Arch** (extra repository must be enabled):  
 `sudo pacman -S dcraw vlc`
@@ -69,10 +69,10 @@ If wget isn't installed, run: sudo apt-get install wget
 `./UMS.sh`
 
 **The user may have to manually copying these files to his profile folder:**  
-- [x] _UMS.conf_  
-- [x] _WEB.conf_  
-- [x] _ffmpeg.webfilters_  
-- [x] _VirtualFolders.conf_  
+- [ ] _UMS.conf_  
+- [ ] _WEB.conf_  
+- [ ] _ffmpeg.webfilters_  
+- [ ] _VirtualFolders.conf_  
 
 UMS access some files in the ums-<version> directory (the working directory).  
 Other files will be looked for in `~/.config/UMS`
