@@ -3,7 +3,7 @@ _This page is a Living Document and should be treated as such - Please suggest a
 ***
 #### [Application FAQ][3]
 
-#### [Install instructions][9]
+#### [Linux install instructions][9]
 
 #### [Built-in App Help][2]
 
