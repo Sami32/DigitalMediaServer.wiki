@@ -68,7 +68,13 @@ If wget isn't installed, run: sudo apt-get install wget
 `cd ums-<version>`  
 `./UMS.sh`
 
-UMS accesses some files in the ums-<version> directory (the working directory).  
+**The user may have to manually copying these files to his profile folder:**  
+- [x] _UMS.conf_  
+- [x] _WEB.conf_  
+- [x] _ffmpeg.webfilters_  
+- [x] _VirtualFolders.conf_  
+
+UMS access some files in the ums-<version> directory (the working directory).  
 Other files will be looked for in `~/.config/UMS`
 
 :warning: Work in progress :construction:   
