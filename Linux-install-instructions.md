@@ -71,7 +71,7 @@ If wget isn't installed, run: sudo apt-get install wget
 #### 5. The user may have to manually copying these files to his profile folder:   
 - [ ] _UMS.conf_  
 - [ ] _WEB.conf_  
-- [ ] _ffmpeg.webfilters_  (used for trailers.apple.com, can be downloaded from [here](https://github.com/UniversalMediaServer/UniversalMediaServer/blob/master/src/main/external-resources/ffmpeg.webfilters))  
+- [ ] _ffmpeg.webfilters_  (used for trailers.apple.com) 
 - [ ] _VirtualFolders.conf_  
 
 UMS access some files in the ums-<version> directory (the working directory).  
