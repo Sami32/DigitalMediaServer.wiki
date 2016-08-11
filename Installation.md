@@ -49,6 +49,8 @@ Check permissions and set them if necessary with:
 &gt;
 &gt;     chmod ug%2Bx UMS.sh
 
+**Note**: More informations can be obtained [here](https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Linux-install-instructions)
+
 ## Starting UMS
 
 First start up and login to your PS3 or other viewing device. This will allow UMS to detect it on the network.
