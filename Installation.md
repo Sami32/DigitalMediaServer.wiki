@@ -49,7 +49,7 @@ Check permissions and set them if necessary with:
 &gt;
 &gt;     chmod ug%2Bx UMS.sh
 
-**Note**: More informations can be obtained [here](https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Linux-install-instructions)
+**Note**: More details can be obtained [here](https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Linux-install-instructions)
 
 ## Starting UMS
 
