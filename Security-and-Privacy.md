@@ -79,6 +79,9 @@ hide_recently_played_folder =true
 hide_new_media_folder =true
 hide_video_settings =true
 hide_transcode_folder =true
+hide_empty_folders =true
+hide_media_library_folder =true
+hide_live_subtitles_folder =true
 ```
 
 ## UMS 5+
