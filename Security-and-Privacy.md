@@ -73,7 +73,7 @@ etc.
 * ### Hiding folders  
 
    Control the visibility of the folders. These settings can be found in [UMS.conf](https://github.com/UniversalMediaServer/UniversalMediaServer/blob/master/src/main/external-resources/UMS.conf) file.  
-If you want hide some folders while browsing, just set their value to `true` or tick them in the _Navigation/Share Settings_ tab from the advanced GUI mode.
+If you want hide some folders while browsing, just set their value to true or tick them in the _Navigation/Share Settings_ tab from the advanced GUI mode.
    ```ini
 hide_recently_played_folder =true
 hide_new_media_folder =true
@@ -83,6 +83,7 @@ hide_empty_folders =true
 hide_media_library_folder =true
 hide_live_subtitles_folder =true
 ```
+If you want hide the **Web folder**, you will need to untick _Enable external network_ in _General Configuration_ tab from the advanced GUI mode or change the `external_network =` value to false in [UMS.conf](https://github.com/UniversalMediaServer/UniversalMediaServer/blob/master/src/main/external-resources/UMS.conf) file.
 
 ## UMS 5+
 
