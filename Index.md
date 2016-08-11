@@ -78,6 +78,6 @@ DeFlanko used a Conversion tool "HTML to Markdown" with the help of this tool fo
    [17]: http://fuckyeahmarkdown.com/
    [18]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki
    [19]: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=86EZ3CGNMZB5G
-   [20]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/UMS-and-Security
+   [20]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Security-and-Privacy
    [21]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Pushing-Media-to-a-Renderer
    [22]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Command-line-arguments
