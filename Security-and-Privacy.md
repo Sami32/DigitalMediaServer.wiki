@@ -70,6 +70,16 @@ etc.
 
    If no rule in the deny file matches the file/folder is added.
 
+* ### Hiding folders  
+
+Control the visibility of the folders. These settings can be found in [UMS.conf](https://github.com/UniversalMediaServer/UniversalMediaServer/blob/master/src/main/external-resources/UMS.conf) file.  
+If you want hide some folders while browsing, just set their value to `true` or tick them in the _Navigation/Share Settings_ tab from the advanced GUI mode.
+   ```ini
+hide_recently_played_folder =true
+hide_new_media_folder =true
+hide_video_settings =true
+hide_transcode_folder =true
+```
 
 ## UMS 5+
 
