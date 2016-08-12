@@ -10,7 +10,7 @@ should work on most Unix distributions)
   1. UMS requires a **Java Virtual Machine** to run. Which version depends on which binary package was downloaded.  
 UMS for Java 7 would need version 7 or newer, UMS for Java 8 would need version 8 or newer.  
 The most common JVM's to use on Linux is openjdk. Which, if any, of the packages that's available depends on your distro, it's version and what sources are enabled.  
-- Install JVM on **Debian/Ubuntu** and derivates: Debian 8 need to use backports to install openjdk-8 at the time of writing. It's not possible to cover all the sources needed for the different versions in this document.  
+- Install JVM on **Debian/[Ubuntu](https://help.ubuntu.com/community/Ps3MediaServer)** and derivates: Debian 8 need to use backports to install openjdk-8 at the time of writing. It's not possible to cover all the sources needed for the different versions in this document.  
 If the package isn't found, make sure to run ```apt-get update``` to make sure the sources are refreshed.  
 To install openjdk-7 run:  
 `sudo apt-get install openjdk-7-jre`  
@@ -21,7 +21,7 @@ To install openjdk-8 run:
 `sudo yum install java-1.7.0-openjdk`  
 To install openjdk-8 run:  
 `sudo yum install java-1.8.0-openjdk`  
-- Install JVM on **Arch**:  
+- Install JVM on **[Arch](https://wiki.archlinux.org/index.php/PS3_Mediaserver)**:  
 To install openjdk-7 run:  
 `sudo pacman -S jre7-openjdk`  
 To install openjdk-8 run:  
