@@ -66,7 +66,7 @@ DeFlanko used a Conversion tool "HTML to Markdown" with the help of this tool fo
    [5]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Installation
    [6]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/General-Configuration
    [7]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Navigation-Share
-   [8]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Tanscoding
+   [8]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Transcoding
    [9]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Applications
    [10]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/VideoLAN
    [11]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/AviSynth
