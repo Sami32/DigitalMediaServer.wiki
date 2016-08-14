@@ -66,7 +66,8 @@ If wget isn't installed, run: sudo apt-get install wget
 
 #### 4. Run (UMS should NOT be run as root):  
 `cd ums-<version>`  
-`./UMS.sh`
+`./UMS.sh`  
+**Note**: With Ubuntu you cannot start the UMS GUI via a standard SSH connection and expect to access it on the desktop afterwards.
 
 #### 5. The user may have to manually copying these files to his profile folder:   
 - [ ] _UMS.conf_  
