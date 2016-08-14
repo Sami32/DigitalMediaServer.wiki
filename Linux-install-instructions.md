@@ -78,4 +78,4 @@ UMS access some files in the ums-<version> directory (the working directory).
 Other files will be looked for in `~/.config/UMS`
 
 :warning: Work in progress :construction:   
-You could also have a look on the forum [here](http://www.universalmediaserver.com/forum/viewtopic.php?f=10&t=8518), and [there](http://www.universalmediaserver.com/forum/viewtopic.php?t=2761).
+You could also have a look on the forum [here](http://www.universalmediaserver.com/forum/viewtopic.php?f=10&t=8518) and [there](http://www.universalmediaserver.com/forum/viewtopic.php?t=2761).
