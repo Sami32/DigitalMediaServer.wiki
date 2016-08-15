@@ -23,7 +23,7 @@ Use LPCM for audio
 Choose whether or not the Pulse Code Modulation (PCM) audio format should be
 used instead of AC-3 with the MEncoder transcoding engine. Offers lossless
 transcoding quality but higher bitrate. Bandwidth requirements are about 1.5
-#Mbit/s for 2.0 and 4.6 Mbit/s for 5.1 audio. Not suitable for Wi-Fi
+Mbit/s for 2.0 and 4.6 Mbit/s for 5.1 audio. Not suitable for Wi-Fi
 streaming.
 Default: false
 audio_use_pcm =
@@ -153,129 +153,129 @@ Default: 10
 subtitles_ass_margin =
 
 Load subtitles
-### # --------------
-### # Choose whether UMS should check for external subtitles files with the same
-### # name as the media (*.srt, *.sub, *.ass, etc.).
-### # Default: true
-### autoload_external_subtitles =
+--------------
+Choose whether UMS should check for external subtitles files with the same
+name as the media (*.srt, *.sub, *.ass, etc.).
+Default: true
+autoload_external_subtitles =
 
-### # Color
-### # -----
-### # The integer value for the subtitles colour. GUI offers a palette to choose
-### # from that will generate a number. Default is empty, causing UMS to pick
-### # white.
-### # Default: ""
-### subtitles_color =
+color
+-----
+The integer value for the subtitles colour. GUI offers a palette to choose
+from that will generate a number. Default is empty, causing UMS to pick
+white.
+Default: ""
+subtitles_color =
 
-### # Force external subtitles
-### # ------------------------
-### # Whether we should force external subtitles with the same name as the media
-### # (*.srt, *.sub, *.ass, etc.) to display, regardless of whether language
-### # preferences disable them.
-### # Default: true
-### force_external_subtitles =
+Force external subtitles
+------------------------
+Whether we should force external subtitles with the same name as the media
+(*.srt, *.sub, *.ass, etc.) to display, regardless of whether language
+preferences disable them.
+Default: true
+force_external_subtitles =
 
-### # Use embedded style
-### # ------------------
-### # Whether the style rules defined by styled subtitles (ASS/SSA) should be
-### # followed (true) or overridden by our style rules (false).
-### # Default: true
-### use_embedded_subtitles_style =
+Use embedded style
+------------------
+Whether the style rules defined by styled subtitles (ASS/SSA) should be
+followed (true) or overridden by our style rules (false).
+Default: true
+use_embedded_subtitles_style =
 
-### # 3D subtitles depth (%)
-### # ----------------------
-### # The depth of the 3D subtitles.
-### # Note: This should be between "-2" and "+2".
-### # Default: "0"
-### 3d_subtitles_depth =
+3D subtitles depth (%)
+----------------------
+The depth of the 3D subtitles.
+Note: This should be between "-2" and "+2".
+Default: "0"
+3d_subtitles_depth =
 
-### # Live subtitles limit
-### # --------------------
-### # The maximum number of live subtitles results to show.
-### # Default: 20
-### live_subtitles_limit =
+Live subtitles limit
+--------------------
+The maximum number of live subtitles results to show.
+Default: 20
+live_subtitles_limit =
 
-### # Keep live subtitles
-### # -------------------
-### # Whether to keep downloaded live subtitles permanently.
-### # See live_subtitles_timeout below.
-### # Default: false
-### live_subtitles_keep =
+Keep live subtitles
+-------------------
+#Whether to keep downloaded live subtitles permanently.
+See live_subtitles_timeout below.
+Default: false
+live_subtitles_keep =
 
-### # Live subtitles timeout
-### # ----------------------
-### # Determines how many days to keep downloaded live subtitles.
-### # If live_subtitles_keep is true this setting is ignored.
-### # Default: 14
-### live_subtitles_timeout =
-### # Fontconfig/Embedded fonts
-### # -------------------------
-### # Whether FFmpeg should use fontconfig for its subtitles
-### # Default: false
-### ffmpeg_fontconfig =
+Live subtitles timeout
+----------------------
+Determines how many days to keep downloaded live subtitles.
+If live_subtitles_keep is true this setting is ignored.
+Default: 14
+live_subtitles_timeout =
+Fontconfig/Embedded fonts
+-------------------------
+Whether FFmpeg should use fontconfig for its subtitles
+Default: false
+ffmpeg_fontconfig =
 
-### # Defer to MEncoder when transcoding subtitles
-### # --------------------------------------------
-### # Whether FFmpeg should defer to MEncoder when there are subtitles that need
-### # to be transcoded.
-### # Both engines can handle subtitles, but MEncoder is more stable right now.
-### # Default: true
-### ffmpeg_mencoder_problematic_subtitles =
-### # ---< Subtitles settings >---------------------------------------------------
+Defer to MEncoder when transcoding subtitles
+--------------------------------------------
+Whether FFmpeg should defer to MEncoder when there are subtitles that need
+to be transcoded.
+Both engines can handle subtitles, but MEncoder is more stable right now.
+Default: true
+ffmpeg_mencoder_problematic_subtitles =
+---< Subtitles settings >---------------------------------------------------
 
-### # Use ASS/SSA subtitles styling
-### # -----------------------------
-### # Whether MEncoder should use ASS/SSA subtitles styling.
-### # Default: true
-### mencoder_ass =
+Use ASS/SSA subtitles styling
+-----------------------------
+Whether MEncoder should use ASS/SSA subtitles styling.
+Default: true
+mencoder_ass =
 
-### # Fontconfig/Embedded fonts
-### # -------------------------
-### # Default: true
-### mencoder_fontconfig =
+Fontconfig/Embedded fonts
+-------------------------
+Default: true
+mencoder_fontconfig =
 
-### # Plaintext subtitles settings: Font scale
-### # ----------------------------------------
-### # The subfont text scale parameter used for subtitling without ASS.
-### # Default: 3
-### mencoder_noass_scale =
+Plaintext subtitles settings: Font scale
+----------------------------------------
+The subfont text scale parameter used for subtitling without ASS.
+Default: 3
+mencoder_noass_scale =
 
-### # Plaintext subtitles settings: Font outline
-### # ------------------------------------------
-### # The subfont outline parameter used for subtitling without ASS.
-### # Default: 1
-### mencoder_noass_outline =
+Plaintext subtitles settings: Font outline
+------------------------------------------
+The subfont outline parameter used for subtitling without ASS.
+Default: 1
+mencoder_noass_outline =
 
-### # Plaintext subtitles settings: Font blur
-### # ---------------------------------------
-### # The subfont blur parameter used for subtitling without ASS.
-### # Default: 1
-### mencoder_noass_blur =
+Plaintext subtitles settings: Font blur
+---------------------------------------
+The subfont blur parameter used for subtitling without ASS.
+Default: 1
+mencoder_noass_blur =
 
-### # Plaintext subtitles settings: Margin (%)
-### # ----------------------------------------
-### # The subpos parameter used for subtitling without ASS.
-### # Default: 2
-### mencoder_noass_subpos =
+Plaintext subtitles settings: Margin (%)
+----------------------------------------
+The subpos parameter used for subtitling without ASS.
+Default: 2
+mencoder_noass_subpos =
 
-### # DVD/VOBsub subtitles quality (0-4) (higher is better)
-### # -----------------------------------------------------
-### # Default: 3
+DVD/VOBsub subtitles quality (0-4) (higher is better)
+-----------------------------------------------------
+Default: 3
 ### mencoder_vobsub_subtitle_quality =
 
-### # ----------------------------------------------------------------------------
-### # Transcoding Settings Tab: tsMuxeR Page
-### # ----------------------------------------------------------------------------
+----------------------------------------------------------------------------
+Transcoding Settings Tab: tsMuxeR Page
+----------------------------------------------------------------------------
 
-### # Force FPS parsed from FFmpeg in the meta file
-### # ---------------------------------------------
-### # Default: true
-### tsmuxer_forcefps =
+Force FPS parsed from FFmpeg in the meta file
+---------------------------------------------
+Default: true
+tsmuxer_forcefps =
 
-### # Mux all audio tracks
-### # --------------------
-### # Default: false
-### tsmuxer_mux_all_audiotracks =
+Mux all audio tracks
+--------------------
+Default: false
+tsmuxer_mux_all_audiotracks =
 
 
 ### https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes
