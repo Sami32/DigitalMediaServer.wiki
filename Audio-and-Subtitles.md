@@ -1,4 +1,5 @@
-## 1. Audio settings tab  
+## 1. Audio settings tab
+
 - **Maximum number of audio channels to output for AC-3 re-encoding**  
 The maximum number of channels used for AC-3 transcoding.  
 Do not change this value if you use MEncoder, even if you use 2.0 speakers, because of a MEncoder downmixing bug!  
@@ -26,33 +27,25 @@ supported by the AV receiver or amplifier.
 
 - **Audio language priority**  
 A comma-separated list of language codes ([ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)) that defines the priority for when choosing audio languages.  
-Where "und" stands for "undefined", "loc" for locale; an empty field will override the default values.  
+Where "und" stands for "undefined", "loc" for locale; if empty, the default values will be overridden.  
 The configuration by default is "eng,fre,jpn,ger,und".
 
 ## 2. Subtitles settings tab
 
 - **Subtitles language priority**  
-A comma-separated list of language codes that defines the priority for
-MEncoder when choosing subtitles languages, where "und" stands for
-"undefined". XXX Can be empty, which overrides the default value.
-Default: a localized list (e.g. "eng,fre,jpn,ger,und").
-subtitles_languages =
+A comma-separated list of language codes that defines the priority when choosing subtitles languages.  
+Where "und" stands for "undefined" and "*" for "all".  
+If empty, the default values will be overridden.
+The configuration by default is "eng,fre,jpn,ger,und".
 
-Forced language
---------------
-Default: "", which will let UMS pick the subtitles language.
-XXX Can be empty, which overrides the default value.
-forced_subtitle_language =
+- Forced language  
+By default this value is empty, which will let UMS pick the subtitles language.
 
-Forced tags
------------
-The tag string that identifies the subtitles language that will be forced
-upon MEncoder.
-Default: "forced"
-forced_subtitle_tags =
+- Forced tags  
+The tag string that identifies the subtitles language that will be forced.
+By default this value is set to "forced".
 
-Audio/subtitle language priority
---------------------------------
+- Audio/subtitle language priority  
 Determine the string of audio language and subtitles language pairs ordered
 by priority for MEncoder to try to match. Audio language and subtitles
 language should be comma separated as a pair; individual pairs should be
