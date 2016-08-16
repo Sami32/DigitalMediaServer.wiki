@@ -47,11 +47,10 @@ Partial search works, so defining "forc" will find also "forcé".
 Example: moviename.en-forced.srt
 
 - **Audio/subtitle language priority**  
-Determine the string of audio language and subtitles language pairs ordered
-by priority to try to match.  
+Determine the string of audio language and subtitles language pairs ordered by priority to try to match.  
 Audio language and subtitles language should be comma separated as a pair; individual pairs should be
-semicolon separated. "*" can be used to match any language. Subtitles language can be defined as "off" (e.g. "jpn,off;*,*").
-Default: a localized list (e.g. "eng,off;*,eng;*,und").
+semicolon separated. `*` can be used to match any language. Subtitles language can be defined as `off`  
+By default the values are "eng,off;*,eng;*,und". That mean no subtitle for english audio track, every other audio track will get an english subtitle if present or anything else otherwise.
 
 
 
