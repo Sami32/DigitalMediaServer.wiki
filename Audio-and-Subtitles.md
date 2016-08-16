@@ -2,35 +2,33 @@
 - **Maximum number of audio channels to output for AC-3 re-encoding**  
 The maximum number of channels used for AC-3 transcoding.  
 Do not change this value if you use MEncoder, even if you use 2.0 speakers, because of a MEncoder downmixing bug!  
-The value by default is 6.
 
 - **Use LPCM for audio**  
 Choose whether or not the Pulse Code Modulation (PCM) audio format should be
 used instead of AC-3 with the MEncoder transcoding engine. Offers lossless
 transcoding quality but higher bitrate. Bandwidth requirements are about 1.5
 Mbit/s for 2.0 and 4.6 Mbit/s for 5.1 audio.  
-It's not suitable for Wi-Fi streaming. The value by default is false.
+It's not suitable for Wi-Fi streaming.
 
 - **Keep AC-3 tracks**  
-Remux AC-3 instead of transcoding it. The default value is true.
+Remux AC-3 instead of transcoding it.
 
 - **Keep DTS tracks**  
-Remux DTS instead of transcoding it. The value by default is false.
+Remux DTS instead of transcoding it.
 
 - **Encoded audio passthrough for AC-3 and DTS**  
 Encoded audio passthrough is used to embed HD Audio data like AC-3 and DTS 
 into a LPCM stream, according to IEC-61937, used by S/PDIF.
-The value by default is false.
 
 - **AC-3 re-encoding audio bitrate (in Kbps) (e.g. 576, 640)**  
 Specify the bitrate for AC-3 transcoding; do not exceed the quality
-supported by the AV receiver or amplifier. The value by default is 640.
+supported by the AV receiver or amplifier.
 
 - **Audio language priority**  
-A comma-separated list of language codes that defines the priority for
-MEncoder when choosing audio languages, where "und" stands for "undefined".
-XXX Can be empty, which overrides the default value.
-Default: a localized list (e.g. "eng,fre,jpn,ger,und").
+A comma-separated list of language codes ([ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)) that defines the priority for when choosing audio languages.  
+Where "und" stands for "undefined".
+This field can be empty, which overrides the default value.
+The configuration by default is "eng,fre,jpn,ger,und".
 
 ## 2. Subtitles settings tab
 
@@ -249,6 +247,5 @@ Default: false
 tsmuxer_mux_all_audiotracks =
 
 
-### https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes
-
-### :warning: Work in progress :construction: 
+https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes
+:warning: Work in progress :construction: 
