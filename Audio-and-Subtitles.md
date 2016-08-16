@@ -1,71 +1,40 @@
-Default: false
-disable_subtitles =
----< Audio settings tab >---------------------------------------------------
+## 1. Audio settings tab  
+- **Maximum number of audio channels to output for AC-3 re-encoding**  
+The maximum number of channels used for AC-3 transcoding.  
+Do not change this value if you use MEncoder, even if you use 2.0 speakers, because of a MEncoder downmixing bug!  
+The value by default is 6.
 
-Universal Media Server decides what to do with the audio track by checking
-options in the following order:
-1. (AC-3 and DTS tracks) Keep DTS track / Keep AC-3 track => remuxes track
-   as-is
-2. (all tracks) Use LPCM transcoding => transcodes track with LPCM transport
-   (lossless)
-3. (all tracks) Use AC-3 transcoding => transcodes track with AC-3 transport
-   (lossy)
-
-Maximum number of audio channels to output for AC-3 re-encoding
----------------------------------------------------------------
-The maximum number of channels used for AC-3 transcoding. Do not change this
-value even if you use 2.0 speakers because of a MEncoder downmixing bug!
-Default: 6
-audio_channels =
-
-Use LPCM for audio
-------------------
+- **Use LPCM for audio**  
 Choose whether or not the Pulse Code Modulation (PCM) audio format should be
 used instead of AC-3 with the MEncoder transcoding engine. Offers lossless
 transcoding quality but higher bitrate. Bandwidth requirements are about 1.5
-Mbit/s for 2.0 and 4.6 Mbit/s for 5.1 audio. Not suitable for Wi-Fi
-streaming.
-Default: false
-audio_use_pcm =
+Mbit/s for 2.0 and 4.6 Mbit/s for 5.1 audio.  
+It's not suitable for Wi-Fi streaming. The value by default is false.
 
-Keep AC-3 tracks
-----------------
-Remux AC-3 instead of transcoding it.
-Default: true
-audio_remux_ac3 =
+- **Keep AC-3 tracks**  
+Remux AC-3 instead of transcoding it. The default value is true.
 
-Keep DTS tracks
----------------
-Remux DTS instead of transcoding it.
-Default: false
-audio_embed_dts_in_pcm =
+- **Keep DTS tracks**  
+Remux DTS instead of transcoding it. The value by default is false.
 
-Encoded audio passthrough for AC-3 and DTS
-------------------------------------------
+- **Encoded audio passthrough for AC-3 and DTS**  
 Encoded audio passthrough is used to embed HD Audio data like AC-3 and DTS 
 into a LPCM stream, according to IEC-61937, used by S/PDIF.
-Default: false
-encoded_audio_passthrough =
+The value by default is false.
 
-AC-3 re-encoding audio bitrate (in Kbps) (e.g. 576, 640)
---------------------------------------------------------
+- **AC-3 re-encoding audio bitrate (in Kbps) (e.g. 576, 640)**  
 Specify the bitrate for AC-3 transcoding; do not exceed the quality
-supported by the AV receiver or amplifier.
-Default: 640
-audio_bitrate =
+supported by the AV receiver or amplifier. The value by default is 640.
 
-Audio language priority
------------------------
+- **Audio language priority**  
 A comma-separated list of language codes that defines the priority for
 MEncoder when choosing audio languages, where "und" stands for "undefined".
 XXX Can be empty, which overrides the default value.
 Default: a localized list (e.g. "eng,fre,jpn,ger,und").
-audio_languages =
 
----< Subtitles settings tab >-----------------------------------------------
+## 2. Subtitles settings tab
 
-Subtitles language priority
---------------------------
+- **Subtitles language priority**  
 A comma-separated list of language codes that defines the priority for
 MEncoder when choosing subtitles languages, where "und" stands for
 "undefined". XXX Can be empty, which overrides the default value.
@@ -263,6 +232,8 @@ DVD/VOBsub subtitles quality (0-4) (higher is better)
 Default: 3
 ### mencoder_vobsub_subtitle_quality =
 
+Default: false
+disable_subtitles =
 ----------------------------------------------------------------------------
 Transcoding Settings Tab: tsMuxeR Page
 ----------------------------------------------------------------------------
