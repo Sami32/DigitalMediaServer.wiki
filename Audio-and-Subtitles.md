@@ -51,101 +51,55 @@ Determine the audio language and subtitles language pairs ordered by priority to
 Audio language and subtitles language should be comma separated as a pair; individual pairs should be semicolon separated. `*` can be used to match any language. Subtitles language can be defined as `off`.  
 By default the values are `eng,off;*,eng;*,und`; that mean no subtitle for english audio track, every other audio track will get an english subtitle if present or anything else otherwise.
 
-
-
-Alternate subtitles folder
---------------------------
+- **Alternate subtitles folder**  
 GUI offers a navigator to a folder generating an absolute path.
-Default: ""
-alternate_subtitles_folder =
 
-Codepage for non-Unicode subtitles
-----------------------------------
-The character encoding (or code page) that MEncoder should use for
-non-Unicode external subtitles.
-Default: "" (auto detect, do not force encoding with -subcp key).
-subtitles_codepage =
+- **Codepage for non-Unicode subtitles**  
+The character encoding (or code page) that MEncoder should use for non-Unicode external subtitles.
+auto detect, do not force encoding with -subcp key).
 
-FriBiDi mode
-------------
-Determine whether or not MEncoder should use FriBiDi mode, which is needed
-to display subtitles in languages that read from right to left, like Arabic,
-Farsi, Hebrew, Urdu, etc.
-Default: false
-mencoder_subfribidi =
+- **FriBiDi mode**  
+Determine whether or not MEncoder should use FriBiDi mode, which is needed to display subtitles in languages that read from right to left, like Arabic, Farsi, Hebrew, Urdu, etc.
 
-Specify TrueType font
----------------------
+- **Specify TrueType font**  
 GUI offers a navigator to a folder generating an absolute path.
-To use it the font must be registered in the OS. In the Win OS the font file 
-should be either put into the "\Windows\Fonts" folder or Win 10 users
-can click the right mouse button on the font file and choose "Install".
-For other operational systems the font file must be also put into the font folder
-or used the specific technique to register it to the OS.
+To use it the font must be registered in the OS. In the Win OS the font file should be either put into the "\Windows\Fonts" folder or Win 10 users can click the right mouse button on the font file and choose "Install".
+For other operational systems the font file must be also put into the font folder or used the specific technique to register it to the OS.
 If not properly specified or not registered in the OS the default font is used.
-Default: ""
-subtitles_font =
 
-Styled subtitles: Font scale
-----------------------------
+- **Styled subtitles: Font scale**  
 The font scale used for ASS subtitling.
-Default: 1.4
-subtitles_ass_scale =
 
-Styled subtitles: Font outline
-------------------------------
+- **Styled subtitles: Font outline**  
 The outline parameter used for ASS subtitling.
-#Default: 1
-subtitles_ass_outline =
 
-Styled subtitles: Font shadow
------------------------------
+- **Styled subtitles: Font shadow**  
 The shadow parameter used for ASS subtitling.
-Default: 1
-subtitles_ass_shadow =
 
-Styled subtitles: Margin
-------------------------
+- **Styled subtitles: Margin**  
 The margin used for ASS subtitling.
-Default: 10
-subtitles_ass_margin =
 
-Load subtitles
---------------
-Choose whether UMS should check for external subtitles files with the same
-name as the media (*.srt, *.sub, *.ass, etc.).
-Default: true
-autoload_external_subtitles =
+- **Load subtitles**  
+Choose whether UMS should check for external subtitles files with the same name as the media (*.srt, *.sub, *.ass, etc.).
 
-color
------
-The integer value for the subtitles colour. GUI offers a palette to choose
-from that will generate a number. Default is empty, causing UMS to pick
-white.
-Default: ""
-subtitles_color =
+- **color**  
+The integer value for the subtitles colour. GUI offers a palette to choose from that will generate a number. Default is empty, causing UMS to pick white.
 
-Force external subtitles
-------------------------
+- **Force external subtitles**  
 Whether we should force external subtitles with the same name as the media
 (*.srt, *.sub, *.ass, etc.) to display, regardless of whether language
 preferences disable them.
-Default: true
-force_external_subtitles =
 
-Use embedded style
-------------------
+- **Use embedded style**  
 Whether the style rules defined by styled subtitles (ASS/SSA) should be
 followed (true) or overridden by our style rules (false).
-Default: true
-use_embedded_subtitles_style =
 
-3D subtitles depth (%)
-----------------------
+- **3D subtitles depth (%)**  
 The depth of the 3D subtitles.
 Note: This should be between "-2" and "+2".
-Default: "0"
-3d_subtitles_depth =
+
+
+
 
 Live subtitles limit
 --------------------
