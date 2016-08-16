@@ -27,14 +27,14 @@ supported by the AV receiver or amplifier.
 
 - **Audio language priority**  
 A comma-separated list of language codes ([ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)) that defines the priority for when choosing audio languages.  
-Where "und" stands for "undefined", "loc" for locale; if empty, the default values will be overridden.  
+Where `und` stands for "undefined", `loc` for locale; if empty, the default values will be overridden.  
 The configuration by default is "eng,fre,jpn,ger,und".
 
 ## 2. Subtitles settings tab
 
 - **Subtitles language priority**  
 A comma-separated list of language codes that defines the priority when choosing subtitles languages.  
-Where "und" stands for "undefined". If empty, the default values will be overridden.
+Where `und` stands for "undefined". If empty, the default values will be overridden.
 The configuration by default is "eng,fre,jpn,ger,und".
 
 - **Forced language**  
