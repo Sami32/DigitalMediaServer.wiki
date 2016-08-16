@@ -34,25 +34,24 @@ The configuration by default is "eng,fre,jpn,ger,und".
 
 - **Subtitles language priority**  
 A comma-separated list of language codes that defines the priority when choosing subtitles languages.  
-Where "und" stands for "undefined" and "*" for "all".  
-If empty, the default values will be overridden.
+Where "und" stands for "undefined". If empty, the default values will be overridden.
 The configuration by default is "eng,fre,jpn,ger,und".
 
-- Forced language  
+- **Forced language**  
 By default this value is empty, which will let UMS pick the subtitles language.
 
-- Forced tags  
+- **Forced tags**  
 The tag string that identifies the subtitles language that will be forced.
 By default this value is set to "forced".
 
-- Audio/subtitle language priority  
+- **Audio/subtitle language priority**  
 Determine the string of audio language and subtitles language pairs ordered
-by priority for MEncoder to try to match. Audio language and subtitles
-language should be comma separated as a pair; individual pairs should be
-#semicolon separated. "*" can be used to match any language. Subtitles
-language can be defined as "off" (e.g. "jpn,off;*,*").
+by priority to try to match.  
+Audio language and subtitles language should be comma separated as a pair; individual pairs should be
+semicolon separated. "*" can be used to match any language. Subtitles language can be defined as "off" (e.g. "jpn,off;*,*").
 Default: a localized list (e.g. "eng,off;*,eng;*,und").
-audio_subtitles_languages =
+
+
 
 Alternate subtitles folder
 --------------------------
