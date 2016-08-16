@@ -109,7 +109,7 @@ live_subtitles_limit =
 
 Keep live subtitles
 -------------------
-#Whether to keep downloaded live subtitles permanently.
+Whether to keep downloaded live subtitles permanently.
 See live_subtitles_timeout below.
 Default: false
 live_subtitles_keep =
