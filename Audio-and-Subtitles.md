@@ -33,16 +33,17 @@ The configuration by default is "eng,fre,jpn,ger,und".
 ## 2. Subtitles settings tab
 
 - **Subtitles language priority**  
-A comma-separated list of language codes that defines the priority when choosing subtitles languages.  
+A comma-separated list of language codes ([ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)) that defines the priority when choosing subtitles languages.  
 Where `und` stands for "undefined". If empty, the default values will be overridden.
 The configuration by default is "eng,fre,jpn,ger,und".
 
 - **Forced language**  
-By default this value is empty, which will let UMS pick the subtitles language.
+By default this value is empty, which will let UMS pick the subtitles language ([ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)).
 
 - **Forced tags**  
-The tag string that identifies the subtitles language that will be forced. By default this value is set to "forced".
-To be recognized by UMS as a forced tag, it need to be preceded by a hyphen.
+The tag string that identifies the subtitles language that will be forced. By default this value is set to "forced".  
+To detect this keyword in subtitle description, UMS need it to be preceded by a hyphen as delimiter.  
+Partial search works, so defining "forc" will find also "forcé".  
 Example: moviename.en-forced.srt
 
 - **Audio/subtitle language priority**  
