@@ -7,6 +7,7 @@ Universal Media Server (UMS) is a [DLNA][1] compliant [UPnP][2] Media Server. Or
   * [Introduction][3]
   * [Networking and technical basics][4]
   * [Installation and basic configuration][5]
+    * [Linux install][24]
   * [General configuration][6]
     * [Security and Privacy][20]
   * [Navigation / Share settings][7]
@@ -83,3 +84,4 @@ DeFlanko used a Conversion tool "HTML to Markdown" with the help of this tool fo
    [21]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Pushing-Media-to-a-Renderer
    [22]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Command-line-arguments
    [23]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Audio-and-Subtitles
+   [24]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Linux-install-instructions
