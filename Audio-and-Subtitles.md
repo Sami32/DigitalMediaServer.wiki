@@ -82,7 +82,7 @@ The margin used for ASS subtitling.
 Choose whether UMS should check for external subtitles files with the same name as the media (*.srt, *.sub, *.ass, etc.).
 
 - **color**  
-The integer value for the subtitles colour. GUI offers palettes to choose from. 
+The integer value for the subtitles colour. GUI offers palettes to choose from.  
 By default UMS pick the white color.
 
 - **Force external subtitles**  
@@ -93,6 +93,6 @@ Whether the style rules defined by styled subtitles (ASS/SSA) should be followed
 
 - **3D subtitles depth (%)**  
 The depth of the 3D subtitles.  
-**Note**: This should be between "-2" and "+2".
+**Note**: This value should be between "-2" and "+2".
 
 :warning: Work in progress :construction: 
