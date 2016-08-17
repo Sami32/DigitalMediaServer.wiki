@@ -78,8 +78,7 @@ If wget isn't installed, run: sudo apt-get install wget
 UMS access some files in the ums-<version> directory (the working directory).  
 Other files will be looked for in `~/.config/UMS`
 
-**Note**: UMS can also be installed as Daemon, headless mode.  
-More instructions can be found [here](http://www.slsmk.com/how-to-install-universal-media-server-ums-on-ubuntu-in-headless-mode/) and [there](http://www.universalmediaserver.com/forum/viewtopic.php?f=3&t=1240&start=10#p7392).  
+**Note**: UMS can also be installed as Daemon, headless mode. More instructions can be found [here](http://www.slsmk.com/how-to-install-universal-media-server-ums-on-ubuntu-in-headless-mode/) and [there](http://www.universalmediaserver.com/forum/viewtopic.php?f=3&t=1240&start=10#p7392).  
 Packaging instructions can be found [there](https://wiki.debian.org/HowToPackageForDebian).  
 Many more Linux specific system informations can be found on the [forum](http://www.universalmediaserver.com/forum/viewtopic.php?t=2761), as for that, we depend on the knowledge and experiences of our users.
 
