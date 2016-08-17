@@ -55,15 +55,14 @@ By default the values are `eng,off;*,eng;*,und`; that mean no subtitle for engli
 GUI offers a navigator to a folder generating an absolute path.
 
 - **Codepage for non-Unicode subtitles**  
-The character encoding (or code page) that MEncoder should use for non-Unicode external subtitles.
-auto detect, do not force encoding with -subcp key).
+The character encoding (or code page) that should use for non-Unicode external subtitles.
+"Auto detect" leave UMS choose the right code page. Change it manually only if you have a recognition problem.
 
 - **FriBiDi mode**  
 Determine whether or not MEncoder should use FriBiDi mode, which is needed to display subtitles in languages that read from right to left, like Arabic, Farsi, Hebrew, Urdu, etc.
 
 - **Specify TrueType font**  
-GUI offers a navigator to a folder generating an absolute path.
-To use it the font must be registered in the OS. In the Win OS the font file should be either put into the "\Windows\Fonts" folder or Win 10 users can click the right mouse button on the font file and choose "Install".
+Allow to choose a font already registered in the OS. For Windows users it's mean that the font file should be into the "\Windows\Fonts" folder, that can be done manually or clicking the right mouse button on the font file and choose "Install".
 For other operational systems the font file must be also put into the font folder or used the specific technique to register it to the OS.
 If not properly specified or not registered in the OS the default font is used.
 
@@ -83,19 +82,17 @@ The margin used for ASS subtitling.
 Choose whether UMS should check for external subtitles files with the same name as the media (*.srt, *.sub, *.ass, etc.).
 
 - **color**  
-The integer value for the subtitles colour. GUI offers a palette to choose from that will generate a number. Default is empty, causing UMS to pick white.
+The integer value for the subtitles colour. GUI offers palettes to choose from. 
+By default UMS pick the white color.
 
 - **Force external subtitles**  
-Whether we should force external subtitles with the same name as the media
-(*.srt, *.sub, *.ass, etc.) to display, regardless of whether language
-preferences disable them.
+Whether we should force external subtitles with the same name as the media (*.srt, *.sub, *.ass, etc.) to display, regardless of whether language preferences disable them.
 
 - **Use embedded style**  
-Whether the style rules defined by styled subtitles (ASS/SSA) should be
-followed (true) or overridden by our style rules (false).
+Whether the style rules defined by styled subtitles (ASS/SSA) should be followed or overridden by our style rules.
 
 - **3D subtitles depth (%)**  
-The depth of the 3D subtitles.
-Note: This should be between "-2" and "+2".
+The depth of the 3D subtitles.  
+**Note**: This should be between "-2" and "+2".
 
 :warning: Work in progress :construction: 
