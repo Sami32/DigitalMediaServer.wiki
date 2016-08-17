@@ -55,7 +55,7 @@ By default the values are `eng,off;*,eng;*,und`; that mean no subtitle for engli
 GUI offers a navigator to a folder generating an absolute path.
 
 - **Codepage for non-Unicode subtitles**  
-The character encoding (or code page) that should use for non-Unicode external subtitles.
+The character encoding (or code page) that should use for non-Unicode external subtitles.  
 "Auto detect" leave UMS choose the right code page. Change it manually only if you have a recognition problem.
 
 - **FriBiDi mode**  
