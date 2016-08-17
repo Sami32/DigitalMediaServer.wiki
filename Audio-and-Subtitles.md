@@ -49,7 +49,7 @@ Example: moviename.en-forced.srt
 - **Audio/subtitle language priority**  
 Determine the audio language and subtitles language pairs ordered by priority to try to match.  
 Audio language and subtitles language should be comma separated as a pair; individual pairs should be semicolon separated. `*` can be used to match any language. Subtitles language can be defined as `off`.  
-By default the values are `eng,off;*,eng;*,und`; that mean no subtitle for english audio track, every other audio track will get an english subtitle if present or anything else otherwise.
+By default the values are `eng,off;*,eng;*,und`; that mean no subtitle for english audio track and all others audio track will get an english subtitle if present or anything else otherwise.
 
 - **Alternate subtitles folder**  
 GUI offers a navigator to a folder generating an absolute path.
