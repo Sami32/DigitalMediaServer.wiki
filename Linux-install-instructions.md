@@ -4,7 +4,7 @@ Installers for Windows and Mac OS X and tarballs for Linux can be found
 To install UMS from the tarball on Linux, open a terminal and enter the
 following commands (replace <version> with the version you're installing):  
 **Note**: These instructions have been tested on Ubuntu 12.04, but something similar
-should work on most Unix distributions)
+should work on most Unix distributions.
 
 #### 1. Install the dependencies (this only needs to be done once):  
   1. UMS requires a **Java Virtual Machine** to run. Which version depends on which binary package was downloaded.  
