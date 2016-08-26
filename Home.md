@@ -2,7 +2,7 @@
 _This page is a Living Document and should be treated as such - Please suggest all Modifications [HERE][6]_
 ***
 
-#### [Universal Media Server help][2]
+#### [Universal Media Server documentation][2]
 
 #### [FAQ on Github][3]
 
