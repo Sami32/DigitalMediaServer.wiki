@@ -1,9 +1,10 @@
 # **Welcome to the UMS Wiki!**
 _This page is a Living Document and should be treated as such - Please suggest all Modifications [HERE][6]_
 ***
-#### [Application FAQ][3]
 
-#### [Universal Media Server Help][2]
+#### [Universal Media Server help][2]
+
+#### [FAQ][3]
 
 #### **How to Compile UMS**
 * [Build Page][7]
