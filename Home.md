@@ -4,7 +4,7 @@ _This page is a Living Document and should be treated as such - Please suggest a
 
 #### [Universal Media Server help][2]
 
-#### [FAQ][3]
+#### [Github FAQ][3]
 
 #### **How to Compile UMS**
 * [Build Page][7]
