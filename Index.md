@@ -1,4 +1,4 @@
-# Universal Media Server Help
+# Universal Media Server documentation
 
 Universal Media Server (UMS) is a [DLNA][1] compliant [UPnP][2] Media Server. Originally written to support the PlayStation 3, it has been expanded to support a range of other media renderers, including Xbox 360 and various Samsung and Sony televisions. Written in Java, it streams or transcodes many different media formats with minimum configuration from many platforms. It is supported by the MPlayer and FFmpeg packages.
 
