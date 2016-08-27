@@ -19,7 +19,7 @@ The _Navigation / share settings_ tab of UMS allow you to determine the details 
 
 ## Navigation / Parsing settings
 
-- **Browse compressed archives (.rar/.zip/.cbr)**  
+- **Browse compressed archives (RAR,ZIP,CBR)**  
     If activated UMS is able to show the content of archives. If a media file in archive is chosen for playback it will be decompressed before streaming starts.  
 - **Hide # Video Settings # Folder**  
     There is a virtual folder available called "# video settings #". You can navigate to this folder on your device and change some values for UMS online. With this option you can choose to not display this virtual folder.  
