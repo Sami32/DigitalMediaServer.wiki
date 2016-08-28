@@ -16,6 +16,7 @@ Remux AC-3 instead of transcoding it.
 
 - **Keep DTS tracks**  
 Remux DTS instead of transcoding it.
+This enables playback of DTS digital surround sound via optical digital audio output (toslink) of your PS3. Keep in mind that this increases network traffic. Your AV-receiver or amplifier needs an integrated DTS-decoder for playback.
 
 - **Encoded audio passthrough for AC-3 and DTS**  
 Encoded audio passthrough is used to embed HD Audio data like AC-3 and DTS 
