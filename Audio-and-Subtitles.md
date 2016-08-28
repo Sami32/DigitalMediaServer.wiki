@@ -2,7 +2,7 @@
 
 - **Maximum number of audio channels to output for AC-3 re-encoding**  
 The maximum number of channels used for AC-3 transcoding.  
-**Note**: Do not change this value if you use MEncoder, even if you use 2.0 speakers, because of a MEncoder downmixing bug!  
+**Note**: Do not change this value if you use MEncoder, even if you use 2.0 speakers, because of a MEncoder downmixing bug !  
 
 - **Use LPCM for audio**  
 Choose whether or not the Pulse Code Modulation (PCM) audio format should be
