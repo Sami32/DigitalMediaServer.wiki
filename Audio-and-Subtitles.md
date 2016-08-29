@@ -12,7 +12,7 @@ Bandwidth requirements are about 1.5 Mbit/s for 2.0 and 4.6 Mbit/s for 5.1 audio
 It's not suitable for Wi-Fi streaming below 802.11AC standard.
 
 - **Keep AC-3 tracks**  
-Remux AC-3 instead of transcoding it.
+Remux AC-3 instead of transcoding it.  
 If Avisynth engine is used, see [here](http://avisynth.nl/index.php/FAQ_loading_clips#How_do_I_load_MP1.2FMP2.2FMP3.2FMPA.2FAC3.2FDTS.2FLPCM_into_AviSynth.3F).
 - **Keep DTS tracks**  
 Remux DTS instead of transcoding it.
