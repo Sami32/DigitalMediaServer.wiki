@@ -19,19 +19,8 @@ If you are not sure, analyze your CPU with the free tool CPU-z on Windows system
 Regardless, UMS should be able to detect automatically and set the correct amount of cores.
 - **#-Transcode-# chapter folder support (interval in minutes)**  
     Enable the creation of chapters automatically every x minutes in #--TRANSCODE--# virtual folder.
-
-### Audio settings
-
-- **Number of audio channels**  
-    If you have a surround AV-receiver or amplifier connected to your PS3 select 5.1, otherwise 2 channels stereo.
-- **AC-3 Audio bitrate (in Kbits/s)**  
-    Here you set the quality of digital audio sound. Your AV-receiver or amplifier has to be capable of playing this quality. Default value is 384.
-- **Keep DTS audio in stream**  
-    This enables playback of DTS digital surround sound via optical digital audio output (toslink) of your PS3. Keep in mind that this increases network traffic. Your AV-receiver or amplifier needs an integrated DTS-decoder for playback.
-- **DTS/FLAC - LPCM-remux**  
-    This enables playback of DTS digital surround sound via HDMI output of your PS3. Keep in mind that this increases network traffic. Your HDMI connected device (TV or AV-receiver or amplifier) needs an integrated DTS-decoder for playback.
-- **Remux when audio track is AC-3**  
-    Transcoding of audio will be avoided when it is AC-3 (Dolby Digital). The AC-3 digital audio track will muxed into a PS3 compatible container if necessary. This should be activated if your PS3 is connected to a TV or AV-receiver or amplifier which has an integrated Dolby Digital Decoder. This feature is not supported when using AviSynth based transcoding engines.
+- **Disable subtitles**  
+    If you do not need subtitles enable this feature.
 
 ### Video quality settings
 
@@ -39,15 +28,6 @@ Regardless, UMS should be able to detect automatically and set the correct amoun
     This is some kind of network throttle. One may think it is a brilliant idea to reduce network bandwidth in order to get HD videos streaming via WLAN. Experience shows that it does not work as expected. You need lots of CPU power for transcoding. If that is not a problem you will get really poor video quality when stream HD videos on low network bandwidth. So better leave the default value 0. You should also note that this setting won't affect muxed videos. You may have to enforce transcoding by choosing another transcoding engine.
 Mpeg2 Video quality settings (dropdown)  
     If UMS is not able to stream directly or mux the audio/video to a PS3 compatible container it will transcode to MPEG2, which is PS3 compatible. This costs lots of CPU power. This also will increase the network traffic because MPEG2 compression is not very good for HD videos. You will need a 100MBit/s LAN or DLAN for playback of transcoded HD videos - WLAN won't work (maybe some 720p videos will do). You are able to control the quality settings of MPEG2 encoding which corresponds to needed network bandwidth. So there are some parameters available to control MPEG2 quality. Keyint means keyframes, keyint=3 means that every third frame is a keyframe which is a complete picture. In between there are two pictures which only contain differences to the predecessing picture. A high value for keyint will result in a lower network bandwidth but will also cause bad quality in fast action scenes in movies. There are also so called quantizer values (vqmqx, vqmin, vqscale). High values result in low quality. Try out some of the values available in the dropdown.
-
-### Misc options
-
-- **Definitely disable subtitles**  
-    Displaying subtitles will automatically enforce transcoding. If you want to avoid transcoding and definitely do not need subtitles enable this feature.
-- **Skip transcode for following extensions**  
-    Enforce direct playback for certain filetypes.
-- **Force transcode for following extensions**  
-    Enforce transcoding for certain file types.
 
 ## Video Files Engines: MEncoder
 
@@ -73,37 +53,6 @@ Mpeg2 Video quality settings (dropdown)
     Add specific commandline options for the external program MEncoder  
 - **Audio language prority**  
     Fill in the abbreviation of your native language so that UMS will automatically select the right audio track.
-
-### Subtitle settings
-
-- **Subtitles language priority**  
-    Fill in the abbreviation of your native language so that UMS will automatically select the right subtitle.  
-- **Audio/subtitles language priority**  
-    Language selection specific for DVD playback.  
-- **Subtitles codepage**  
-    The codepage should match the codepage setting on your PS3. cp1252 should be default.  
-- **FriBiDi mode**  
-    Enable FriBiDi GNU implementation of Unicode algorhithm  
-- **Specify TrueType Font (for Asian languages)**  
-    Select a specific font for Asian languages  
-- **Alternate Subtitles Folder**  
-    Select the folder on the filesystem that contains alternate subtitles  
-- **ASS/SSA Subtitles**  
-    Check the checkbox to enable support for the ASS/SSA subtitle format.  
-- **Fontconfig/Embedded fonts**  
-    Check to make use of the embedded fonts.  
-- **Use ASS default style**  
-    Check to use the ASS default style for subtitles.  
-- **Subs color**  
-    Click the button to select the color for subtitles.  
-- **ASS font settings / Font scale / Font outline / Font shadow / Font sub margin**  
-    Properties for ASS subtitles.  
-- **Default font settings / Font scale / Font outline / Font blur / Font sub margin**  
-    Default subtitle font settings.  
-- **Autoload *.srt/*.sub subtitles with the same file name**  
-    Support for SRT subtitle format  
-- **DVD/VOBsub subtitle quality**  
-    Quality of the subtitles, from 0 to 4. Higher means better quality. Default value is 3.
 
 ## Video Files Engines: TsMuxer
 
