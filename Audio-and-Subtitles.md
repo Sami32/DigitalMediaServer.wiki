@@ -95,5 +95,3 @@ Whether the style rules defined by styled subtitles (ASS/SSA) should be followed
 - **3D subtitles depth (%)**  
 The depth of the 3D subtitles.  
 **Note**: This value should be between "-2" and "+2".
-
-:warning: Work in progress :construction: 
