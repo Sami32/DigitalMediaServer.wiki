@@ -37,7 +37,7 @@ Mpeg2 Video quality settings (dropdown)
 
 ### Misc options
 
-- **Definitely disable subtitle**s  
+- **Definitely disable subtitles**  
     Displaying subtitles will automatically enforce transcoding. If you want to avoid transcoding and definitely do not need subtitles enable this feature.
 - **Skip transcode for following extensions**  
     Enforce direct playback for certain filetypes.
