@@ -9,7 +9,7 @@ This tab also allows to set the details of transcoding for each program. Below i
 ### General settings
 
 - **Transcode buffer maximum size**  
-    This value is about how much temporary space should be used for buffering a video before sending it to PS3. Default value is 400.
+    This value is about how much temporary space should be used for buffering a video before sending it to renderer.
 - **Number of cores used for transcoding**  
     This value is bout how many CPU cores should be used for transcoding. The maximum value depends on the physical available count of "real processor cores". That means hyperthreading virtual CPU cores do not count! If you are not sure, analyze your CPU with the free tool CPU-z on Windows systems. On Linux have a look at the virtual proc-filesystem. In the file /proc/cpuinfo you will find more details about your CPU. You also get much information about CPUs from AMD and Intel from their Wikipedia-articles. Regardless, UMS should be able to detect and set the correct amount of cores.
 - **Chapters #-Transcode-# folder support / interval in minutes**  
