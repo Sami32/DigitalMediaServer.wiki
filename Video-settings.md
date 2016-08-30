@@ -1,15 +1,31 @@
 - **Enable GPU acceleration**  
+  Use graphics processing unit (GPU) acceleration with AviSynth and VLC engines.  
+  **Note**: Works only on video cards with GPU acceleration supported.
 
 - **Lossless DVD video playback**  
-
+  Do not transcode DVD.
 
 ### Misc settings
 
 - **Transcoding quality (MPEG-2)**  
+  Sets the quality for MPEG-2 conversion; MPEG-2 is the fallback format if the
+client does not support a video format natively.  
+Automatic options are highly recommended since they will adapt based on the
+videos type and the quality of your network.
 
 - **Transcoding quality (H.264)**  
-
+  Sets the quality for H.264 conversion.
+  Possible values are either "Automatic (Wired)", "Automatic (Wireless)",  
+  "Lossless quality (16)" or a custom CRF (Constant Rate Factor) value.  
+  Automatic options are highly recommended since they will adapt based on the
+  video type and the quality of for your network.
 - **Skip transcoding for the following extensions**  
-    Enforce direct playback for certain filetypes.
+  Do not transcode files with an extension in the list.  
+  Asterisk `*` means do not transcode anything.  
+  **Note**: This overrides the renderer configuration. It should only be used for
+  troubleshooting when you are not able to edit the renderer configuration.  
 - **Force transcoding for the following extensions**  
-    Enforce transcoding for certain file types.
+  Always transcode files with an extension in the list.  
+  Asterisk `*` means transcode everything.  
+  **Note**: This overrides the renderer configuration. It should only be used for
+  troubleshooting when you are not able to edit the renderer configuration.
