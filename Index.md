@@ -86,4 +86,4 @@ DeFlanko used a Conversion tool "HTML to Markdown" with the help of this tool fo
    [22]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Command-line-arguments
    [23]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Audio-and-Subtitles
    [24]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Linux-install-instructions
-   [25]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Video
+   [25]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Video-settings
