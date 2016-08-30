@@ -1,6 +1,9 @@
 # Transcoding settings
 
-The "Transcoding settings" tab allows you to specify how content will be transcoded. UMS uses external programs to transcode and stream content to your device. Some of these programs overlap in what kind of media they can transcode. On this tab you can specify which order of preference the programs have when UMS determines how to transcode media. For each media type there is a list of programs, sorted by preference. The topmost program is most likely to be used. If it cannot transcode the media, the next program on the list is used, and so on.
+The _Transcoding settings_ tab allows you to specify how content will be transcoded. UMS uses external programs to transcode and stream content to your device.  
+Some of these programs overlap in what kind of media they can transcode.  
+On this tab you can specify which order of preference the programs have when UMS determines how to transcode media.  
+For each media type there is a list of programs, sorted by preference. The topmost program is most likely to be used. If it cannot transcode the media, the next program on the list is used, and so on.
 
 This tab also allows to set the details of transcoding for each program. Below is a list of the settings on this tab.
 
@@ -8,13 +11,13 @@ This tab also allows to set the details of transcoding for each program. Below i
 
 ### General settings
 
-- **Transcode buffer maximum size**  
+- **Maximum transcode buffer size in MB**  
     This value is about how much temporary space should be used for buffering a video before sending it to renderer.  
-- **Number of cores used for transcoding**  
-    This value is bout how many CPU cores should be used for transcoding. The maximum value depends on the physical available count of "real processor cores". That means hyperthreading virtual CPU cores do not count!  
+- **CPU threads to use when enabled for engine**  
+    This value is about how many CPU cores should be used for transcoding. The maximum value depends on the physical available count of "real processor cores". That means hyperthreading virtual CPU cores do not count!  
 If you are not sure, analyze your CPU with the free tool CPU-z on Windows systems. On Linux have a look at the virtual proc-filesystem. In the file /proc/cpuinfo you will find more details about your CPU. You also get much information about CPUs from AMD and Intel from their Wikipedia-articles.  
 Regardless, UMS should be able to detect automatically and set the correct amount of cores.
-- **Chapters #-Transcode-# folder support (interval in minutes)**  
+- **#-Transcode-# chapter folder support (interval in minutes)**  
     Enable the creation of chapters automatically every x minutes in #--TRANSCODE--# virtual folder.
 
 ### Audio settings
