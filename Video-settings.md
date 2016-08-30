@@ -10,6 +10,7 @@
 - **Transcoding quality (MPEG-2)**  
   Sets the quality for MPEG-2 conversion; MPEG-2 is the fallback format if the
 client does not support a video format natively.  
+You can choose a predefinined value or make a custom one.
 Automatic options are highly recommended since they will adapt based on the
 videos type and the quality of your network.
 
