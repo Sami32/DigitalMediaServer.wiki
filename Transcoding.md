@@ -29,9 +29,9 @@ Regardless, UMS should be able to detect automatically and set the correct amoun
 Mpeg2 Video quality settings (dropdown)  
     If UMS is not able to stream directly or mux the audio/video to a PS3 compatible container it will transcode to MPEG2, which is PS3 compatible. This costs lots of CPU power. This also will increase the network traffic because MPEG2 compression is not very good for HD videos. You will need a 100MBit/s LAN or DLAN for playback of transcoded HD videos - WLAN won't work (maybe some 720p videos will do). You are able to control the quality settings of MPEG2 encoding which corresponds to needed network bandwidth. So there are some parameters available to control MPEG2 quality. Keyint means keyframes, keyint=3 means that every third frame is a keyframe which is a complete picture. In between there are two pictures which only contain differences to the predecessing picture. A high value for keyint will result in a lower network bandwidth but will also cause bad quality in fast action scenes in movies. There are also so called quantizer values (vqmqx, vqmin, vqscale). High values result in low quality. Try out some of the values available in the dropdown.
 
-## Video Files Engines: MEncoder
+## Video Files Engines: FFmpeg  
 
-### Video/Audio decoder settings for MEncoder engine only
+## Video Files Engines: MEncoder  
 
 - **Use multiple CPU cores**  
     Enable usage of special multicore version of MEncoder tool. This will improve performance on multicore systems.  
@@ -54,20 +54,34 @@ Mpeg2 Video quality settings (dropdown)
 - **Audio language prority**  
     Fill in the abbreviation of your native language so that UMS will automatically select the right audio track.
 
-## Video Files Engines: TsMuxer
-
-### Video decoder settings for TsMuxer engine only
+## Video Files Engines: TsMuxer  
 
 - **Force FPS parsed from FFmpeg in the meta file**  
     If framerate isn't recognized correctly (video is running too fast/slow) change this setting.  
 - **Mux all audio tracks**  
     Enable it in order to get all audio tracks muxed.  
 
-## FFmpeg DVR-MS remux
+## Audio Files Engines: FFmpeg Audio  
+
+## Audio Files Engines: Audio High Fidelity  
+
+##  Web Video Streaming Engines: FFmpeg Web Video  
+
+##  Web Video Streaming Engines: MEncoder Web  
+
+##  Web Video Streaming Engines: VLC Web Video  
+
+##  Web Video Streaming Engines: VLC Web Video (Legacy)
+
+##  Web Audio Streaming Engines: VLC Web Audio (Legacy)  
+
+## Misc Engines: FFmpeg DVR-MS remux  
 
 - **Alternative FFmpeg path**  
     This feature is for users of Microsoft Windows Mediacenter Edition, a.k.a `alternativeffmpegpath` in UMS.conf
 If you have recorded some TV shows and want to watch the DVR-MS files with UMS/PS3 this special version of FFmpeg will be used.
+
+## Misc Engines: dcraw Thumnailer  
 
 * * *
 
