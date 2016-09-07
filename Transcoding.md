@@ -42,6 +42,7 @@ Mpeg2 Video quality settings (dropdown)
     MEncoder is more able to handle VOBSUB or internal text subtitles right now.
 
 ## Video Files Engines: MEncoder  
+### General settings  
 - **Enable multithreading**  
     Enable usage of special multicore version of MEncoder tool. This will improve performance on multicore systems.  
 - **Skip loop filter deblocking for h.264**  
@@ -61,16 +62,17 @@ Usually the TV or PS3 is used to upscale the video to optimal video resolution. 
 - **Custom options**  
     Add specific commandline options for the external program MEncoder  
 - **Add borders for overscan compensation**  
-    Width and Height values expressed in percentage.
-- **Subtitles settings**  
-- Use ASS/SSA subtitles styling  
-  Whether MEncoder should use ASS/SSA subtitles styling.  
-- Fontconfig/embedded fonts  
-  
-- Plaintext subtitles settings  
-  The subfont text scale, outline, blur and subpos parameters used for subtitling without ASS.  
-- DVD/VOB subtitles quality  
-  Higher is better.  
+    Width and Height values expressed in percentage.  
+
+### Subtitles settings  
+  - **Use ASS/SSA subtitles styling**  
+    Whether MEncoder should use ASS/SSA subtitles styling.  
+  - **Fontconfig/embedded fonts**  
+    
+  - **Plaintext subtitles settings**  
+    The subfont text scale, outline, blur and subpos parameters used for subtitling without ASS.  
+  - **DVD/VOB subtitles quality**  
+    Higher is better.  
 
 ## Video Files Engines: TsMuxer  
 
@@ -106,6 +108,7 @@ Usually the TV or PS3 is used to upscale the video to optimal video resolution. 
 - **AviSynth script** is fully customizable  
     The template for the AviSynth script. The script string may contain the character "\u0001",  
     which will be treated as newline character. Example: `<movie>\u0001<sub>`  
+
     The following variables are available:  
     `<movie>:` The complete DirectShowSource instruction, e.g. DirectShowSource(filename, convertfps)  
     `<sub>:` The complete subtitles instruction if there's any detected (SRT/SUB/IDX/ASS/SSA)  
