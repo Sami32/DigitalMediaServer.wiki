@@ -30,29 +30,41 @@ Mpeg2 Video quality settings (dropdown)
     If UMS is not able to stream directly or mux the audio/video to a PS3 compatible container it will transcode to MPEG2, which is PS3 compatible. This costs lots of CPU power. This also will increase the network traffic because MPEG2 compression is not very good for HD videos. You will need a 100MBit/s LAN or DLAN for playback of transcoded HD videos - WLAN won't work (maybe some 720p videos will do). You are able to control the quality settings of MPEG2 encoding which corresponds to needed network bandwidth. So there are some parameters available to control MPEG2 quality. Keyint means keyframes, keyint=3 means that every third frame is a keyframe which is a complete picture. In between there are two pictures which only contain differences to the predecessing picture. A high value for keyint will result in a lower network bandwidth but will also cause bad quality in fast action scenes in movies. There are also so called quantizer values (vqmqx, vqmin, vqscale). High values result in low quality. Try out some of the values available in the dropdown.
 
 ## Video Files Engines: FFmpeg  
+- **Enable multithreading**  
+
+- **Remux videos with tsMuxeR when possible instead of transcoding**  
+
+- **Use font settings**  
+
+- **Defer to MEncoder when transcoding problematic subtitles**  
 
 ## Video Files Engines: MEncoder  
 
-- **Use multiple CPU cores**  
+- **Enable multithreading**  
     Enable usage of special multicore version of MEncoder tool. This will improve performance on multicore systems.  
 - **Skip loop filter deblocking for h.264**  
     Disable deblocking filter for h.264 HD videos.  
 - **A/V sync alternative method**  
-    If video and audio get out of sync disabling this might help.
-- **Use video scaler / Width / Height**  
-    Usually the TV or PS3 is used to upscale the video to optimal video resolution. MEncoder is also able to do that for you which will cost additional CPU power.  
+    If video and audio get out of sync disabling this might help.  
+- **Change video resolution** Width / Height  
+Usually the TV or PS3 is used to upscale the video to optimal video resolution. MEncoder is also able to do that for you which will cost additional CPU power.  
 - **Force framerate parsed from FFmpeg**  
     If framerate isn't recognized correctly (video is running too fast/slow) change this setting.  
-- **Deinterlace-filter**  
+- **Deinterlace filter**  
     Enable deinterlace filter which will usually is done by your PS3 or TV.  
-- **Switch to tsMuxeR when video when H.264 video is PS3 compatible**  
+- **Remux videos with tsMuxeR when possible instead of transcoding**  
     Enable this! When MEncoder transcoding engine is used and UMS recognizes a PS3 compatible video it will switch to transcoding engine tsMuxeR. The video will then be streamed directly or muxed but not transcoded! This setting will dramatically reduce the need of transcoding. Matroska video (mkv) for example aren't supported on PS3. Mostly the contained audio and video stream is PS3 compatible. So tsMuxeR creates a PS3 compatible m2ts container which contains the original audio and video stream and the PS3 is able to playback. This feature reduces both network traffic (because of better compression as MPEG2) and CPU power needed for playback.
 - **Expert settings: Codec-specific parameters**  
     Press the button to change MEncoder parameters for certain codecs  
 - **Custom options**  
     Add specific commandline options for the external program MEncoder  
-- **Audio language prority**  
-    Fill in the abbreviation of your native language so that UMS will automatically select the right audio track.
+- **Add borders for overscan compensation**  
+    
+- **Subtitles settings**  
+- Use ASS/SSA subtitles styling  
+- Fontconfig/embedded fonts
+- Plaintext subtitles settings  
+- DVD/VOB subtitles quality  
 
 ## Video Files Engines: TsMuxer  
 
@@ -61,7 +73,34 @@ Mpeg2 Video quality settings (dropdown)
 - **Mux all audio tracks**  
     Enable it in order to get all audio tracks muxed.  
 
+## Video Files Engines: AviSynth/FFmpeg  
+- **Enable multithreading**  
+- **Enable True Motion motion interpolation via InterFrame  
+- **Enable GPU use with True Motion**  
+    Better quality but slower.  
+- **Enable AviSynth variable framerate change into a constant framerate**  
+    convertfps=true  
+
+## Video Files Engines: AviSynth/MEncoder  
+- **Enable multithreading**  
+- **Enable True Motion motion interpolation via InterFrame  
+- **Enable GPU use with True Motion**  
+    Better quality but slower.  
+- **Enable AviSynth variable framerate change into a constant framerate**  
+    convertfps=true  
+
+AviSynth script is fully customizable
+The following variables are available:
+<movie>: The complete DirectShowSource instruction, e.g. DirectShowSource(filename, convertfps)
+<sub>: The complete subtitles instruction if there's any detected (SRT/SUB/IDX/ASS/SSA)
+<moviefilename>: The video filename for if you want to do all this by yourself
+
+## Video Files Engines: VLC  
+
 ## Audio Files Engines: FFmpeg Audio  
+- **Automatic audio resampling**  
+    Enable automatic audio resampling function used for Linear Pulse Code Modulation (LPCM).
+    Also know as `audio_resample` in UMS.conf, it's activate by default.
 
 ## Audio Files Engines: Audio High Fidelity  
 
@@ -81,7 +120,7 @@ Mpeg2 Video quality settings (dropdown)
     This feature is for users of Microsoft Windows Mediacenter Edition, a.k.a `alternativeffmpegpath` in UMS.conf
 If you have recorded some TV shows and want to watch the DVR-MS files with UMS/PS3 this special version of FFmpeg will be used.
 
-## Misc Engines: dcraw Thumnailer  
+## Misc Engines: dcraw Thumbnailer  
 
 * * *
 
