@@ -12,7 +12,8 @@ This tab also allows to set the details of transcoding for each program. Below i
 ### General settings
 
 - **Maximum transcode buffer size in MB**  
-    This value is about how much temporary space should be used for buffering a video before sending it to renderer.  
+    This value is about how much temporary space should be used for buffering a video before sending it to renderer.
+    The maximum value is 400 if the program memory is set to its default value (768).  
 - **CPU threads to use when enabled for engine**  
     This value is about how many CPU cores should be used for transcoding. The maximum value depends on the physical available count of "real processor cores". That means hyperthreading virtual CPU cores do not count!  
 If you are not sure, analyze your CPU with the free tool CPU-z on Windows systems. On Linux have a look at the virtual proc-filesystem. In the file /proc/cpuinfo you will find more details about your CPU. You also get much information about CPUs from AMD and Intel from their Wikipedia-articles.  
@@ -31,15 +32,16 @@ Mpeg2 Video quality settings (dropdown)
 
 ## Video Files Engines: FFmpeg  
 - **Enable multithreading**  
-
+    Whether FFmpeg should use multithreading. By default it use automatic-detection.  
 - **Remux videos with tsMuxeR when possible instead of transcoding**  
-
+    Whether FFmpeg should remux videos with tsMuxeR when possible instead of transcoding.  
 - **Use font settings**  
-
+    Whether FFmpeg should use fontconfig for its subtitles.  
 - **Defer to MEncoder when transcoding problematic subtitles**  
+    Whether FFmpeg should defer to MEncoder when there are subtitles that need to be transcoded.  
+    MEncoder is more able to handle VOBSUB or internal text subtitles right now.
 
 ## Video Files Engines: MEncoder  
-
 - **Enable multithreading**  
     Enable usage of special multicore version of MEncoder tool. This will improve performance on multicore systems.  
 - **Skip loop filter deblocking for h.264**  
@@ -59,12 +61,16 @@ Usually the TV or PS3 is used to upscale the video to optimal video resolution. 
 - **Custom options**  
     Add specific commandline options for the external program MEncoder  
 - **Add borders for overscan compensation**  
-    
+    Width and Height values expressed in percentage.
 - **Subtitles settings**  
 - Use ASS/SSA subtitles styling  
-- Fontconfig/embedded fonts
+  Whether MEncoder should use ASS/SSA subtitles styling.  
+- Fontconfig/embedded fonts  
+  
 - Plaintext subtitles settings  
+  The subfont text scale, outline, blur and subpos parameters used for subtitling without ASS.  
 - DVD/VOB subtitles quality  
+  Higher is better.  
 
 ## Video Files Engines: TsMuxer  
 
@@ -75,27 +81,39 @@ Usually the TV or PS3 is used to upscale the video to optimal video resolution. 
 
 ## Video Files Engines: AviSynth/FFmpeg  
 - **Enable multithreading**  
+    Whether AviSynth/FFmpeg should use multithreading. By default it's will use automatic-detection.  
 - **Enable True Motion motion interpolation via InterFrame  
+    Uses motion interpolation to give videos higher framerates.  
+    25FPS becomes 50FPS, others become 60FPS.  
 - **Enable GPU use with True Motion**  
+    Whether InterFrame should use the video card for some of the work.  
     Better quality but slower.  
 - **Enable AviSynth variable framerate change into a constant framerate**  
-    convertfps=true  
+    Pass the flag "convertfps=true" to AviSynth.  
 
 ## Video Files Engines: AviSynth/MEncoder  
 - **Enable multithreading**  
+    Whether AviSynth should use multithreading.  
 - **Enable True Motion motion interpolation via InterFrame  
+    Uses motion interpolation to give videos higher framerates.  
+    25FPS becomes 50FPS, others become 60FPS.  
 - **Enable GPU use with True Motion**  
+    Whether InterFrame should use the video card for some of the work.  
     Better quality but slower.  
 - **Enable AviSynth variable framerate change into a constant framerate**  
-    convertfps=true  
+    Pass the flag "convertfps=true" to AviSynth.  
 
-AviSynth script is fully customizable
-The following variables are available:
-<movie>: The complete DirectShowSource instruction, e.g. DirectShowSource(filename, convertfps)
-<sub>: The complete subtitles instruction if there's any detected (SRT/SUB/IDX/ASS/SSA)
-<moviefilename>: The video filename for if you want to do all this by yourself
+- **AviSynth script** is fully customizable  
+    The template for the AviSynth script. The script string may contain the character "\u0001",  
+    which will be treated as newline character. Example: "<movie>\u0001<sub>"  
+    The following variables are available:  
+    <movie>: The complete DirectShowSource instruction, e.g. DirectShowSource(filename, convertfps)  
+    <sub>: The complete subtitles instruction if there's any detected (SRT/SUB/IDX/ASS/SSA)  
+    <moviefilename>: The video filename for if you want to do all this by yourself.  
 
 ## Video Files Engines: VLC  
+- **Enable experimental codecs**  
+- **A/V sync alternative method**    
 
 ## Audio Files Engines: FFmpeg Audio  
 - **Automatic audio resampling**  
