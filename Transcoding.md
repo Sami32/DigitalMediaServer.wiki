@@ -66,7 +66,8 @@ Mpeg2 Video quality settings (dropdown)
 ## FFmpeg DVR-MS remux
 
 - **Alternative FFmpeg path**  
-    This feature is for users of Microsoft Windows Mediacenter Edition. If you have recorded some TV shows and want to watch the DVR-MS files with UMS/PS3 you need a special version of FFmpeg. Download and unzip this file in your UMS installation directory and restart UMS.
+    This feature is for users of Microsoft Windows Mediacenter Edition, a.k.a `alternativeffmpegpath` in UMS.conf
+If you have recorded some TV shows and want to watch the DVR-MS files with UMS/PS3 this special version of FFmpeg will be used.
 
 * * *
 
