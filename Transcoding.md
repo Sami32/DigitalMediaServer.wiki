@@ -105,7 +105,7 @@ Usually the TV or PS3 is used to upscale the video to optimal video resolution. 
 
 - **AviSynth script** is fully customizable  
     The template for the AviSynth script. The script string may contain the character "\u0001",  
-    which will be treated as newline character. Example: "<movie>\u0001<sub>"  
+    which will be treated as newline character. Example: `<movie>\u0001<sub>`  
     The following variables are available:  
     `<movie>:` The complete DirectShowSource instruction, e.g. DirectShowSource(filename, convertfps)  
     `<sub>:` The complete subtitles instruction if there's any detected (SRT/SUB/IDX/ASS/SSA)  
