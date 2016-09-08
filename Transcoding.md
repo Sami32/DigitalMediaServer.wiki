@@ -72,7 +72,7 @@ Usually the TV or PS3 is used to upscale the video to optimal video resolution. 
   - **Plaintext subtitles settings**  
     The subfont text scale, outline, blur and subpos parameters used for subtitling without ASS.  
   - **DVD/VOB subtitles quality**  
-    Higher is better.  
+    Quality of the subtitles, from 0 to 4. Higher means better quality. Default value is 3.  
 
 ## Video Files Engines: TsMuxer  
 
