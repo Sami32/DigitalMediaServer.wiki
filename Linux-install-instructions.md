@@ -55,7 +55,7 @@ Just omit one if you don't want that.
 `sudo pacman -S lib32-zlib lib32-ncurses lib32-bzip2 lib32-libstdc++5`  
 
   5. You can add **P7Zip**, UMS will use it for archives browsing on Linux.  
- - Install [P7Zip](https://doc.ubuntu-fr.org/p7zip) on **Debian/Ubuntu** and derivates:
+ - Install [P7Zip](https://doc.ubuntu-fr.org/p7zip) on **Debian/Ubuntu** and derivates:  
 `sudo apt-get install p7zip`  
  - Install P7Zip on **Fedora, OpenSUSE, Mandriva, Red Hat** and derivates:  
 `sudo yum install p7zip`  
