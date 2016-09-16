@@ -11,7 +11,7 @@ should work on most Unix distributions.
 UMS for Java 7 would need version 7 or newer, UMS for Java 8 would need version 8 or newer.  
 The most common JVM's to use on Linux is openjdk. Which, if any, of the packages that's available depends on your distro, it's version and what sources are enabled.  
 - Install JVM on **Debian/[Ubuntu](https://help.ubuntu.com/community/Ps3MediaServer)** and derivates: Debian 8 need to use backports to install openjdk-8 at the time of writing. It's not possible to cover all the sources needed for the different versions in this document.  
-If the package isn't found, make sure to run ```apt-get update``` to make sure the sources are refreshed.  
+If the package isn't found, make sure to run `apt-get update` to make sure the sources are refreshed.  
 To install openjdk-7 run:  
 `sudo apt-get install openjdk-7-jre`  
 To install openjdk-8 run:  
@@ -35,7 +35,7 @@ To install openjdk-8 run:
 - Install MediaInfo on **Arch** (community repository must be enabled):  
 `sudo pacman -S mediainfo`  
 
-  3. You can optionally install **dcraw** (to decode raw images from digital cameras) **and VLC** (to use VLC as a transcoding engine).  
+  3. You can optionally install **dcraw** (to decode raw images from digital cameras) **and VLC** (to use as a transcoding engine).  
 Just omit one if you don't want that.  
 - Install dcraw and VLC on **Debian/Ubuntu** and derivates:  
 `sudo apt-get install dcraw vlc`  
