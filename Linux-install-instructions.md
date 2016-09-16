@@ -54,12 +54,24 @@ Just omit one if you don't want that.
 - Install tsMuxeR dependencies on 64 bit **Arch** (multilib repo must be enabled):  
 `sudo pacman -S lib32-zlib lib32-ncurses lib32-bzip2 lib32-libstdc++5`  
 
+  5. You can add **P7Zip** for archive browsing on linux.  
+ - Install [P7Zip](https://doc.ubuntu-fr.org/p7zip) on **Debian/Ubuntu** and derivates:
+`sudo apt-get install p7zip`  
+ - Install P7Zip on **Fedora, OpenSUSE, Mandriva, Red Hat** and derivates:  
+`sudo yum install p7zip`  
+or on Fedora 22  
+`sudo dnf install p7zip`  
+ - Install P7Zip on **Arch**:  
+`sudo pacman -S p7zip`  
+ - Install P7Zip on **RHEL/CentOS**:  
+`sudo yum install p7zip`  
+
 Other distros and/or package managers not covered here will need to have the same/corresponding packages installed.  
 If a package isn't available, the binary must be downloaded and installed or built from source.  
  
 #### 2. Download the tarball:  
 If wget isn't installed, run: sudo apt-get install wget  
-`wget http://sourceforge.net/projects/unimediaserver/files/Official%20Releases/Windows/UMS-<version>.tgz/download`
+`wget https://sourceforge.net/projects/unimediaserver/files/Official%20Releases/Linux/UMS-<version>.tgz/download`
 
 #### 3. Extract the tarball into a ums-<version> directory:  
 `tar xzvf ums-<version>.tgz`
