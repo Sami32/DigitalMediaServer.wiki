@@ -61,7 +61,7 @@ Just omit one if you don't want that.
 `sudo yum install p7zip`  
 or on Fedora 22  
 `sudo dnf install p7zip`  
- - Install P7Zip on **Arch**:  
+ - Install P7Zip on **[Arch](https://aur.archlinux.org/packages/ums/)**:  
 `sudo pacman -S p7zip`  
  - Install P7Zip on **RHEL/CentOS**:  
 `sudo yum install p7zip`  
