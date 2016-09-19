@@ -32,7 +32,7 @@ To install openjdk-8 run:
 `sudo apt-get install mediainfo`  
 - Install MediaInfo on **Fedora, OpenSUSE, Mandriva, Red Hat/Centos** and derivates:  
 `sudo yum install mediainfo `  
-- Install MediaInfo on **Arch** (community repository must be enabled):  
+- Install MediaInfo on **[Arch](https://wiki.archlinux.org/index.php/java)** (community repository must be enabled):  
 `sudo pacman -S mediainfo`  
 
   3. You can optionally install **dcraw** (to decode raw images from digital cameras) **and VLC** (to use as a transcoding engine).  
