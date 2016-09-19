@@ -21,7 +21,7 @@ To install openjdk-8 run:
 `sudo yum install java-1.7.0-openjdk`  
 To install openjdk-8 run:  
 `sudo yum install java-1.8.0-openjdk`  
-- Install JVM on **[Arch](https://wiki.archlinux.org/index.php/PS3_Mediaserver)**:  
+- Install JVM on **[Arch](https://wiki.archlinux.org/index.php/Java#Oracle_JVM)**:  
 To install openjdk-7 run:  
 `sudo pacman -S jre7-openjdk`  
 To install openjdk-8 run:  
@@ -41,7 +41,7 @@ Just omit one if you don't want that.
 `sudo apt-get install dcraw vlc`  
 - Install dcraw and VLC on **Fedora, OpenSUSE, Mandriva, Red Hat/Centos** and derivates:  
 `sudo yum install dcraw vlc`  
-- Install dcraw and VLC on **Arch** (extra repository must be enabled):  
+- Install dcraw and VLC on **[Arch](https://aur.archlinux.org/packages/jre/)** (extra repository must be enabled):  
 `sudo pacman -S dcraw vlc`
 
   4. UMS uses **tsMuxeR** as a transcoding engine. tsMuxeR is 32 bit only, so installation of some 32 bit libraries are necessary **on 64 bit platforms** if you want to use tsMuxeR as a transcoding engine.  
