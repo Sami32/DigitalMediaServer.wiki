@@ -57,14 +57,12 @@ Just omit one if you don't want that.
   5. You can optionally install **P7Zip**, UMS will use it for archives browsing.  
  - Install [P7Zip](https://doc.ubuntu-fr.org/p7zip) on **Debian/Ubuntu** and derivates:  
 `sudo apt-get install p7zip`  
- - Install P7Zip on **Fedora, OpenSUSE, Mandriva, Red Hat** and derivates:  
+ - Install P7Zip on **Fedora, OpenSUSE, Mandriva, Red Hat, CentOS** and derivates:  
 `sudo yum install p7zip`  
 or on Fedora 22  
 `sudo dnf install p7zip`  
  - Install P7Zip on **[Arch](https://aur.archlinux.org/packages/ums/)**:  
 `sudo pacman -S p7zip`  
- - Install P7Zip on **RHEL/CentOS**:  
-`sudo yum install p7zip`  
 
 Other distros and/or package managers not covered here will need to have the same/corresponding packages installed.  
 If a package isn't available, the binary must be downloaded and installed or built from source.  
