@@ -98,6 +98,7 @@ Running as a service requires to open the 5001 and 9001 ports in the firewall. R
 
 Packaging instructions can be found [here](https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Build#on-linux) and [there](https://wiki.debian.org/HowToPackageForDebian).  
 Many more Linux specific system informations can be found on the [forum](http://www.universalmediaserver.com/forum/viewtopic.php?t=2761), as for that, we depend on the knowledge and experiences of our users.  
+
 On a Linux 32-bit system, use files bigger than 2GB is generally not possible by the current default implementation even with file system supporting bigger files size, you will need to add [LFS](https://en.wikipedia.org/wiki/Large_file_support) support.
 
 :warning: Work in progress :construction:   
