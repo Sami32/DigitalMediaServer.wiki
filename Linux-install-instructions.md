@@ -81,7 +81,7 @@ If wget isn't installed, run: sudo apt-get install wget
 `./UMS.sh`
 
 **Note**: With Ubuntu you cannot start the UMS GUI via a standard SSH connection and expect to access it on the desktop afterwards.  
-If you get some Java error on startup, deleting all your Java versions and reinstall only the one necessary depending on your Linux system and UMS version (some Linux system support only Java 7 or Java 8 version).  
+If you get some Java error on startup, mixing Java 32-bit and Java 64-bit is generally not a good idea, deleting all your Java versions and reinstall only the one necessary depending on your Linux system and UMS version (some Linux system support only Java 7 or Java 8 version).  
 If after that you get again problem, you can run the following debug command line: `sh -x UMS.sh`
 
 #### 5. The user may have to manually copying these files to his profile folder:   
