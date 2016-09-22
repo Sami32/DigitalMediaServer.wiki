@@ -84,7 +84,7 @@ Usually the TV or PS3 is used to upscale the video to optimal video resolution. 
 ## Video Files Engines: AviSynth/FFmpeg  
 - **Enable multithreading**  
     Whether AviSynth/FFmpeg should use multithreading. By default it's will use automatic-detection.  
-- **Enable True Motion motion interpolation via InterFrame  
+- **Enable True Motion motion interpolation via [InterFrame](http://www.spirton.com/interframe/)**  
     Uses motion interpolation to give videos higher framerates.  
     25FPS becomes 50FPS, others become 60FPS.  
 - **Enable GPU use with True Motion**  
@@ -96,14 +96,14 @@ Usually the TV or PS3 is used to upscale the video to optimal video resolution. 
 ## Video Files Engines: AviSynth/MEncoder  
 - **Enable multithreading**  
     Whether AviSynth should use multithreading.  
-- **Enable True Motion motion interpolation via InterFrame  
+- **Enable True Motion motion interpolation via [InterFrame](http://www.spirton.com/interframe/)**  
     Uses motion interpolation to give videos higher framerates.  
     25FPS becomes 50FPS, others become 60FPS.  
 - **Enable GPU use with True Motion**  
     Whether InterFrame should use the video card for some of the work.  
     Better quality but slower.  
 - **Enable AviSynth variable framerate change into a constant framerate**  
-    Pass the flag "convertfps=true" to AviSynth.  
+    Pass the flag `convertfps=true` to AviSynth.  
 
 - **AviSynth script** is fully customizable  
     The template for the AviSynth script. The script string may contain the character "\u0001",  
