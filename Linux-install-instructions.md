@@ -16,7 +16,8 @@ To install openjdk-7 run:
 `sudo apt-get install openjdk-7-jre`  
 To install openjdk-8 run:  
 `sudo apt-get install openjdk-8-jre`  
-- Install JVM on **Fedora, OpenSUSE, Mandriva, Red Hat/Centos** and derivates: The epel repo might be needed on some platforms.  
+- Install JVM on **Fedora, OpenSUSE, Mandriva, Red Hat/Centos** and derivates:  
+  The [EPEL](https://fedoraproject.org/wiki/EPEL) (Extra Packages for Enterprise Linux) repository might be needed on some platforms like RHEL or CentOS.  
    To install openjdk-7 run:  
 `sudo yum install java-1.7.0-openjdk`  
 To install openjdk-8 run:  
@@ -32,7 +33,7 @@ To install openjdk-8 run:
 `sudo apt-get install mediainfo`  
 - Install MediaInfo on **Fedora, OpenSUSE, Mandriva, Red Hat/Centos** and derivates:  
 `sudo yum install mediainfo `  
-- Install MediaInfo on **[Arch](https://wiki.archlinux.org/index.php/java)** (community repository must be enabled):  
+- Install MediaInfo on **[Arch](https://wiki.archlinux.org/index.php/java)** ("community" repository must be enabled):  
 `sudo pacman -S mediainfo`  
 
   3. You can optionally install **dcraw** (to decode raw images from digital cameras) **and VLC** (to use as a transcoding engine).  
@@ -51,7 +52,7 @@ Just omit one if you don't want that.
 `sudo apt-get install lib32z1 lib32ncurses5 libbz2-1.0:i386 libstdc++6:i386`  
 - Install tsMuxeR dependencies on 64 bit **Fedora, OpenSUSE, Mandriva, Red Hat/Centos** and derivates:  
 `sudo yum install zlib.i686 ncurses-libs.i686 bzip2-libs.i686 libstdc++.i686`  
-- Install tsMuxeR dependencies on 64 bit **[Arch](https://wiki.archlinux.org/index.php/PS3_Mediaserver)** (multilib repo must be enabled):  
+- Install tsMuxeR dependencies on 64 bit **[Arch](https://wiki.archlinux.org/index.php/PS3_Mediaserver)** ("multilib" repository must be enabled):  
 `sudo pacman -S lib32-zlib lib32-ncurses lib32-bzip2 lib32-libstdc++5`  
 
   5. You can optionally install **P7Zip**, UMS will use it for archives browsing.  
