@@ -84,7 +84,8 @@ hide_media_library_folder =true
 hide_live_subtitles_folder =true
 ```
 To hide the **Web folder**, you will need to untick _Enable external network_ in _General Configuration_ tab from the advanced GUI mode or change the `external_network =' value to false in your [UMS.conf](https://github.com/UniversalMediaServer/UniversalMediaServer/blob/master/src/main/external-resources/UMS.conf) file.  
-The change(s) made from the GUI will be effective after a restart.
+This will have the side effect that the automatic Plugin system and the updater won't work.  
+The change(s) made from the GUI will be effective after a restart.  
 
 ## UMS 5+
 
