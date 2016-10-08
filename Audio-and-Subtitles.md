@@ -67,24 +67,22 @@ Allow to choose a font already registered in the OS. For Windows users it's mean
 For other operational systems the font file must be also put into the font folder or used the specific technique to register it to the OS.
 If not properly specified or not registered in the OS the default font is used.
 
-- **Styled subtitles: Font scale**  
-The font scale used for ASS subtitling.
-
-- **Styled subtitles: Font outline**  
-The outline parameter used for ASS subtitling.
-
-- **Styled subtitles: Font shadow**  
-The shadow parameter used for ASS subtitling.
-
-- **Styled subtitles: Margin**  
-The margin used for ASS subtitling.
+- **Styled subtitles**  
+Will take effect only if you selected `Use font settings` in _Transcoding Settings -> Video Files Engines -> FFmpeg_
+  - **Font scale**  
+The font scale used for ASS subtitling.  
+  - **Font outline**  
+The outline parameter used for ASS subtitling.  
+  - **Font shadow**  
+The shadow parameter used for ASS subtitling.  
+  - **Margin**  
+The margin used for ASS/SRT subtitling.  
+  - **Color**  
+The integer value for the subtitles colour. GUI offers palettes to choose from.  
+By default UMS pick the white color.
 
 - **Load subtitles**  
 Choose whether UMS should check for external subtitles files with the same name as the media (*.srt, *.sub, *.ass, etc.).
-
-- **color**  
-The integer value for the subtitles colour. GUI offers palettes to choose from.  
-By default UMS pick the white color.
 
 - **Force external subtitles**  
 Whether we should force external subtitles with the same name as the media (*.srt, *.sub, *.ass, etc.) to display, regardless of whether language preferences disable them.
