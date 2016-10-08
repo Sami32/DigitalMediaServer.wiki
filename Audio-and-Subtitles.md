@@ -68,7 +68,7 @@ For other operational systems the font file must be also put into the font folde
 If not properly specified or not registered in the OS the default font is used.
 
 - **Styled subtitles**  
-Will take effect only if you selected `Use font settings` in _Transcoding Settings -> Video Files Engines -> FFmpeg_
+Will take effect only if you selected `Use font settings` in _Transcoding Settings --> Video Files Engines --> FFmpeg_
   - **Font scale**  
 The font scale used for ASS subtitling.  
   - **Font outline**  
