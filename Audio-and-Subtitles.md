@@ -22,7 +22,7 @@ This enables playback of DTS digital surround sound via optical digital audio ou
 Encoded audio passthrough is used to embed HD Audio data like AC-3 and DTS 
 into a LPCM stream, according to [IEC-61937](https://webstore.iec.ch/preview/info_iec61937-7%7Bed2.0%7Den.pdf), used by [S/PDIF](https://en.wikipedia.org/wiki/S/PDIF).
 
-- **AC-3 re-encoding audio bitrate (in Kbps) (e.g. 448, 576, 640)**  
+- **AC-3 re-encoding audio bitrate (in Kbps) (e.g. 384, 448, 576, 640)**  
 Specify the bitrate for AC-3 transcoding; it will not exceed the quality
 supported by the AV receiver or amplifier.
 
@@ -68,7 +68,7 @@ For other operational systems the font file must be also put into the font folde
 If not properly specified or not registered in the OS the default font is used.
 
 - **Styled subtitles**  
-Will take effect only if you use FFmpeg video engine and if you selected `Use font settings` in _Transcoding Settings --> Video Files Engines --> FFmpeg_
+Will take effect only if you use FFmpeg video engine and if you selected `Use font settings` in _Transcoding Settings --> Video Files Engines --> FFmpeg_, or that you set `ffmpeg_fontconfig = true` in your _UMS.conf_ file.  
   - **Font scale**  
 The font scale used for ASS subtitling.  
   - **Font outline**  
