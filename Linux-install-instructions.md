@@ -94,7 +94,7 @@ Other files will be looked for in `~/.config/UMS`
 
 **Notes**:  
 UMS can also be installed as Daemon, headless mode. More instructions can be found [here](http://www.slsmk.com/how-to-install-universal-media-server-ums-on-ubuntu-in-headless-mode/) and [there](http://www.universalmediaserver.com/forum/viewtopic.php?f=3&t=1240&start=10#p7392).  
-Running as a service requires to open the 5001 and 9001 ports in the firewall. Running as a service allows UMS to be still available, usable even if your are logged out of your account.
+Running as a service requires to open the 5001 and 9001 ports in the firewall. Running as a service allows UMS to be still available, usable even if your are logged out of your account.  
 If you're running headless you can't enable trace mode from the GUI, so you need to add "trace" after "UMS.sh" on the command line: `./UMS.sh trace`
 
 Packaging instructions can be found [here](https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Build#on-linux) and [there](https://wiki.debian.org/HowToPackageForDebian).  
