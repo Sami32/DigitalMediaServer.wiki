@@ -25,6 +25,7 @@ videos type and the quality of your network.
   Asterisk `*` means do not transcode anything.  
   **Note**: This overrides the renderer configuration. It should only be used for
   troubleshooting when you are not able to edit the renderer configuration.  
+  Will not work with files having subtitle(s).  
 - **Force transcoding for the following extensions**  
   Always transcode files with an extension in the list.  
   Asterisk `*` means transcode everything.  
