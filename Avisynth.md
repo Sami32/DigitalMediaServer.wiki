@@ -10,7 +10,7 @@ You can see that there are some reasons why people want to optimize transcoding.
 
 ### [VSfilter][14]
 
-After installing AviSynth you also have to install the plugin vsfilter. [Download it here][3]. You have to decompress the 7z-file and copy the vsfilter.dll from unicode-subdirectory to your AviSynth plugin directory (C:\program files\AviSynth 2.5\plugins).
+After installing _AviSynth_ you also have to install the plugin _VSfilter_. [Download it here][3]. You have to copy the _VSfilter.dll_ from unicode-subdirectory to your _AviSynth_ plugin directory (C:\program files\AviSynth 2.5\plugins).
 
 ### Decoding with ffdshow
 
