@@ -65,8 +65,8 @@ the folder, and vice versa.
 One setting per media type.  
 Default: true for audio, false for others  
 `web_loop_audio =`  
-_web_loop_image =_  
-_web_loop_video =_
+`web_loop_image =`  
+`web_loop_video =`
 
 ### Web Image slide show delay  
 Number of milliseconds to wait before showing the next image automatically.  
@@ -118,7 +118,7 @@ Allows you to send a search string when requesting a folder. If enabled you
 should see a folder called "Search Disc Folders" in your root folder which
 accept search strings and searches your shared folder.  
 Default: false  
-search_folder=
+`search_folder=`
 
 ### Search in folder  
 Allows you to search in folders.  
