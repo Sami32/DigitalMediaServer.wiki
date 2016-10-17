@@ -25,7 +25,7 @@ Default: 9001
 `web_port =`
 
 ### Web enable  
-Whether the web interface will be loaded and accessible  
+Whether the web interface will be loaded and accessible.  
 Default: true  
 `web_enable =`
 
@@ -47,12 +47,12 @@ Default: 720 and 404
 
 ### Web size  
 Set the size of the player as a wxh string.  
-Default: use web_height and web_width defaults  
+Default: use _web_height_ and _web_width_ defaults  
 `web_size =`
 
 ### Web continue  
 Continue automatically.  
-One setting per media type  
+One setting per media type.  
 Default: true for audio, false for others  
 `web_continue_audio =`  
 `web_continue_image =`  
