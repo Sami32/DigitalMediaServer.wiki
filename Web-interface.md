@@ -1,5 +1,5 @@
 Right click on the UMS icon in the TaskBar and select _Web interface_.  
-It will open UMS web interface in your web browser.
+It will open UMS web interface in your web browser.  
 You can also type directly the address and port of the UMS web interface in you browser.
 
 From the web interface you can access you logs by going to _Settings_ and selecting _Documentation_, or adding `/doc` in the address bar of your browser.  
