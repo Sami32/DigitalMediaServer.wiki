@@ -8,13 +8,14 @@ Below is a list of popular plugins for UMS.
 
   * [Jumpy][6] - [Forum Support Thread][7] - [Tutorial][13]
   * [Channels Plugin][8] - [Forum Support Thread][9]
+  * [GoogleMusic plugin][17] - [Forum Support Thread][18]
   * [GrooveShark][10] - [Forum Support Thread][11]
   * [Last.fm][1]
   * [MediaMonkey][12]
   * [MovieInfo][15] - [Forum Support Thread][16]
   * PMSEncoder: 
   * [Shutdown (Windows only)][2]
-  * Soundcloud: 
+  * [Soundcloud][19] 
   * Uitzending Gemist (Dutch TV web streams): 
   * [UMS web interface][14]
 
@@ -40,3 +41,6 @@ Below is a list of popular plugins for UMS.
    [14]: https://bitbucket.org/ntrp/ums-web-interface/wiki/Home
    [15]: https://github.com/SharkHunter/MovieInfo/
    [16]: http://www.universalmediaserver.com/forum/viewtopic.php?f=6&t=9
+   [17]: https://github.com/SharkHunter/GMPMS
+   [18]: http://www.universalmediaserver.com/forum/viewtopic.php?f=6&t=224
+   [19]: https://github.com/dradovic/SoundCloud4PS3
