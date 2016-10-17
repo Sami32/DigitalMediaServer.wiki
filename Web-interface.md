@@ -1,8 +1,8 @@
 Right click on the UMS icon in the TaskBar and select _Web interface_.  
 It will open UMS web interface in your web browser.
 
-From UMS.conf
-
+Parameters related to the Web interface that we can find in the _UMS.conf_
+ file.
 ## Web port  
 The port that the web interface can be accessed by.  
 Note: Users can try to use port 80 in case that port is not being used by
@@ -89,3 +89,41 @@ Default: false
 Whether Firefox is used on Linux, send videos with a spoofed MP4 MIME type.  
 Default: false  
 `web_firefox_linux_mp4 =`
+
+## _WEB.conf_ path  
+The path to the WEB.conf file to use with this profile. This can be a
+relative or absolute path to a file or directory as per the rules for
+PMS_PROFILE described in the FAQ:  
+http://www.ps3mediaserver.org/forum/viewtopic.php?f=6&t=3507&p=41214#p49895  
+Default is $PROFILE_DIRECTORY/WEB.conf  
+`web_conf =`
+
+# Minimum web buffer size  
+The minimum size (in MB) that UMS should use for the streaming media buffer.  
+Default: 1  
+`minimum_web_buffer_size =`
+
+# Server side search in web interface (Non GUI)  
+
+## Search folder  
+Allows you to send a search string when requesting a folder. If enabled you
+should see a folder called "Search Disc Folders" in your root folder which
+accept search strings and searches your shared folder.  
+Default: false  
+search_folder=
+
+## Search in folder  
+Allows you to search in folders.  
+Default: false  
+`search_in_folder=`
+
+## Search recurse  
+Allows folder recursing.  
+Default: true  
+`search_recurse=`
+
+## Search recurse depth  
+Defined the depth of recursive search.  
+Default: 100 if 'search_recurse' is true, 2 if it's false.  
+`search_recurse_depth=`
+
