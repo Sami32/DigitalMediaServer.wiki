@@ -1,5 +1,6 @@
 Right click on the UMS icon in the TaskBar and select _Web interface_.  
 It will open UMS web interface in your web browser.
+You can also type directly the address and port of the UMS web interface in you browser.
 
 Parameters related to the Web interface that can be find in the _UMS.conf_
  file.
