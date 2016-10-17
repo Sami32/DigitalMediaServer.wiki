@@ -6,7 +6,7 @@ UMS can be extended with plugins. A plugin file can be installed by copying it i
 
 Below is a list of popular plugins for UMS.
 
-  * [Jumpy][6] - [Forum Support Thread][7] [@Skeptical tutorial][13]
+  * [Jumpy][6] - [Forum Support Thread][7] - [Tutorial][13]
   * [Channels Plugin][8] - [Forum Support Thread][9]
   * [GrooveShark][10] - [Forum Support Thread][11]
   * [Last.fm][1]
