@@ -11,7 +11,7 @@ Below is a list of popular plugins for UMS.
   * [GrooveShark][10] - [Forum Support Thread][11]
   * [Last.fm][1]
   * [MediaMonkey][12]
-  * MovieInfo: 
+  * [MovieInfo][15] - [Forum Support Thread][16]
   * PMSEncoder: 
   * [Shutdown (Windows only)][2]
   * Soundcloud: 
@@ -38,3 +38,5 @@ Below is a list of popular plugins for UMS.
    [12]: https://sites.google.com/site/elbotijomm/home/ps3mediaserver-mods
    [13]: http://skeptical.github.io/jumpy/readme.html#QUICKSETUP
    [14]: https://bitbucket.org/ntrp/ums-web-interface/wiki/Home
+   [15]: https://github.com/SharkHunter/MovieInfo/
+   [16]: http://www.universalmediaserver.com/forum/viewtopic.php?f=6&t=9
