@@ -98,7 +98,7 @@ http://www.ps3mediaserver.org/forum/viewtopic.php?f=6&t=3507&p=41214#p49895
 Default is $PROFILE_DIRECTORY/WEB.conf  
 `web_conf =`
 
-# Minimum web buffer size  
+## Minimum web buffer size  
 The minimum size (in MB) that UMS should use for the streaming media buffer.  
 Default: 1  
 `minimum_web_buffer_size =`
