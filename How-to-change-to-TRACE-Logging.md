@@ -1,5 +1,5 @@
-Lots of times for troubleshooting the Logging level needs to be set to TRACE for the Developers to analyze the errors in the code.
-From the GUI select _Trace_ _Log level_ in the _Logs_ tab
+Lots of times for troubleshooting the Logging level needs to be set to TRACE for the Developers to analyze the errors in the code.  
+From the GUI select _Trace_ _Log level_ in the _Logs_ tab.  
 From Linux you can also use `ums.sh trace` command line, usefull when running in headless mode.
 
 One way to get the application to START in TRACE logging is to modify the [Logback.xml][1]
