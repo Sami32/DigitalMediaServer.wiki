@@ -5,7 +5,7 @@ Parameters related to the Web interface that can be find in the _UMS.conf_
  file.
 ## Web port  
 The port that the web interface can be accessed by.  
-Note: Users can try to use port 80 in case that port is not being used by
+**Note**: Users can try to use port 80 in case that port is not being used by
 another program. Port 80 has an benefit that is not necessary to explicitly
 define the port and only localhost (e.g. http://192.168.0.100) is needed to
 open the web interface.  
