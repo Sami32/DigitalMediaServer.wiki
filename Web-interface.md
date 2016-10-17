@@ -3,7 +3,7 @@ It will open UMS web interface in your web browser.
 You can also type directly the address and port of the UMS web interface in you browser.
 
 Parameters related to the Web interface that can be find in the _UMS.conf_
- file.
+ file. Some of them can be found in the GUI as well.
 ### Web port  
 The port that the web interface can be accessed by.  
 **Note**: Users can try to use port 80 in case that port is not being used by
