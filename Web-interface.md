@@ -4,7 +4,6 @@ It will open UMS web interface in your web browser.
 From UMS.conf
 
 ## Web port  
- --------  
 The port that the web interface can be accessed by.  
 Note: Users can try to use port 80 in case that port is not being used by
 another program. Port 80 has an benefit that is not necessary to explicitly
@@ -18,38 +17,32 @@ Default: 9001
 `web_port =`
 
 ## Web enable  
- ----------  
 Whether the web interface will be loaded and accessible  
 Default: true  
 `web_enable =`
 
 ## Web path  
- --------  
 Path to where the UMS web files (like javascripts etc) are to be found.  
 Default: web  
 `web_path =`
 
 ## Web authentication  
- ------------------  
 Whether to force authentication or not over the web interface.  
 Default: true  
 `web_authenticate =`
 
 ## Web width and height  
- --------------------  
 Width and height of the player in the web browser.  
 Default: 720 and 404  
 `web_width =`  
 `web_height =`
 
 ## Web size  
- --------  
 Set the size of the player as a wxh string.  
 Default: use web_height and web_width defaults  
 `web_size =`
 
 ## Web continue  
- ------------  
 Continue automatically.  
 One setting per media type  
 Default: true for audio, false for others  
@@ -58,7 +51,6 @@ Default: true for audio, false for others
 `web_continue_video =`
 
 ## Web loop  
- --------  
 Loop at the beginning and end of a folder.  
 If set, pressing "next" on the last media in a folder will play the first in
 the folder, and vice versa.  
@@ -69,33 +61,31 @@ _web_loop_image =_
 _web_loop_video =_
 
 ## Web Image slide show delay  
- --------------------------  
 Number of milliseconds to wait before showing the next image automatically.  
 Requires web_continue_image to be true.  
 Default: 0 meaning you have to manually go to the next image.  
 `web_image_show_delay =`
 
 ## Web Threads  
- -----------  
 How many threads/connections/user requests the web server can have at the same time.  
 Maximum: 100  
 Default: 30  
 `web_threads =`
 
 ## Web flash  
- ---------  
 Use flash player by default.  
 Default: false  
 `web_flash =`
 
 ## Web subtitles  
- -------------  
 Force subtitles to be transcoded on top of the video.  
 Default: false  
 `web_subtitles_transcoded =`
 
-## Other web settings  
- ------------------  
-# Not documented  
+## web videos MIME types spoofing  
+Whether Chrome browser is used, send videos with a spoofed WEBM MIME type.  
+Default: false  
 `web_chrome_mkv_as_webm_spoof =`  
-`web_firefox_linux_mp4` 
+Whether Firefox is used on Linux, send videos with a spoofed MP4 MIME type.  
+Default: false  
+`web_firefox_linux_mp4 =`
