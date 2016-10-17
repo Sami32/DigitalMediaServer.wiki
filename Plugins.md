@@ -6,7 +6,7 @@ UMS can be extended with plugins. A plugin file can be installed by copying it i
 
 Below is a list of popular plugins for UMS.
 
-  * [Jumpy][6] - [Forum Support Thread][7]
+  * [Jumpy][6] - [Forum Support Thread][7] [@Skeptical tutorial][13]
   * [Channels Plugin][8] - [Forum Support Thread][9]
   * [GrooveShark][10] - [Forum Support Thread][11]
   * [Last.fm][1]
@@ -16,6 +16,7 @@ Below is a list of popular plugins for UMS.
   * [Shutdown (Windows only)][2]
   * Soundcloud: 
   * Uitzending Gemist (Dutch TV web streams): 
+  * [UMS web interface][14]
 
 * * *
 
@@ -35,5 +36,5 @@ Below is a list of popular plugins for UMS.
    [10]: https://github.com/SharkHunter/GSPMS/downloads
    [11]: http://www.universalmediaserver.com/forum/viewtopic.php?f=6&t=291&hilit=GrooveShark
    [12]: https://sites.google.com/site/elbotijomm/home/ps3mediaserver-mods
-   
-  
+   [13]: http://skeptical.github.io/jumpy/readme.html#QUICKSETUP
+   [14]: https://bitbucket.org/ntrp/ums-web-interface/wiki/Home
