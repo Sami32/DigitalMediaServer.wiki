@@ -5,6 +5,9 @@ You can also type directly the address and port of the UMS web interface in you 
 From the web interface you can access you logs by going to _Settings_ and selecting _Documentation_, or adding `/doc` in the address bar of your browser.  
 Example: http://192.168.1.28:9001/doc
 
+A nice plugin was made by @ntrp :
+https://bitbucket.org/ntrp/ums-web-interface/wiki/Home  
+
 Parameters related to the Web interface that can be found in the _UMS.conf_
  file. Some of them are in the GUI as well.
 
