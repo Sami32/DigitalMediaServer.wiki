@@ -8,7 +8,7 @@ You can see that there are some reasons why people want to optimize transcoding.
 
 [AviSynth][1] is a frame server for free, available on Windows platform (development of the Linux version will not be continued). Regarding UMS readme one should install [AviSynth 2.5.7][2]. Latest AviSynth 2.5.8 seems to cause stuttering on certain files.
 
-### VSfilter
+### [VSfilter][14]
 
 After installing AviSynth you also have to install the plugin vsfilter. [Download it here][3]. You have to decompress the 7z-file and copy the vsfilter.dll from unicode-subdirectory to your AviSynth plugin directory (C:\program files\AviSynth 2.5\plugins).
 
@@ -60,7 +60,7 @@ After installing and configuring AviSynth, ffdshow and Haali media splitter you 
 
    [1]: http://en.wikipedia.org/wiki/Avisynth (AviSynth)
    [2]: http://sourceforge.net/projects/avisynth2/files/AviSynth%202.5/AviSynth%202.5.7/Avisynth_257.exe/download (AviSynth 2.5.7)
-   [3]: http://sourceforge.net/project/showfiles.php?group_id=82303&amp;package_id=84359 (VSfilter AviSynth)
+   [3]: http://www.videohelp.com/software/VSFilter-DirectVobSub (VSfilter AviSynth)
    [4]: http://en.wikipedia.org/wiki/Ffdshow (ffdshow)
    [5]: http://en.wikipedia.org/wiki/Haali_Media_Splitter (Haali Media Splitter)
    [6]: http://www.codecguide.com/download_mega.htm (K-Lite Mega Codec Pack)
@@ -71,4 +71,5 @@ After installing and configuring AviSynth, ffdshow and Haali media splitter you 
    [11]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/coreavc
    [12]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/videolan
    [13]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/index
+   [14]: http://avisynth.org.ru/docs/english/externalfilters/vsfilter.htm (VSfilter informations)
   
