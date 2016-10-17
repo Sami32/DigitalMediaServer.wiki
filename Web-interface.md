@@ -3,7 +3,7 @@ It will open UMS web interface in your web browser.
 
 Parameters related to the Web interface that can be find in the _UMS.conf_
  file.
-## Web port  
+### Web port  
 The port that the web interface can be accessed by.  
 **Note**: Users can try to use port 80 in case that port is not being used by
 another program. Port 80 has an benefit that is not necessary to explicitly
@@ -16,33 +16,33 @@ Example: 7000, which means the web interface is at localhost:7000
 Default: 9001  
 `web_port =`
 
-## Web enable  
+### Web enable  
 Whether the web interface will be loaded and accessible  
 Default: true  
 `web_enable =`
 
-## Web path  
+### Web path  
 Path to where the UMS web files (like javascripts etc) are to be found.  
 Default: web  
 `web_path =`
 
-## Web authentication  
+### Web authentication  
 Whether to force authentication or not over the web interface.  
 Default: true  
 `web_authenticate =`
 
-## Web width and height  
+### Web width and height  
 Width and height of the player in the web browser.  
 Default: 720 and 404  
 `web_width =`  
 `web_height =`
 
-## Web size  
+### Web size  
 Set the size of the player as a wxh string.  
 Default: use web_height and web_width defaults  
 `web_size =`
 
-## Web continue  
+### Web continue  
 Continue automatically.  
 One setting per media type  
 Default: true for audio, false for others  
@@ -50,7 +50,7 @@ Default: true for audio, false for others
 `web_continue_image =`  
 `web_continue_video =`
 
-## Web loop  
+### Web loop  
 Loop at the beginning and end of a folder.  
 If set, pressing "next" on the last media in a folder will play the first in
 the folder, and vice versa.  
@@ -60,29 +60,29 @@ Default: true for audio, false for others
 _web_loop_image =_  
 _web_loop_video =_
 
-## Web Image slide show delay  
+### Web Image slide show delay  
 Number of milliseconds to wait before showing the next image automatically.  
 Requires web_continue_image to be true.  
 Default: 0 meaning you have to manually go to the next image.  
 `web_image_show_delay =`
 
-## Web Threads  
+### Web Threads  
 How many threads/connections/user requests the web server can have at the same time.  
 Maximum: 100  
 Default: 30  
 `web_threads =`
 
-## Web flash  
+### Web flash  
 Use flash player by default.  
 Default: false  
 `web_flash =`
 
-## Web subtitles  
+### Web subtitles  
 Force subtitles to be transcoded on top of the video.  
 Default: false  
 `web_subtitles_transcoded =`
 
-## web videos MIME types spoofing  
+### web videos MIME types spoofing  
 Whether Chrome browser is used, send videos with a spoofed WEBM MIME type.  
 Default: false  
 `web_chrome_mkv_as_webm_spoof =`  
@@ -90,7 +90,7 @@ Whether Firefox is used on Linux, send videos with a spoofed MP4 MIME type.
 Default: false  
 `web_firefox_linux_mp4 =`
 
-## _WEB.conf_ path  
+### _WEB.conf_ path  
 The path to the WEB.conf file to use with this profile. This can be a
 relative or absolute path to a file or directory as per the rules for
 PMS_PROFILE described in the FAQ:  
@@ -98,14 +98,14 @@ http://www.ps3mediaserver.org/forum/viewtopic.php?f=6&t=3507&p=41214#p49895
 Default is $PROFILE_DIRECTORY/WEB.conf  
 `web_conf =`
 
-## Minimum web buffer size  
+### Minimum web buffer size  
 The minimum size (in MB) that UMS should use for the streaming media buffer.  
 Default: 1  
 `minimum_web_buffer_size =`
 
-# Server side search in web interface (Non GUI)  
+## Server side search in web interface (Non GUI)  
 
-## Search folder  
+### Search folder  
 Allows you to send a search string when requesting a folder. If enabled you
 should see a folder called "Search Disc Folders" in your root folder which
 accept search strings and searches your shared folder.  
@@ -117,12 +117,12 @@ Allows you to search in folders.
 Default: false  
 `search_in_folder=`
 
-## Search recurse  
+### Search recurse  
 Allows folder recursing.  
 Default: true  
 `search_recurse=`
 
-## Search recurse depth  
+### Search recurse depth  
 Defined the depth of recursive search.  
 Default: 100 if 'search_recurse' is true, 2 if it's false.  
 `search_recurse_depth=`
