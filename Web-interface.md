@@ -120,7 +120,7 @@ accept search strings and searches your shared folder.
 Default: false  
 search_folder=
 
-## Search in folder  
+### Search in folder  
 Allows you to search in folders.  
 Default: false  
 `search_in_folder=`
