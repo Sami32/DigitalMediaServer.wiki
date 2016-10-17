@@ -14,7 +14,7 @@ After installing AviSynth you also have to install the plugin vsfilter. [Downloa
 
 ### Decoding with ffdshow
 
-Transcoding means decoding the video in the first step on the PC and in the second step encoding it to MPG2 and streaming it to your PS3. For decoding the free software [ffdshow][4] is commonly being used. In order to demux container formats ffdshow needs the free [Haali Media Splitter][5]. Both software are avialable as software packages, so called codec packs.
+Transcoding means decoding the video in the first step on the PC and in the second step encoding it to MPG2 and streaming it to your PS3. For decoding the free software [ffdshow][4] is commonly being used. In order to demux container formats ffdshow needs the free [Haali Media Splitter][5]. Both software are available as software packages, so called codec packs.
 
 ### K-Lite Mega Codec Pack
 
@@ -30,7 +30,9 @@ After that, run "programs &gt; K-Lite Codec Pack &gt; Configuration &gt;Haali Me
   * Subtitle language priority: ger,eng
   * Audio and subtitle languages: ger,off;eng,ger;*,ger;*,eng
   * Trackset languages: ger,eng
-  * The example above is optimized for German language. Here is an example for English language:
+
+The example above is optimized for German language. Here is an example for English language:
+
   * Audio language priority: eng
   * Subtitle language priority: eng
   * Audio and subtitle languages: eng,off;*,eng
