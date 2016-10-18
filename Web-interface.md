@@ -5,11 +5,11 @@ You can also type directly the address and port of the UMS web interface in you 
 From the web interface you can access you logs by going to _Settings_ and selecting _Documentation_, or adding `/doc` in the address bar of your browser.  
 Example: http://192.168.1.28:9001/doc
 
-Selecting _UMS.conf_ and modifying some parameters and saving it under the name "UMS.conf" in your .../All Users/UMS folder is also possible.
-Example: You can search a string as`sort_method =` and change is value to 1
+Selecting _UMS.conf_ and modifying some parameters and saving it under the name "UMS.conf" in your .../All Users/UMS folder is also possible.  
+Example: You can search a string as`sort_method =` and change is value to 1  
 **Note**: Don't forget to correctly replace the `_` character in UMS_conf by `.`, and to save as "All files" type.
 
-Others settings as "Reboot UMS" are available in the _Server Settings_ section and many more, like "Restart", under the _#- Video Settings -#_ sub section.
+Others settings as "Reboot UMS" are available in the _Server Settings_ section and many more, like "Restart", under the _#- Video Settings -#_ sub section.  
 **Note**: _Server Settings_ will be availble in the web interface only if your unselected "Hide the Server Settings" in the GUI.
 
 A plugin was made by Ivan Greguric Ortolan (ntrp) :
