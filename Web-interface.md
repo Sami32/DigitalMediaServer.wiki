@@ -10,7 +10,7 @@ Example: You can search a string as`sort_method =` and change it value to 1
 **Note**: Don't forget to correctly replace the `_` character in UMS_conf by `.` and to save as "All files" type.
 
 Others settings as "Reboot UMS" are available in the _Server Settings_ section and many more, like "Restart", under the _#- Video Settings -#_ sub section.  
-**Note**: _Server Settings_ will be availble in the web interface only if your unselected "Hide the Server Settings" in the GUI.
+**Note**: _Server Settings_ will be availble in the web interface only if your unselected "Hide the Server Settings" in _Navigation/Share Settings_ tab from the GUI.
 
 A plugin was made by Ivan Greguric Ortolan (ntrp) :
 https://bitbucket.org/ntrp/ums-web-interface/wiki/Home  
