@@ -25,7 +25,7 @@ The _Navigation / share settings_ tab of UMS allow you to determine the details 
     Determines the order of listed content when a client browses a folder.  
     It can be by alphabetical A-Z, by date (newest first), by reverse date (oldest first), by ASCIIbetical (i.e. using ASCII code values), by alphanumeric (AKA natural sort e.g. "Season 2" before "Season 10"), randomly or no sorting at all.  
 - **Ignore articles "a" and "the" while sorting**  
-    Controls whether or not to ignore the word "the" while sorting files.  
+    Controls whether or not to ignore the word "a" and "the" while sorting files.  
 - **Prettify filenames**  
     Controls whether or not to automatically rename filenames to be more readable by removing superfluous information from them such as release group, quality, source, etc.  
 - **Use info from www.OpenSubtitles.org**  
