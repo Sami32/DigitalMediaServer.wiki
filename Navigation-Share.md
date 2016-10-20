@@ -41,11 +41,14 @@ The _Navigation / share settings_ tab of UMS allow you to determine the details 
 - **Hide empty folders**  
     Only display folders which contain media files.  
 - **Show iTunes library**  
-    Only available when iTunes is installed. Displays the iTunes library as a folder on your device so you can browse it.  
+    Displays the iTunes library as a folder on your device so you can browse it.  
+    Only available when iTunes is installed.  
 - **Show iPhoto library**  
-    Only available when iPhoto is installed. Displays the iPhoto library as a folder on your device so you can browse it.  
+    Displays the iPhoto library as a folder on your device so you can browse it.  
+    Only available when iPhoto is installed.  
 - **Show Aperture library**  
-    Only available on Mac when aperture is installed. Displays each Aperture library as a folder on your device so you can browse it.  
+    Displays each Aperture library as a folder on your device so you can browse it.  
+    Only available on Mac when aperture is installed.  
 - **Enable the cache**  
     When you browse folders on your renderer, UMS scans each folder in real time and displays the results on your renderer. Additionaly there is a builtin cache which can be activated. If you scan your hard drive for media files, additional info for each file will be collected e.g. MP3 tags (title, album name, etc.) for MP3 audio files. You can browse the cache in a virtual folder on your renderer after scanning.  
 - **Reset cache**  
