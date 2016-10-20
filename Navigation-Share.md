@@ -75,17 +75,18 @@ The _Navigation / share settings_ tab of UMS allow you to determine the details 
     What to do with a file after it has been fully played.
     The following options are available:  
     Do nothing, mark media (add a thumbnail overlay or prefix the media name), hide video, move file to a different folder, move file to recycle/trash bin.  
-Note: It will not do anything if this isn't possible.
+Note: It will not do anything if this isn't possible.  
+  - **Fully played output directory**  
+    The directory to move fully played files to if "Fully played action" is "Move file to a different folder".
 
 ## Shared folders
 
   By default all local drives are made available to renderers by UMS. In a more secure environment you might want to chose the folders which are presented to your renderer.  
-- Press the yellow folder icon to add folder(s) that can be accessed by web interfaces and renderers.  
-- Press the red cross icon to remove access to the selected folder(s).  
-- Press up and down green arrows to change order of these folders.  
-- Press the green magnifying glass to start a scan on your hard drive for media files to collect informations about them in the cache.  
+- Press the **yellow folder icon** to add folder(s) that can be accessed by web interfaces and renderers.  
+- Press the **red cross icon** to remove access to the selected folder(s).  
+- Press **up and down green arrows** to change order of these folders.  
+- Press the **green magnifying glass** to start a scan on your hard drive for media files to collect informations about them in the cache.  
 **Warning**: depending on your libraries size that could take a very long time the first time you will run a scan !
-
 - **Monitor played status of files**  
     List of folders to be monitored for the addition of their contents to the New Media folder.
 
