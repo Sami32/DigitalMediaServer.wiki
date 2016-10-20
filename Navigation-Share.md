@@ -84,7 +84,7 @@ Note: It will not do anything if this isn't possible.
 - Press the red cross icon to remove access to the selected folder(s).  
 - Press up and down green arrows to change order of these folders.  
 - Press the green magnifying glass to start a scan on your hard drive for media files to collect informations about them in the cache.  
-**Warning**: depending on your libraries size that could take a very long time the first time you will using it !
+**Warning**: depending on your libraries size that could take a very long time the first time you will run a scan !
 
 - **Monitor played status of files**  
     List of folders to be monitored for the addition of their contents to the New Media folder.
