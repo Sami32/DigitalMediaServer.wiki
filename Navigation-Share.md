@@ -8,7 +8,7 @@ The _Navigation / share settings_ tab of UMS allow you to determine the details 
     Select the checkbox for automatic creation of thumbnail pictures of your media files.  
 - **Thumbnail seeking position (in seconds)**  
     Most video files begin with some seconds of a black background before the movie starts. You can set the time in seconds for the video thumbnail position.  
-- **Image thumbnails**
+- **Image thumbnails**  
     Choose whether or not to show thumbnails of images.
 - **Use MPlayer for video thumbnails**  
     The external program MPlayer sometimes yields better results for thumbnail creation than the default thumbnailer, so just try it.  
@@ -52,7 +52,7 @@ The _Navigation / share settings_ tab of UMS allow you to determine the details 
     Only available when iPhoto is installed. Displays the iPhoto library as a folder on your device so you can browse it.  
 - **Show Aperture library**  
     Only available on Mac when aperture is installed. Displays each Aperture library as a folder on your device so you can browse it.  
-- **Enable the cache**
+- **Enable the cache**  
     When you browse folders on your renderer, UMS scans each folder in real time and displays the results on your renderer. Additionaly there is a builtin cache which can be activated. If you scan your hard drive for media files, additional info for each file will be collected e.g. MP3 tags (title, album name, etc.) for MP3 audio files. You can browse the cache in a virtual folder on your renderer after scanning.  
 - **Reset cache**  
     If the cache is corrupt you can use this feature to reset the contents of the database.  
