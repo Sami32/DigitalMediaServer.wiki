@@ -78,7 +78,7 @@ Note: It will not do anything if this isn't possible.
 
   By default all local drives are made available to renderers by UMS. In a more secure environment you might want to chose the folders which are presented to your renderer.  
 - Press folder icon to add folder(s) that can be accessed by web interfaces and renderers.  
-- Press the red cross icon to remove access to the selected folder(s).  
+- Press the red cross icon to remove access to the selected folders.  
 - Press up and down arrows to change order of these folders.  
 - Press the magnifying glass to start a scan on your hard drive for media files to collect informations about them in the cache.  
 **Warning**: depending on your libraries size that could take a very long time the first time you will using it !
