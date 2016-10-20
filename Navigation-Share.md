@@ -34,12 +34,6 @@ The _Navigation / share settings_ tab of UMS allow you to determine the details 
 
 ## Virtual folders / files
 
-- **Browse compressed archives (zip,rar,etc.)**  
-    If activated UMS is able to show the content of archives. If a media file in archive is chosen for playback it will be decompressed before streaming starts.  
-- **Hide the "Server Settings" folder**  
-    There is a virtual folder available called "video settings". You can navigate to this folder on your device and change some values for UMS online. With this option you can choose to not display this virtual folder.  
-- **Hide the "Transcode" folder**  
-    You can choose to not show this virtual folder on your device.  
 - **Hide file extensions**  
     Some people might get confused if they see file extensions like jpg or avi, so you can hide them.  
 - **Do not add engine names to filenames**  
@@ -58,16 +52,39 @@ The _Navigation / share settings_ tab of UMS allow you to determine the details 
     If the cache is corrupt you can use this feature to reset the contents of the database.  
 - **Hide the "Cache" folder**  
     Do not show this virtual folder on your device.  
+- **Browse compressed archives (zip,rar,etc.)**  
+    If activated UMS is able to show the content of archives. If a media file in archive is chosen for playback it will be decompressed before streaming starts.  
+- **Hide the "Server Settings" folder**  
+    There is a virtual folder available called "video settings". You can navigate to this folder on your device and change some values for UMS online. With this option you can choose to not display this virtual folder.  
+- **Hide the "Transcode" folder**  
+    You can choose to not show this virtual folder on your device.  
+- **Hide the "Live Subtitles" folder**  
+    Whether to hide the _Live Subtitles_ folder on clients. The contents of the folder provide access to stream subtitles from the Internet via www.opensubtitles.org  
+- **Minimum item limit before using A-Z folders**  
+    Specifies how many items must be in a folder before we create virtual subfolders for each letter.  
+- **Hide the "New Media" folder**  
+    Control visibility of the New Media folder on clients; contents of the folder provide access to all un-watched (new) media.  
+- **Enable video resuming**  
+    Whether videos should be resumable by playing their "Resume:" files.  
+- **Hide the "Recently Played" folder**  
+    Control visibility of the Recently Played folder on clients; contents of the folder provide access to the most recently played media.  
+- **Fully played action**  
+    What to do with a file after it has been fully played.
+    The following options are available: Do nothing, mark media (add a thumbnail overlay or prefix the media name), hide video, move file to a different folder, move file to recycle/trash bin.  
+Note: It will not do anything if this isn't possible.  
+- **
 
 ## Shared folders
 
-- **shared folders**  
-    All local drives are made available to renderer by UMS. In a more secure environment you might want to chose the folders which are presented to your renderer.  
-Press folder icon to add folder(s) that can be accessed by web interfaces and renderers.  
-Select folder and press red cross icon to remove access to a folder.  
-Press up and down arrows to change order of these folders.  
-Press the magnifying glass to start a scan on your hard drive for media files to collect informations about them in the cache.  
+  By default all local drives are made available to renderers by UMS. In a more secure environment you might want to chose the folders which are presented to your renderer.  
+- Press folder icon to add folder(s) that can be accessed by web interfaces and renderers.  
+- Press the red cross icon to remove access to the selected folder(s).  
+- Press up and down arrows to change order of these folders.  
+- Press the magnifying glass to start a scan on your hard drive for media files to collect informations about them in the cache.  
 **Warning**: depending on your libraries size that could take a very long time the first time you will using it !
+
+- **Monitor played status of files**  
+    List of folders to be monitored for the addition of their contents to the New Media folder.
 
 * * *
 
