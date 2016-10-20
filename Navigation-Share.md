@@ -70,9 +70,9 @@ The _Navigation / share settings_ tab of UMS allow you to determine the details 
     Control visibility of the Recently Played folder on clients; contents of the folder provide access to the most recently played media.  
 - **Fully played action**  
     What to do with a file after it has been fully played.
-    The following options are available: Do nothing, mark media (add a thumbnail overlay or prefix the media name), hide video, move file to a different folder, move file to recycle/trash bin.  
-Note: It will not do anything if this isn't possible.  
-- **
+    The following options are available:  
+    Do nothing, mark media (add a thumbnail overlay or prefix the media name), hide video, move file to a different folder, move file to recycle/trash bin.  
+Note: It will not do anything if this isn't possible.
 
 ## Shared folders
 
