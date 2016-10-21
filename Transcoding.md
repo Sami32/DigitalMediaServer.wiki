@@ -143,6 +143,13 @@ If you have recorded some TV shows and want to watch the DVR-MS files with UMS/P
 
 ## Misc Engines: dcraw Thumbnailer  
 
+### Non-GUI parameters found in _UMS.conf_ file
+
+- **disable_transcoding**  
+    Do not transcode under any circumstances.  
+    **Warning**: This will probably mean that your renderer will fail to play many files or fail to show subtitles, but there are cases where this is still preferable.
+    
+
 * * *
 
   * Next: [External applications][1]
