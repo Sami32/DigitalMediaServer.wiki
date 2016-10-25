@@ -108,7 +108,7 @@ WARNING: On a Linux 32-bit system use files bigger than 2GB is generally not pos
 To enable the free _RPM Fusion_ repository in your system type this command line:  
 `sudo dnf install http://download1.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm`  
 (**2**) You need to enable [EPEL](http://fedoraproject.org/wiki/EPEL) on [RHEL 5 & 6](http://rpmfusion.org/Configuration/) or compatible distributions like CentOS before you enable RPM Fusion for EL. See the fedoraproject wiki for instruction [how to enable EPEL](http://fedoraproject.org/wiki/EPEL/FAQ#howtouse).  
-(**3**) To enable the free RPM Fusion repository in Fedora 14 to Fedora 21 type this command line :  
+(**3**) To enable the free _RPM Fusion_ repository in Fedora 14 to Fedora 21 type this command line :  
 `sudo yum install --nogpgcheck https://download1.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm`
 
 :warning: Work in progress :construction:   
