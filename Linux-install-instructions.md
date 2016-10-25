@@ -106,7 +106,7 @@ WARNING: On a Linux 32-bit system use files bigger than 2GB is generally not pos
 
 (**1**)  Using the [UnitedRPMs](https://unitedrpms.github.io/) (for Fedora 24 and later) or the free [RPM Fusion](http://rpmfusion.org/Configuration/) repository, will allow you to add well maintained libraries that are missing in the official Fedora repositories, as [VLC](http://www.videolan.org/vlc/).  
 To enable the _RPM Fusion_ repository in your system type this command line:  
-`dnf install http://download1.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm`  
+`sudo dnf install http://download1.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm`  
 (**2**) You need to enable [EPEL](http://fedoraproject.org/wiki/EPEL) on [RHEL 5 & 6](http://rpmfusion.org/Configuration/) or compatible distributions like CentOS before you enable RPM Fusion for EL. See the fedoraproject wiki for instruction [how to enable EPEL](http://fedoraproject.org/wiki/EPEL/FAQ#howtouse).  
 (**3**) To enable the free RPM Fusion repository in Fedora 14 to Fedora 21 type this command line :  
 `sudo yum install --nogpgcheck https://download1.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm`
