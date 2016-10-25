@@ -102,7 +102,7 @@ If you're running headless you can't enable trace mode from the GUI, so you need
 Packaging instructions can be found [here](https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Build#on-linux) and [there](https://wiki.debian.org/HowToPackageForDebian).  
 Many more Linux specific system informations can be found on the [forum](http://www.universalmediaserver.com/forum/viewtopic.php?t=2761), as for that, we depend on the knowledge and experiences of our users.  
 
-On a Linux 32-bit system, use files bigger than 2GB is generally not possible by the current default implementation even with file system supporting bigger files size, you will need to add [LFS](https://en.wikipedia.org/wiki/Large_file_support) support.
+WARNING: On a Linux 32-bit system, use files bigger than 2GB is generally not possible by the current default implementation even with file system supporting bigger files size, you will need to add [LFS](https://en.wikipedia.org/wiki/Large_file_support) support.
 
 (**1**)  Using the [UnitedRPMs](https://unitedrpms.github.io/) (for Fedora 24 and later) or the free [RPM Fusion](http://rpmfusion.org/Configuration/) repository, will allow you to add well maintained libraries that are missing in the official Fedora repositories, as [VLC](http://www.videolan.org/vlc/).  
 To enable the _RPM Fusion_ repository in your system type this command line:  
