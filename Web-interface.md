@@ -1,6 +1,7 @@
 Right click on the UMS icon in the TaskBar and select _Web interface_.  
-It will open UMS web interface in your web browser.  
+It will open UMS web interface in your web browser, on the port 9001 by default.  
 You can also type directly the address and port of the UMS web interface in you browser.
+Note: A tiny cache web interface is also available on the port 5001.
 
 From the web interface you can access you logs by going to _Settings_ and selecting _Documentation_, or adding `/doc` in the address bar of your browser.  
 Example: http://192.168.1.28:9001/doc
