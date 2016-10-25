@@ -40,8 +40,10 @@ To install openjdk-8 run:
 Just omit one if you don't want that.  
 - Install dcraw and VLC on **Debian/Ubuntu** and derivates:  
 `sudo apt-get install dcraw vlc`  
-- Install dcraw and VLC on **Fedora, OpenSUSE, Mandriva, Red Hat/Centos** and derivates:  
+- Install dcraw and VLC on **Fedora, OpenSUSE, Mandriva, Red Hat/Centos (2)** and derivates:  
 `sudo yum install dcraw vlc`  
+- Install VLC on **Fedora 22 and later** (1)  
+`sudo dnf -y install vlc`
 - Install dcraw and VLC on **[Arch](https://aur.archlinux.org/packages/jre/)** ([extra](https://wiki.archlinux.org/index.php/official_repositories#extra) repository must be enabled):  
 `sudo pacman -S dcraw vlc`
 
@@ -60,7 +62,7 @@ Just omit one if you don't want that.
 `sudo apt-get install p7zip`  
  - Install P7Zip on **Fedora, OpenSUSE, Mandriva, Red Hat, CentOS** and derivates:  
 `sudo yum install p7zip`  
-or on Fedora 22  
+- Install P7Zip on **Fedora 22 and later**  
 `sudo dnf install p7zip`  
  - Install P7Zip on **[Arch](https://aur.archlinux.org/packages/ums/)**:  
 `sudo pacman -S p7zip`  
@@ -101,6 +103,11 @@ Packaging instructions can be found [here](https://github.com/UniversalMediaServ
 Many more Linux specific system informations can be found on the [forum](http://www.universalmediaserver.com/forum/viewtopic.php?t=2761), as for that, we depend on the knowledge and experiences of our users.  
 
 On a Linux 32-bit system, use files bigger than 2GB is generally not possible by the current default implementation even with file system supporting bigger files size, you will need to add [LFS](https://en.wikipedia.org/wiki/Large_file_support) support.
+
+(**1**)  Using the [UnitedRPMs](https://unitedrpms.github.io/) repository (for Fedora 24 and later) or the [RPM Fusion](http://rpmfusion.org/Configuration/) one, will allow you to add well maintained  that are missing in the official Fedora repositories, as [VLC](http://www.videolan.org/vlc/).  
+To enable _RPMFusion_ repository in your system type this command line:  
+`dnf install http://download1.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm`  
+(**2**) You need to enable [EPEL](http://fedoraproject.org/wiki/EPEL) on [RHEL 5 & 6](http://rpmfusion.org/Configuration/) or compatible distributions like CentOS before you enable RPM Fusion for EL. See the fedoraproject wiki for instruction [how to enable EPEL](http://fedoraproject.org/wiki/EPEL/FAQ#howtouse).
 
 :warning: Work in progress :construction:   
 You could also have a look on the forum [here](http://www.universalmediaserver.com/forum/viewtopic.php?f=10&t=8518) and [there](http://www.universalmediaserver.com/forum/viewtopic.php?t=2761).
