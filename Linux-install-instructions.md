@@ -54,6 +54,8 @@ Just omit one if you don't want that.
 `sudo apt-get install lib32z1 lib32ncurses5 libbz2-1.0:i386 libstdc++6:i386`  
 - Install tsMuxeR dependencies on 64 bit **Fedora, OpenSUSE, Mandriva, Red Hat/Centos** and derivates:  
 `sudo yum install zlib.i686 ncurses-libs.i686 bzip2-libs.i686 libstdc++.i686`  
+- Install tsMuxeR on **Fedora 22 and later** (1)  
+`sudo dnf install zlib.i686 ncurses-libs.i686 bzip2-libs.i686 libstdc++.i686`
 - Install tsMuxeR dependencies on 64 bit **[Arch](https://wiki.archlinux.org/index.php/PS3_Mediaserver)** ([multilib](https://wiki.archlinux.org/index.php/Multilib) repository must be enabled):  
 `sudo pacman -S lib32-zlib lib32-ncurses lib32-bzip2 lib32-libstdc++5`  
 
