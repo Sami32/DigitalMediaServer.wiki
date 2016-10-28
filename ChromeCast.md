@@ -1,2 +1,6 @@
-UMS include Chromecast support since december 2014, using that [library](https://github.com/vitalidze/chromecast-java-api-v2).  
+Chromecast is a line of digital media players developed by Google. Designed as small dongles, the devices play audio/video content on a high-definition television or home audio system by directly streaming it via Wi-Fi from the Internet or a local network. Users select the media to play using mobile apps and web apps that support the Google Cast technology. Alternatively, content can be mirrored from the Google Chrome web browser running on a personal computer, as well as from the screen of some Android devices.
+...
+
+UMS include [Chromecast](https://en.wikipedia.org/wiki/Chromecast) support since december 2014, using that [library](https://github.com/vitalidze/chromecast-java-api-v2).
+
 If you encounter some issue, add `chromecast_debug = true` in your _UMS.conf_ file inside your profile folder and  select only the _Google-Android-Chromecast.conf_ or force this renderer, before posting your "Trace" log file.  
