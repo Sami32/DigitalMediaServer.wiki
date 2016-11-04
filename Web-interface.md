@@ -143,10 +143,10 @@ Defined the depth of recursive search.
 Default: 100 if 'search_recurse' is true, 2 if it's false.  
 `search_recurse_depth =`
 
-### To be documented:
-`web_use_browser_lang =`
-`web_use_browser_sub_lang =`
-`web_control =` Activate the web player control.
-`web_low_speed =`
-`web_mp4_trans =`
+### To be documented:  
+`web_use_browser_lang =`  
+`web_use_browser_sub_lang =`  
+`web_control =` Activate the web player control.  
+`web_low_speed =`  
+`web_mp4_trans =`  
 `web_transcode =`  (video MIME-type à utiliser pour le transcodage ? ex: x-flv )
