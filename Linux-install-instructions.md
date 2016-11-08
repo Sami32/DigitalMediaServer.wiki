@@ -101,17 +101,28 @@ UMS can also be installed as Daemon, headless mode. More instructions can be fou
 Running as a service requires to open the 5001 and 9001 ports in the firewall. Running as a service allows UMS to be still available, usable even if your are logged out of your account.  
 If you're running headless you can't enable trace mode from the GUI, so you need to add "trace" after "UMS.sh" on the command line: `./UMS.sh trace`
 
-Packaging instructions can be found [here](https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Build#on-linux) and [there](https://wiki.debian.org/HowToPackageForDebian).  
-Many more Linux specific system informations can be found on the [forum](http://www.universalmediaserver.com/forum/viewtopic.php?t=2761), as for that, we depend on the knowledge and experiences of our users.  
+Packaging instructions can be found [here][1] and [there](https://wiki.debian.org/HowToPackageForDebian).  
+Many more Linux specific system informations can be found on the [forum][2], as for that, we depend on the knowledge and experiences of our users.  
 
-WARNING: On a Linux 32-bit system use files bigger than 2GB is generally not possible by the current default implementation even with file system supporting bigger files size, you will need to add [LFS](https://en.wikipedia.org/wiki/Large_file_support) support.
+WARNING: On a Linux 32-bit system use files bigger than 2GB is generally not possible by the current default implementation even with file system supporting bigger files size, you will need to add [LFS][3] support.
 
-(**1**)  Using the [UnitedRPMs](https://unitedrpms.github.io/) (for Fedora 24 and later) or the free [RPM Fusion](http://rpmfusion.org/Configuration/) repository, will allow you to add well maintained libraries that are missing in the official Fedora repositories, as [VLC](http://www.videolan.org/vlc/).  
+(**1**)  Using the [UnitedRPMs][4] (for Fedora 24 and later) or the free [RPM Fusion][5] repository, will allow you to add well maintained libraries that are missing in the official Fedora repositories, as [VLC][6].  
 To enable the free _RPM Fusion_ repository in your system type this command line:  
 `sudo dnf install http://download1.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm`  
-(**2**) You need to enable [EPEL](http://fedoraproject.org/wiki/EPEL) on [RHEL 5 & 6](http://rpmfusion.org/Configuration/) or compatible distributions like CentOS before you enable RPM Fusion for EL. See the fedoraproject wiki for instruction [how to enable EPEL](http://fedoraproject.org/wiki/EPEL/FAQ#howtouse).  
+(**2**) You need to enable [EPEL][8] on [RHEL 5 & 6][7] or compatible distributions like CentOS before you enable RPM Fusion for EL. See the fedoraproject wiki for instruction [how to enable EPEL][9].  
 (**3**) To enable the free _RPM Fusion_ repository in Fedora 14 to Fedora 21 type this command line :  
 `sudo yum install --nogpgcheck https://download1.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm`
 
 :warning: Work in progress :construction:   
 You could also have a look on the forum [here](http://www.universalmediaserver.com/forum/viewtopic.php?f=10&t=8518) and [there](http://www.universalmediaserver.com/forum/viewtopic.php?t=2761).
+
+   [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Build#on-linux
+   [2]: http://www.universalmediaserver.com/forum/viewtopic.php?t=2761
+   [3]: https://en.wikipedia.org/wiki/Large_file_support
+   [4]: https://unitedrpms.github.io/
+   [5]: http://rpmfusion.org/Configuration/
+   [6]: http://www.videolan.org/vlc/
+   [7]: http://rpmfusion.org/Configuration/
+   [8]: http://fedoraproject.org/wiki/EPEL
+   [9]: http://fedoraproject.org/wiki/EPEL/FAQ#howtouse
+   [10]: http://www.tecmint.com/how-to-enable-epel-repository-for-rhel-centos-6-5/
