@@ -123,7 +123,7 @@ You could also have a look on the forum [here][12] and [there][13].
    [4]: https://unitedrpms.github.io/
    [5]: http://rpmfusion.org/Configuration/
    [6]: http://www.videolan.org/vlc/
-   [7]: 
+
    [8]: http://fedoraproject.org/wiki/EPEL
    [9]: http://fedoraproject.org/wiki/EPEL/FAQ#howtouse
    [10]: http://www.tecmint.com/how-to-enable-epel-repository-for-rhel-centos-6-5/
