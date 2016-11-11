@@ -118,7 +118,7 @@ For CentOS, you can also use [Nux Dextop][11] repository, it have big choice but
 You could also have a look on the forum [here][12] and [there][13].
 
 ***
-  * Next: [Linux install instructions][30]
+  * Next: [General configuration][30]
   * Previous: [Networking and technical basics][29]
   * Top: [Help][18]
 
