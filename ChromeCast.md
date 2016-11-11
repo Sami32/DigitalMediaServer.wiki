@@ -9,3 +9,12 @@ UMS include [Chromecast](https://en.wikipedia.org/wiki/Chromecast) support since
 If you encounter some issue, add `chromecast_debug = true` in your UMS.conf file inside your profile folder and  select only the _Google-Android-Chromecast.conf_ or force the _Chromecast_ renderer, before posting your "Trace" log file.
 
 Note: In case you get issue while using Android devices at the same time, you can disable _Chromecast_ support adding `chromecast_extension = false` in your UMS.conf file found in your profile folder.
+
+***
+  * Next: [Command line arguments][2]
+  * Previous: [Web interface][1]
+  * Top: [Index][3]
+
+   [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Web-interface
+   [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Command-line-arguments
+   [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
