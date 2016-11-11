@@ -120,7 +120,7 @@ You could also have a look on the forum [here][12] and [there][13].
 ***
   * Next: [General configuration][30]
   * Previous: [Networking and technical basics][29]
-  * Top: [Help][18]
+  * Top: [Index][18]
 
    [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Build#on-linux
    [2]: http://www.universalmediaserver.com/forum/viewtopic.php?t=2761
