@@ -18,7 +18,7 @@ Using VLC for streaming web videos like YouTube does not work well. It is better
 
   * Next: [AviSynth][7]
   * Previous: [External applications][8]
-  * Top: [Help][9]
+  * Top: [Index][9]
 
    [1]: http://download.videolan.org/pub/videolan/vlc/0.9.8a/ (vlc 0.9.8a)
    [2]: http://forum.videolan.org/viewtopic.php?f=4&amp;t=63050 (VLC / UMS problems)
