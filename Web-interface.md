@@ -152,7 +152,7 @@ Default: 100 if 'search_recurse' is true, 2 if it's false.
 `web_transcode =`  (video MIME-type à utiliser pour le transcodage ? ex: x-flv )
 
 ***
-  * Next: [ChromeCast support][2]
+  * Next: [ChromeCast][2]
   * Previous: [CoreAVC][1]
   * Top: [Index][3]
 
