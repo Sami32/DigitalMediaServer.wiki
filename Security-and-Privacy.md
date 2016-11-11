@@ -124,7 +124,7 @@ folders = c:\kids\stuff, c:\kids\otherstuff
 
 * * *
   * Next: [Navigation / Share settings][1]
-  * Previous: [General Configuration][2]
+  * Previous: [General configuration][2]
   * Top: [Help][3]
 
    [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Navigation-Share
