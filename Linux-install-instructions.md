@@ -117,6 +117,11 @@ For CentOS, you can also use [Nux Dextop][11] repository, it have big choice but
 :warning: Work in progress :construction:   
 You could also have a look on the forum [here][12] and [there][13].
 
+***
+  * Next: [Linux install instructions][30]
+  * Previous: [Networking and technical basics][29]
+  * Top: [Help][18]
+
    [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Build#on-linux
    [2]: http://www.universalmediaserver.com/forum/viewtopic.php?t=2761
    [3]: https://en.wikipedia.org/wiki/Large_file_support
@@ -144,3 +149,6 @@ You could also have a look on the forum [here][12] and [there][13].
    [25]: https://wiki.archlinux.org/index.php/Java#Oracle_JVM
    [26]: https://help.ubuntu.com/community/Ps3MediaServer
    [27]: http://sourceforge.net/projects/unimediaserver/files/Official%20Releases/
+   [28]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
+   [29]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Installation
+   [30]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/General-Configuration
