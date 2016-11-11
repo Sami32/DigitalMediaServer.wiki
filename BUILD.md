@@ -94,7 +94,7 @@ Look for the Java Developer Package.
 
 ### Windows
 
-See http://code.google.com/p/msysgit/downloads/list
+See https://git-for-windows.github.io/
 
 For the "Adjusting your PATH environment" section,
 select "Run Git from the Windows Command Prompt".
