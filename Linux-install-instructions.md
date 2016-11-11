@@ -40,9 +40,9 @@ To install openjdk-8 run:
 Just omit one if you don't want that.  
 - Install dcraw and VLC on **Debian/Ubuntu** and derivates:  
 `sudo apt-get install dcraw vlc`  
-- Install dcraw and VLC on **Fedora** (3)**, OpenSUSE, Mandriva, Red Hat/Centos** (2) and derivates:  
+- Install dcraw and VLC on **Fedora** [(c)](#c)**, OpenSUSE, Mandriva, Red Hat/Centos** [(b)](#b) and derivates:  
 `sudo yum install dcraw vlc`  
-- Install VLC on **Fedora 22 and later** (1)  
+- Install VLC on **Fedora 22 and later** [(a)](#a)  
 `sudo dnf -y install vlc`
 - Install dcraw and VLC on **[Arch][22]** ([extra][21] repository must be enabled):  
 `sudo pacman -S dcraw vlc`
@@ -54,7 +54,7 @@ Just omit one if you don't want that.
 `sudo apt-get install lib32z1 lib32ncurses5 libbz2-1.0:i386 libstdc++6:i386`  
 - Install tsMuxeR dependencies on 64 bit **Fedora, OpenSUSE, Mandriva, Red Hat/Centos** and derivates:  
 `sudo yum install zlib.i686 ncurses-libs.i686 bzip2-libs.i686 libstdc++.i686`  
-- Install tsMuxeR on **Fedora 22 and later** (1)  
+- Install tsMuxeR on **Fedora 22 and later** [(a)](#a)  
 `sudo dnf install zlib.i686 ncurses-libs.i686 bzip2-libs.i686 libstdc++.i686`
 - Install tsMuxeR dependencies on 64 bit **[Arch][20]** ([multilib][19] repository must be enabled):  
 `sudo pacman -S lib32-zlib lib32-ncurses lib32-bzip2 lib32-libstdc++5`  
@@ -106,12 +106,12 @@ Many more Linux specific system informations can be found on the [forum][2], as 
 
 WARNING: On a Linux 32-bit system use files bigger than 2GB is generally not possible by the current default implementation even with file system supporting bigger files size, you will need to add [LFS][3] support.
 
-(**1**)  Using the [UnitedRPMs][4] (for Fedora 24 and later) or the free [RPM Fusion][5] repository, will allow you to add well maintained libraries that are missing in the official Fedora repositories, as [VLC][6].  
+<a name="a"></a>(**a**) Using the [UnitedRPMs][4] (for Fedora 24 and later) or the free [RPM Fusion][5] repository, will allow you to add well maintained libraries that are missing in the official Fedora repositories, as [VLC][6].  
 To enable the free _RPM Fusion_ repository in your system type this command line:  
 `sudo dnf install http://download1.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm`  
-(**2**) You need to enable [EPEL][8] on [RHEL 5 & 6][5] or compatible distributions like CentOS before you enable RPM Fusion for EL. See the fedoraproject wiki for instruction [how to enable EPEL][9].  
+<a name="b"></a>(**b**) You need to enable [EPEL][8] on [RHEL 5 & 6][5] or compatible distributions like CentOS before you enable RPM Fusion for EL. See the fedoraproject wiki for instruction [how to enable EPEL][9].  
 For CentOS, you can also use [Nux Dextop][11] repository, it have big choice but it's not up to date.  
-(**3**) To enable the free _RPM Fusion_ repository in Fedora 14 to Fedora 21 type this command line :  
+<a name="c"></a>(**c**) To enable the free _RPM Fusion_ repository in Fedora 14 to Fedora 21 type this command line :  
 `sudo yum install --nogpgcheck https://download1.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm`
 
 :warning: Work in progress :construction:   
