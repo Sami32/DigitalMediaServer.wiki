@@ -152,11 +152,11 @@ If you have recorded some TV shows and want to watch the DVR-MS files with UMS/P
 
 * * *
 
-  * Next: [External applications][1]
+  * Next: [Audio and Subtitles][1]
   * Previous: [Navigation / Share Settings][2]
-  * Top: [Help][3]
+  * Top: [Index][3]
 
-   [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/applications
+   [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Audio-and-Subtitles
    [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/navigation-share
    [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/index
   
