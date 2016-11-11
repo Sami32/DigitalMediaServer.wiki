@@ -56,7 +56,7 @@ After installing and configuring AviSynth, ffdshow and Haali media splitter you 
 
   * Next: [CoreAVC][11]
   * Previous: [VLC media player][12]
-  * Top: [Help][13]
+  * Top: [Index][13]
 
    [1]: http://en.wikipedia.org/wiki/Avisynth (AviSynth)
    [2]: http://sourceforge.net/projects/avisynth2/files/AviSynth%202.5/AviSynth%202.5.7/Avisynth_257.exe/download (AviSynth 2.5.7)
