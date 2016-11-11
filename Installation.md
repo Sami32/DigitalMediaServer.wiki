@@ -203,7 +203,7 @@ Examples:
 
   * Next: [Linux install instructions][16]
   * Previous: [Networking and technical basics][17]
-  * Top: [Help][18]
+  * Top: [Index][18]
 
    [1]: http://java.com/en/download/
    [2]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/setupwin1.jpg
