@@ -20,9 +20,9 @@ There is no GPU-support planned in ffdshow. So CoreAVC is the best choice for tr
 
 * * *
 
-  * Next: [Command line arguments][7]
+  * Next: [Web interface][7]
   * Previous: [AviSynth][8]
-  * Top: [Help][9]
+  * Top: [Index][9]
 
    [1]: http://www.coreavc.com/ (CoreAVC)
    [2]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/coreavc1.jpg
@@ -30,7 +30,7 @@ There is no GPU-support planned in ffdshow. So CoreAVC is the best choice for tr
    [4]: http://en.wikipedia.org/wiki/CUDA (CUDA)
    [5]: http://www.nvidia.com/Download/index.aspx?lang=en-us (nvidia driver)
    [6]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/coreavc3.jpg
-   [7]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Command-line-arguments
+   [7]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Web-interface
    [8]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/avisynth
    [9]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/index
   
