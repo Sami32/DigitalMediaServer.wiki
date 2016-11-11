@@ -31,3 +31,13 @@ videos type and the quality of your network.
   Asterisk `*` means transcode everything.  
   **Note**: This overrides the renderer configuration. It should only be used for
   troubleshooting when you are not able to edit the renderer configuration.
+
+***
+  * Next: [External applications][2]
+  * Previous: [Audio and Subtitles][1]
+  * Top: [Index][3]
+
+   [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Audio-and-Subtitles
+   [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Applications
+   [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
+https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Applications
