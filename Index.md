@@ -19,7 +19,7 @@ Universal Media Server (UMS) is a [DLNA][1] compliant [UPnP][2] Media Server. Or
     * [AviSynth][11]
     * [CoreAVC][12]
   * [Web interface] [26]
-  * [ChromeCast support] [27]
+  * [ChromeCast] [27]
   * [Command line arguments][22]
   * [Plugins][13]
   * [Pushing Media to a Renderer][21]
