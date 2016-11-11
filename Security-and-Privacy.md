@@ -108,7 +108,7 @@ The change(s) made from the GUI will be effective after a restart.
    Any configuration property can also be set on a per-device basis by creating a custom device configuration to override the default UMS settings (for full details see [Creating a Custom Device Configuration](https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Creating-a-custom-device-configuration)). For example, to customize the kids' TV:
   * Click the '*Customize this device*' button in the top right of the renderer's gui popup panel and specify a name for the configuration.
   * In the new conf file that opens up add any settings you wish to override for the TV, e.g. to change the server name and specify different folders:
-    ```ini
+```ini
 #----------------------------------------------------------------------------
 # Custom Device profile
 # See DefaultRenderer.conf for descriptions of all possible renderer options
@@ -121,13 +121,12 @@ device = uuid:7744ff6c-541f-48a8-0878-05fdebf240db
 server_name = Kid Stuff
 folders = c:\kids\stuff, c:\kids\otherstuff
 ```
- 
-* * *
 
-  * Next: [Navigation Share][1]
+* * *
+  * Next: [Navigation / Share settings][1]
   * Previous: [General Configuration][2]
   * Top: [Help][3]
 
    [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Navigation-Share
    [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/General-Configuration
-   [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/index
+   [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
