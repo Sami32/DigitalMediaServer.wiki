@@ -21,15 +21,15 @@ Below is a list of popular plugins for UMS.
 
 * * *
 
-  * Next: [Useful Links][3]
+  * Next: [Pushing media to a renderer][3]
   * Previous: [Command line arguments][4]
-  * Top: [Help][5]
+  * Top: [Index][5]
 
    [1]: http://ps3mediaserver.org/forum/viewtopic.php?f=4&amp;t=721&amp;p=12810#p12810
    [2]: http://ps3mediaserver.org/forum/viewtopic.php?f=12&amp;t=6117
-   [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/links
+   [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Pushing-Media-to-a-Renderer
    [4]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Command-line-arguments
-   [5]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/index
+   [5]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
    [6]: https://github.com/skeptical/jumpy
    [7]: http://www.universalmediaserver.com/forum/viewtopic.php?f=6&t=288
    [8]: https://github.com/SharkHunter/Channel/
