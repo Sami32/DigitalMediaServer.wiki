@@ -40,4 +40,3 @@ videos type and the quality of your network.
    [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Audio-and-Subtitles
    [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Applications
    [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
-https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Applications
