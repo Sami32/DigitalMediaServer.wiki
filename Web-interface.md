@@ -150,3 +150,12 @@ Default: 100 if 'search_recurse' is true, 2 if it's false.
 `web_low_speed =`  
 `web_mp4_trans =`  
 `web_transcode =`  (video MIME-type à utiliser pour le transcodage ? ex: x-flv )
+
+***
+  * Next: [ChromeCast support][2]
+  * Previous: [CoreAVC][1]
+  * Top: [Index][3]
+
+   [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/CoreAVC
+   [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/ChromeCast
+   [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
