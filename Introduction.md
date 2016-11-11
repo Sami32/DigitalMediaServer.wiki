@@ -57,7 +57,7 @@ You should also have enough free RAM, which means about 512 MB. There is also so
 
   * Next: [Networking and technical basics][11]
   * Previous: [Help][12]
-  * Top: [Help][12]
+  * Top: [Index][12]
 
    [1]: http://en.wikipedia.org/wiki/Digital_Living_Network_Alliance
    [2]: http://en.wikipedia.org/wiki/UPnP
