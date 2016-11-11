@@ -39,7 +39,7 @@ Here you will find buttons for the plugins that are installed. See the section [
 
   * Next: [Security and Privacy][2]
   * Previous: [Linux install instructions][3]
-  * Top: [Help][4]
+  * Top: [Index][4]
 
    [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/plugins
    [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Security-and-Privacy
