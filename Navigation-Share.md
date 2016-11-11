@@ -94,7 +94,7 @@ Note: It will not do anything if this isn't possible.
 
   * Next: [Transcoding Settings][1]
   * Previous: [Security and Privacy][2]
-  * Top: [Help][3]
+  * Top: [Index][3]
 
    [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/transcoding
    [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Security-and-Privacy
