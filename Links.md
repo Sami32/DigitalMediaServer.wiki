@@ -48,8 +48,8 @@
 
 * * *
 
-  * Previous: [Plugins][13]
-  * Top: [Help][14]
+  * Previous: [Frequently Asked Questions (FAQ)][13]
+  * Top: [Index][14]
 
    [1]: http://www.universalmediaserver.com
    [2]: http://ps3mediaserver.org/forum/viewtopic.php?f=2&amp;t=392&amp;p=1874
@@ -63,6 +63,6 @@
    [10]: http://ps3mediaserver.org/forum/viewtopic.php?f=2&amp;t=3390
    [11]: http://ps3mediaserver.org/forum/viewtopic.php?f=2&amp;t=3640
    [12]: http://ps3mediaserver.org/forum/viewtopic.php?f=2&amp;t=4449
-   [13]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/plugins
-   [14]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/index
+   [13]: http://www.universalmediaserver.com/faq/
+   [14]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
   
