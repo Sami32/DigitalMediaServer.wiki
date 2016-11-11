@@ -93,3 +93,12 @@ Whether the style rules defined by styled subtitles (ASS/SSA) should be followed
 - **3D subtitles depth (%)**  
 The depth of the 3D subtitles.  
 **Note**: This value should be between "-2" and "+2".
+
+***
+  * Next: [Video settings][2]
+  * Previous: [Transcoding settings][1]
+  * Top: [Index][3]
+
+  [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Transcoding
+  [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Video-settings
+  [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
