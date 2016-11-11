@@ -19,4 +19,4 @@ UMS can be launched with command line arguments. These arguments can either be u
 
    [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/ChromeCast
    [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Plugins
-   [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki
+   [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
