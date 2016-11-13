@@ -1,0 +1,21 @@
+Headless mode, also called Daemon mode, is a non Graphical User Interface (GUI) mode.  
+Meaning that you can only interact through interfaces like the web browsers.
+***
+
+### In Linux
+UMS can be run in headless mode only. For that you need to run it with `./UMS.sh console` or `./UMS.sh headless` command line.  
+UMS can also be installed as headless mode. More instructions can be found [here][1] and [there][2].  
+Running as a service requires to open the 5001 and 9001 ports in the firewall. Running as a service allows UMS to be still available, usable even if your are logged out of your account.  
+If you're running headless you can't enable trace mode from the GUI, so you need to add "trace" after "UMS.sh" on the command line: `./UMS.sh trace`
+
+### In Windows
+Right click on the UMS icon link and select "Properties", then select "Shortcut" tab. In the "Target" box add `headless`. After that you will need to "Apply" and validate with "OK" and you'll be done.  
+You can now run it manually or put this link in the "start up" menu of Windows.  
+Example: `"C:\Program Files\Universal Media Server\UMS.exe" headless`
+
+### In Macintosh
+
+
+
+   [1]: http://www.slsmk.com/how-to-install-universal-media-server-ums-on-ubuntu-in-headless-mode/
+   [2]: http://www.universalmediaserver.com/forum/viewtopic.php?f=3&t=1240&start=10#p7392
