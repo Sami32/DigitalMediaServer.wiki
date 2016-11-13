@@ -97,14 +97,15 @@ UMS access some files in the ums-<version> directory (the working directory).
 Other files will be looked for in `~/.config/UMS`
 
 **Notes**:  
+UMS can be run in **headless mode** only. For that you need to run it with `./UMS.sh console` or `./UMS.sh headless` command line.
 UMS can also be installed as Daemon, headless mode. More instructions can be found [here][16] and [there][15].  
 Running as a service requires to open the 5001 and 9001 ports in the firewall. Running as a service allows UMS to be still available, usable even if your are logged out of your account.  
 If you're running headless you can't enable trace mode from the GUI, so you need to add "trace" after "UMS.sh" on the command line: `./UMS.sh trace`
 
-Packaging instructions can be found [here][1] and [there][14].  
+**Packaging** instructions can be found [here][1] and [there][14].  
 Many more Linux specific system informations can be found on the [forum][2], as for that, we depend on the knowledge and experiences of our users.  
 
-WARNING: On a Linux 32-bit system use files bigger than 2GB is generally not possible by the current default implementation even with file system supporting bigger files size, you will need to add [LFS][3] support.
+**WARNING**: On a Linux 32-bit system use files bigger than 2GB is generally not possible by the current default implementation even with file system supporting bigger files size, you will need to add [LFS][3] support.
 
 <a name="a"></a>(**a**) Using the [UnitedRPMs][4] (for Fedora 24 and later) or the free [RPM Fusion][5] repository, will allow you to add well maintained libraries that are missing in the official Fedora repositories, as [VLC][6].  
 To enable the free _RPM Fusion_ repository in your system type this command line:  
