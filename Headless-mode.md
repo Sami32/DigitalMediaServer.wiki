@@ -17,9 +17,11 @@ Example:
 `"C:\Program Files\Universal Media Server\UMS.exe" headless`
 
 ### In [Macintosh][6]
-The name of the JAR must be adapted to the version used obviously.  
+Open a Terminal windows and type the following command lines:  
 `cd /Applications/Universal\ Media\ Server.app/Contents/Resources`  
 `java -jar /Applications/Universal\ Media\ Server.app/Contents/Java/ums-6.5.1-jar-with-dependencies.jar headless`
+
+**Note**: The name of the JAR must be adapted to the version used obviously. 
 
 ***
   * Next: [General configuration][3]
