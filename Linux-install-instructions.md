@@ -132,8 +132,7 @@ You could also have a look on the forum [here][12] and [there][13].
    [12]: http://www.universalmediaserver.com/forum/viewtopic.php?f=10&t=8518
    [13]: http://www.universalmediaserver.com/forum/viewtopic.php?t=2761
    [14]: https://wiki.debian.org/HowToPackageForDebian
-   [15]: http://www.universalmediaserver.com/forum/viewtopic.php?f=3&t=1240&start=10#p7392
-   [16]: http://www.slsmk.com/how-to-install-universal-media-server-ums-on-ubuntu-in-headless-mode/
+
    [17]: https://aur.archlinux.org/packages/ums/
    [18]: https://doc.ubuntu-fr.org/p7zip
    [19]: https://wiki.archlinux.org/index.php/Multilib
