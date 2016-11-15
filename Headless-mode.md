@@ -13,9 +13,13 @@ Right click on the UMS icon link and select "Properties", then select "Shortcut"
 You can now run it manually or put this link in the "start up" menu of Windows.  
 Example: `"C:\Program Files\Universal Media Server\UMS.exe" headless`
 
-### In Macintosh
-
-
+***
+  * Next: [General configuration][3]
+  * Previous: [Linux install][4]
+  * Top: [Index][5]
 
    [1]: http://www.slsmk.com/how-to-install-universal-media-server-ums-on-ubuntu-in-headless-mode/
    [2]: http://www.universalmediaserver.com/forum/viewtopic.php?f=3&t=1240&start=10#p7392
+   [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/General-Configuration
+   [4]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Linux-install-instructions
+   [5]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/index
