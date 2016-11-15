@@ -8,6 +8,7 @@ Universal Media Server (UMS) is a [DLNA][1] compliant [UPnP][2] Media Server. Or
   * [Networking and technical basics][4]
   * [Installation and basic configuration][5]
     * [Linux install][24]
+    * [Headless mode][28]
   * [General configuration][6]
     * [Security and Privacy][20]
   * [Navigation / Share settings][7]
@@ -91,3 +92,4 @@ DeFlanko used a Conversion tool "HTML to Markdown" with the help of this tool fo
    [25]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Video-settings
    [26]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Web-interface
    [27]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/ChromeCast
+   [28]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Headless-mode
