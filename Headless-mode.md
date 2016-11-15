@@ -12,7 +12,14 @@ If you're running headless you can't enable trace mode from the GUI, so you need
 ### In Windows
 Right click on the UMS icon link and select "Properties", then select "Shortcut" tab. In the "Target" box add `headless`. After that you will need to "Apply" and validate with "OK" and you'll be done.  
 You can now run it manually or put this link in the "start up" menu of Windows.  
-Example: `"C:\Program Files\Universal Media Server\UMS.exe" headless`
+
+Example:  
+`"C:\Program Files\Universal Media Server\UMS.exe" headless`
+
+### In [Macintosh][6]
+The name of the JAR must be adapted to the version used obviously.  
+`cd /Applications/Universal\ Media\ Server.app/Contents/Resources`  
+`java -jar /Applications/Universal\ Media\ Server.app/Contents/Java/ums-6.5.1-jar-with-dependencies.jar headless`
 
 ***
   * Next: [General configuration][3]
@@ -24,3 +31,4 @@ Example: `"C:\Program Files\Universal Media Server\UMS.exe" headless`
    [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/General-Configuration
    [4]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Linux-install-instructions
    [5]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/index
+   [6]: https://github.com/tofi86/universalJavaApplicationStub
