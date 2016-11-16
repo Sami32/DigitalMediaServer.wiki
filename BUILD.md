@@ -265,3 +265,8 @@ the "osx" profile explicity:
 Now that you have a build environment set up, you can start hacking on
 UMS. Instructions and tips for developing/patching UMS can be found
 [here](https://github.com/universalmediaserver/universalmediaserver/wiki/Development).
+
+***
+  * Top: [Home][1]
+
+   [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki
