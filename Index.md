@@ -13,12 +13,12 @@ Universal Media Server (UMS) is a [DLNA][1] compliant [UPnP][2] Media Server. Or
     * [[Security and Privacy|Security-and-Privacy]]
   * [[Navigation / Share settings|Navigation-Share]]
   * [[Transcoding settings|Transcoding]]
-    * [Audio and Subtitles][23]
-    * [Video settings] [25]
-  * [External applications][9]
-    * [VLC media player][10]
-    * [AviSynth][11]
-    * [CoreAVC][12]
+    * [[Audio and Subtitles|Audio-and-Subtitles]]
+    * [[Video settings|Video-settings]]
+  * [[External applications|External-applications]]
+    * [[VLC media player|VideoLAN]]
+    * [[AviSynth|AviSynth]]
+    * [[CoreAVC|]]
   * [Web interface] [26]
   * [ChromeCast] [27]
   * [Command line arguments][22]
@@ -69,10 +69,6 @@ DeFlanko used a Conversion tool "HTML to Markdown" with the help of this tool fo
 
    [1]: http://en.wikipedia.org/wiki/Digital_Living_Network_Alliance
    [2]: http://en.wikipedia.org/wiki/UPnP
-   [9]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/External-applications
-   [10]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/VideoLAN
-   [11]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/AviSynth
-   [12]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/CoreAVC
    [13]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Plugins
    [14]: http://www.universalmediaserver.com/faq/
    [15]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Links
@@ -81,8 +77,6 @@ DeFlanko used a Conversion tool "HTML to Markdown" with the help of this tool fo
    [19]: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=86EZ3CGNMZB5G
    [21]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Pushing-Media-to-a-Renderer
    [22]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Command-line-arguments
-   [23]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Audio-and-Subtitles
-   [25]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Video-settings
    [26]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Web-interface
    [27]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/ChromeCast
    [29]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Creating-a-custom-device-configuration
