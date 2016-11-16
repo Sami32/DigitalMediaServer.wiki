@@ -17,7 +17,7 @@ _This page is a Living Document and should be treated as such - Please suggest a
 
 #### [List of custom configurations in UMS][12]
 
-#### [Thanks][]
+#### [Thanks][9]
 
 ##### [Todo List][10]
 ***
