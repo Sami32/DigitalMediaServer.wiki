@@ -24,6 +24,8 @@ Universal Media Server (UMS) is a [DLNA][1] compliant [UPnP][2] Media Server. Or
   * [Command line arguments][22]
   * [Plugins][13]
   * [Pushing media to a renderer][21]
+  * [Editing Creating a custom device configuration][29]
+  * [How to change to TRACE logging][30]
   * [Frequently Asked Questions (FAQ)][14]
   * [Useful links][15]
 
@@ -93,3 +95,5 @@ DeFlanko used a Conversion tool "HTML to Markdown" with the help of this tool fo
    [26]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Web-interface
    [27]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/ChromeCast
    [28]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Headless-mode
+   [29]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Creating-a-custom-device-configuration
+   [30]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/How-to-change-to-TRACE-Logging
