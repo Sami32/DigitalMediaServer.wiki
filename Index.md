@@ -65,11 +65,11 @@ DeFlanko used a Conversion tool "HTML to Markdown" with the help of this tool fo
 * * *
 
   * Next: [[Introduction|Introduction]]
-  * Home: [[wiki|Home]]
+  * Home: [[Home|wiki]]
 
    [1]: http://en.wikipedia.org/wiki/Digital_Living_Network_Alliance
    [2]: http://en.wikipedia.org/wiki/UPnP
-   [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Introduction
+
    [4]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Networking
    [5]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Installation
    [6]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/General-Configuration
