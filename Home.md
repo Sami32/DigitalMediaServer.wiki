@@ -20,8 +20,6 @@ _This page is a Living Document and should be treated as such - Please suggest a
 #### [Thanks][9]
 
 ##### [Todo List][10]
-***
-Home: [Home][11]
 
    [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Comparison-of-Media-Servers
    [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
