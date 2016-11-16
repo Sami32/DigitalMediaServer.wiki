@@ -31,7 +31,7 @@ Universal Media Server (UMS) is a [DLNA][1] compliant [UPnP][2] Media Server. Or
 
 ## Development
 
-If you like this program, you can donate here. Thank you for your support!
+If you like this program, you can donate here. Thank you for your support !
 
 [![btn_donateCC_LG.gif][16]][19]
 
