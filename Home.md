@@ -15,8 +15,14 @@ _This page is a Living Document and should be treated as such - Please suggest a
 
 #### [Supported Devices][4]
 
-##### [Todo List][20]
+#### [List of custom configurations in UMS][12]
+
+#### [Thanks][]
+
+##### [Todo List][10]
 ***
+Home: [Home][11]
+
    [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Comparison-of-Media-Servers
    [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
    [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/FAQ
@@ -25,4 +31,7 @@ _This page is a Living Document and should be treated as such - Please suggest a
    [6]: http://www.universalmediaserver.com/forum/viewtopic.php?f=10&t=8518&hilit=Linux+install#p27765
    [7]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Build
    [8]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Development
-   [20]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/~TODO
+   [9]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Thanks
+   [10]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/~TODO
+   [11]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki
+   [12]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/List-of-Custom-Configurations-in-UMS
