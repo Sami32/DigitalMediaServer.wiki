@@ -8,5 +8,13 @@ One way to get the application to START in TRACE logging is to modify the [Logba
 Change this line `<root level="DEBUG">` to `<root level="TRACE">`
 
 Then relaunch UMS and recreate the error for the Developers, capture the ZIP file package and upload it to the Forums or Issue tracker. 
+***
 
-[1]: https://github.com/UniversalMediaServer/UniversalMediaServer/blob/master/src/main/external-resources/logback.xml#L84
+  * Next: [Frequently Asked Questions (FAQ)][2]
+  * Previous: [Editing / Creating a custom device configuration][3]
+  * Top: [Index][4]
+
+   [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/blob/master/src/main/external-resources/logback.xml#L84
+   [2]: http://www.universalmediaserver.com/faq/
+   [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Creating-a-custom-device-configuration
+   [4]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
