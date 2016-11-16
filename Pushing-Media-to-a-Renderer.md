@@ -5,10 +5,10 @@
 ![bump](https://cloud.githubusercontent.com/assets/1594203/8763760/49616ca4-2d7b-11e5-86c7-e2346f209a83.png)
 
 ***
-  * Next: [Frequently Asked Questions (FAQ)][2]
+  * Next: [Editing / Creating a custom device configuration][2]
   * Previous: [Plugins][1]
   * Top: [Index][3]
 
    [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Plugins
-   [2]: http://www.universalmediaserver.com/faq/
+   [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Creating-a-custom-device-configuration
    [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
