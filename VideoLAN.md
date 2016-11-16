@@ -27,6 +27,6 @@ Using VLC for streaming web videos like YouTube does not work well. It is better
    [5]: http://github.com/chocolateboy/pmsencoder (pmsencoder)
    [6]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/plugins
    [7]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/avisynth
-   [8]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/applications
+   [8]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/External-applications
    [9]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/index
   
