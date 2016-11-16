@@ -114,4 +114,5 @@ For help with building your own custom configuration, please see [https://github
 |-
 |}
 
+***
 Home: [https://github.com/UniversalMediaServer/UniversalMediaServer/wiki Home]
