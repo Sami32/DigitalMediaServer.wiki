@@ -64,8 +64,8 @@ DeFlanko used a Conversion tool "HTML to Markdown" with the help of this tool fo
 
 * * *
 
-  * Next: [Introduction][3]
-  * Home: [Home][18]
+  * Next: [[Introduction|Introduction]]
+  * Home: [[wiki|Home]]
 
    [1]: http://en.wikipedia.org/wiki/Digital_Living_Network_Alliance
    [2]: http://en.wikipedia.org/wiki/UPnP
@@ -84,7 +84,7 @@ DeFlanko used a Conversion tool "HTML to Markdown" with the help of this tool fo
    [15]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Links
    [16]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/btn_donateCC_LG.gif
    [17]: http://fuckyeahmarkdown.com/
-   [18]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki
+
    [19]: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=86EZ3CGNMZB5G
    [20]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Security-and-Privacy
    [21]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Pushing-Media-to-a-Renderer
