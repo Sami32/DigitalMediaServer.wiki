@@ -26,7 +26,7 @@
 * snoots
 * Tianuchka
 
-#### ...And you!
+#### ...And you !
 * [All those who contributed to the Project][1]
 * [All those on our forum][2]
 
