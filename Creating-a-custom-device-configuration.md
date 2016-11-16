@@ -32,3 +32,12 @@ device = uuid:7744ff6c-541f-48a8-0878-05fdebf240db
    ![customizing2.jpg](http://www.universalmediaserver.com/forum/download/file.php?id=1741)
 
 The caveat is that it's still experimental and some overrides may be ineffective.
+***
+
+  * Next: [How to change to TRACE logging][1]
+  * Previous: [Pushing media to a renderer][2]
+  * Top: [Index][3]
+
+   [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/How-to-change-to-TRACE-Logging
+   [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Pushing-Media-to-a-Renderer
+   [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
