@@ -38,5 +38,5 @@ videos type and the quality of your network.
   * Top: [Index][3]
 
    [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Audio-and-Subtitles
-   [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Applications
+   [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/External-applications
    [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
