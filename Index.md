@@ -4,30 +4,30 @@ Universal Media Server (UMS) is a [DLNA][1] compliant [UPnP][2] Media Server. Or
 
 ## Contents
 
-  * [[Introduction|Introduction]]
+  * [[Introduction|]]
   * [[Networking and technical basics|Networking]]
   * [[Installation and basic configuration|Installation]]
     * [[Linux install|Linux-install-instructions]]
-    * [[Headless mode|Headless-mode]]
-  * [[General configuration|General-Configuration]]
-    * [[Security and Privacy|Security-and-Privacy]]
+    * [[Headless mode|]]
+  * [[General configuration|]]
+    * [[Security and Privacy|]]
   * [[Navigation / Share settings|Navigation-Share]]
   * [[Transcoding settings|Transcoding]]
-    * [[Audio and Subtitles|Audio-and-Subtitles]]
-    * [[Video settings|Video-settings]]
-  * [[External applications|External-applications]]
+    * [[Audio and Subtitles|]]
+    * [[Video settings|]]
+  * [[External applications|]]
     * [[VLC media player|VideoLAN]]
-    * [[AviSynth|AviSynth]]
+    * [[AviSynth|]]
     * [[CoreAVC|]]
-  * [Web interface] [26]
-  * [ChromeCast] [27]
-  * [Command line arguments][22]
-  * [Plugins][13]
-  * [Pushing media to a renderer][21]
-  * [Editing / Creating a custom device configuration][29]
-  * [How to change to TRACE logging][30]
+  * [[Web interface|]]
+  * [[ChromeCast|]]
+  * [[Command line arguments|]]
+  * [[Plugins|]]
+  * [[Pushing media to a renderer|]]
+  * [[Editing / Creating a custom device configuration|Creating-a-custom-device-configuration]]
+  * [[How to change to TRACE logging|]]
   * [Frequently Asked Questions (FAQ)][14]
-  * [Useful links][15]
+  * [[Useful links|Links]]
 
 ## Development
 
@@ -64,20 +64,12 @@ DeFlanko used a Conversion tool "HTML to Markdown" with the help of this tool fo
 
 * * *
 
-  * Next: [[Introduction|Introduction]]
+  * Next: [[Introduction|]]
   * Home: [[Home|]]
 
    [1]: http://en.wikipedia.org/wiki/Digital_Living_Network_Alliance
    [2]: http://en.wikipedia.org/wiki/UPnP
-   [13]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Plugins
    [14]: http://www.universalmediaserver.com/faq/
-   [15]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Links
    [16]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/btn_donateCC_LG.gif
    [17]: http://fuckyeahmarkdown.com/
    [19]: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=86EZ3CGNMZB5G
-   [21]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Pushing-Media-to-a-Renderer
-   [22]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Command-line-arguments
-   [26]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Web-interface
-   [27]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/ChromeCast
-   [29]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Creating-a-custom-device-configuration
-   [30]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/How-to-change-to-TRACE-Logging
