@@ -4,7 +4,7 @@ Universal Media Server (UMS) is a [DLNA][1] compliant [UPnP][2] Media Server. Or
 
 ## Contents
 
-  * [Introduction][3]
+  * [[Introduction|Introduction]]
   * [Networking and technical basics][4]
   * [Installation and basic configuration][5]
     * [Linux install][24]
@@ -65,7 +65,7 @@ DeFlanko used a Conversion tool "HTML to Markdown" with the help of this tool fo
 * * *
 
   * Next: [[Introduction|Introduction]]
-  * Home: [[Home|wiki]]
+  * Home: [[Home|]]
 
    [1]: http://en.wikipedia.org/wiki/Digital_Living_Network_Alliance
    [2]: http://en.wikipedia.org/wiki/UPnP
