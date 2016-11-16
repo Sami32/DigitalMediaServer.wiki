@@ -17,5 +17,6 @@
 
 * [___] More defined explanation of Java Heap settings, and how to change them. Needs to provide some more detailed info as to the effect of changing them to the wrong settings, and 32bit vs 64bit use of Java
 
+***
 Home: [Home][1]
    [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki
