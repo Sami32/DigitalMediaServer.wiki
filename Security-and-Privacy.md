@@ -54,10 +54,10 @@ hide_video_settings = false
 
 * ### **UMS.deny**
 
-   The whitelist can only modify the rootfolder appearance. But if you have mixed things (you have 10 folder but only one should be restricted to the kids). To control access to individual folders (or media) you can use the UMS.deny. It works as follows:
-Add a file called **UMS.deny** to the same dir as your *UMS.conf* and to that file add ```tag.[name|file|sys]=regex```
-For each folder/file that should be added UMS will apply the regexp to the name, filename or system name and if the regexp matches the folder/file will NOT be added.
-   For example 
+   The whitelist can only modify the rootfolder appearance. But if you have mixed things (you have 10 folder but only one should be restricted to the kids). To control access to individual folders (or media) you can use the UMS.deny. It works as follows:  
+Add a file called **UMS.deny** to the same directory as your *UMS.conf* file and to that file add ```tag.[name|file|sys]=regex```  
+For each folder/file that should be added, UMS will apply the regular expression to the folder name or filename and if the regular expression matches the folder/file will NOT be added.  
+For example :  
    ```ini
 192.168.1.1.name=.*private.*
 ```
@@ -68,7 +68,7 @@ For each folder/file that should be added UMS will apply the regexp to the name,
    will remove all files that have *c:\tst* in their path
 etc.
 
-   If no rule in the deny file matches the file/folder is added.
+   If no rule are set in the "UMS.deny" file, the files/folders will be added.
 
 * ### Hiding folders  
 
