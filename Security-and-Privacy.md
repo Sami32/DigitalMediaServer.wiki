@@ -92,7 +92,7 @@ The change(s) made from the GUI will be effective after a restart.
 * ### **PIN code**
 
    All the above methods restricts access from various renderers. But if you can get access to a render that is allowed to see a folder those methods will not help you (if the kids has access to the living room tv which have access to all media then they have access to that media). The PIN code solves this issue. It allows you to hide folders/media behind a PIN code which you must enter FROM the render. By default the input is a sequence of digits (0-9) just like an ATM code. I strongly suggests that you use digit based codes as it becomes hard to type in from the renderer. But if you are extra paranoid you can add letters. It works as follows:  
-   Add a file called **UMS.code** to the same dir as your *UMS.conf* and to that file add ```regexp,code``` where regexp is a regular expression just like in UMS.deny and code is the code that will grant access to the folder/media.
+   Add a file called **UMS.code** to the same directory as your *UMS.conf* and to that file add ```regexp,code``` where _regexp_ is a regular expression just like in "UMS.deny" file and code is the code that will grant access to the folder/media.
    There is no length regulation on the code.  
    For example:  
    ```ini
