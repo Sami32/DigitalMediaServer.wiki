@@ -16,9 +16,10 @@ If you want to put UMS somewhere other than it's default location enter it here,
 
 ![UMS Advanced Settings](https://raw.githubusercontent.com/Optimusprimeums/UniversalMediaServer/new_images/src/main/external-resources/documentation/images/Advanced_settings.png)
 
-This Setup page allows advanced users to change the Java Heap values and conduct a clean UMS install (wipes out any previous UMS saved values, e.g Shared Folders etc.). Select **Next** to continue
+This Setup page allows advanced users to change the **Java Heap size** values and conduct a clean UMS install (wipes out any previous UMS saved values, e.g Shared Folders etc.). Select **Next** to continue
 
-**Caution**: Only change Java Heap values if you know what your doing, UMS uses default values that have been tested over time. 
+**Caution**: Only change Java Heap size values if you know what your doing, UMS uses default values that have been tested over time.  
+If you want change **Java Heap size** without reinstalling UMS, you can edit _UMS.bat_ file and replace `-Xmx768M` with your own value like `-Xmx1024M` for example.
 ***
 ![UMS Installing](https://raw.githubusercontent.com/Optimusprimeums/UniversalMediaServer/new_images/src/main/external-resources/documentation/images/Installing.png)
 
