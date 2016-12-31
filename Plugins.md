@@ -18,6 +18,7 @@ Below is a list of popular plugins for UMS.
   * [Soundcloud][19] 
   * Uitzending Gemist (Dutch TV web streams): 
   * [UMS web interface][14]
+  * [AutoDeleteFileAfterPlay][20]
 
 * * *
 
@@ -44,3 +45,4 @@ Below is a list of popular plugins for UMS.
    [17]: https://github.com/SharkHunter/GMPMS
    [18]: http://www.universalmediaserver.com/forum/viewtopic.php?f=6&t=224
    [19]: https://github.com/dradovic/SoundCloud4PS3
+   [20]: https://github.com/taconaut/UMS-Plugin-AutoDeleteFileAfterPlay
