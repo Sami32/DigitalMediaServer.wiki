@@ -1,4 +1,4 @@
-From the version 5,UMS has a device-specific configuration feature that works like so:
+From the version 5, UMS has a device-specific configuration feature that works like so:
 
 * Open the device's popup panel in the GUI and press '*Customize*':
 
