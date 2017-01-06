@@ -22,16 +22,11 @@ device = uuid:7744ff6c-541f-48a8-0878-05fdebf240db
 RendererIcon = C:\ProgramData\UMS\renderers\rpi128.png
 TranscodeVideo = MPEGTS-H264-AC3
 ```
-  * **UMS 5.1.4 only**: There's a bug (fixed in later versions) in the auto-generated settings which requires the following fix:  change uppercase '**D**evice' to lowercase '**d**evice' in this line at the top of the conf:
-   ```ini
-device = uuid:7744ff6c-541f-48a8-0878-05fdebf240db
-```
 
 * Save this file and the device should update in UMS, with the new overrides in effect.  The edit bar will show this new conf as primary, with the generic 'parent' conf accessible via the button to the left:
 
    ![customizing2.jpg](http://www.universalmediaserver.com/forum/download/file.php?id=1741)
 
-The caveat is that it's still experimental and some overrides may be ineffective.
 ***
 
   * Next: [How to change to TRACE logging][1]
