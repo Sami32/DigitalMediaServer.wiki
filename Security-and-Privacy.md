@@ -106,7 +106,7 @@ The change(s) made from the GUI will be effective after a restart.
 * ### **Custom Device Configuration**
 
    Any configuration property can also be set on a per-device basis by creating a custom device configuration to override the default UMS settings (for full details see [Creating a Custom Device Configuration](https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Creating-a-custom-device-configuration)). For example, to customize the kids' TV:
-  * Click the '*Customize this device*' button in the top right of the renderer's gui popup panel and specify a name for the configuration.
+  * Click the '*Customize this device*' button in the top right of the renderer's GUI popup panel and specify a name for the configuration.
   * In the new conf file that opens up add any settings you wish to override for the TV, e.g. to change the server name and specify different folders:
 ```ini
 #----------------------------------------------------------------------------
