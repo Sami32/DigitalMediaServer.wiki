@@ -1,10 +1,10 @@
 Ums 5 has an experimental device-specific configuration feature that works like so:
 
-* Open the device's popup panel in the gui and press '*Customize*':
+* Open the device's popup panel in the GUI and press '*Customize*':
 
    ![customizing1.jpg](http://www.universalmediaserver.com/forum/download/file.php?id=1740)
 
-* Give the custom configuration a name in the dialog that pops up. For instance here we're calling it '*rpi*' for raspberry pi. This configuration will be saved in your user profile folder inside the '*renderers*' subfolder, e.g. in Windows at *C:\ProgramData\UMS\renderers\rpi.conf*.
+* Give the custom configuration a name in the dialog that popup. For instance here we're calling it '*rpi*' for Raspberry Pi. This configuration will be saved in your user profile folder inside the '*renderers*' subfolder, e.g. in Windows at *C:\ProgramData\UMS\renderers\rpi.conf*.
 
 
 * The new conf file should open up in your text editor, e.g. Notepad. Add/override any renderer or *UMS.conf* setting for this specific device, for example here we're changing the icon and transcoding settings:
