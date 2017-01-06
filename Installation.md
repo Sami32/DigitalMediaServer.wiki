@@ -21,6 +21,7 @@ This Setup page allows advanced users to change the **Java Heap size** values an
 **Caution**: Only change Java Heap size values if you know what your doing, UMS uses default values that have been tested over time.  
 If you want later change **Java Heap size** without reinstalling UMS, you can edit _UMS.bat_ file and replace `-Xmx768M` with your own value like `-Xmx1024M` for example. Or you can modify the registry value `HeapMem` found under the following key:  
 HKEY_CURRENT_USER\Software\Universal Media Server\
+That's said, past 4GB of RAM on the computer, UMS will install with 1280MB of Java Heap size, 768MB by default in case of less of 4GB of RAM is available.
 ***
 ![UMS Installing](https://raw.githubusercontent.com/Optimusprimeums/UniversalMediaServer/new_images/src/main/external-resources/documentation/images/Installing.png)
 
