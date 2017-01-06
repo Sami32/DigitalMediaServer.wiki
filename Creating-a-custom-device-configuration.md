@@ -23,7 +23,7 @@ RendererIcon = C:\ProgramData\UMS\renderers\rpi128.png
 TranscodeVideo = MPEGTS-H264-AC3
 ```
 
-* Save this file and the device should update in UMS, with the new overrides in effect.  The edit bar will show this new conf as primary, with the generic 'parent' conf accessible via the button to the left:
+* Save this file and the device should update in UMS, with the new overrides in effect.  The edit bar will show this new configuration as primary, with the generic 'parent' conf accessible via the button to the left:
 
    ![customizing2.jpg](http://www.universalmediaserver.com/forum/download/file.php?id=1741)
 
