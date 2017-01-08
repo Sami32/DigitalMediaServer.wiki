@@ -80,12 +80,12 @@ _same steps as above, just this time_
 * Done!
 
 
-**Note**: In case you encounter NetBeans build error, you should have a look at [this forum topic][6].
+**Note**: In case you encounter NetBeans build error, you should have a look at [this forum topic][7].
 
   [1]:https://netbeans.org/downloads/
   [2]:http://sourceforge.net/projects/unimediaserver/files/Official%20Releases/Windows/UMSBuilder-1.6.zip/download
   [3]:https://github.com/UniversalMediaServer/UniversalMediaServer.git
   [4]:http://bit.ly/1fFdP0I
   [5]:https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/How-to-Build-UMS-(Advanced)#wiki-build-ums
-[6]:http://www.universalmediaserver.com/forum/viewtopic.php?f=14&t=3582
-[6]:http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html
+  [6]:http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html
+  [7]:http://www.universalmediaserver.com/forum/viewtopic.php?f=14&t=3582
