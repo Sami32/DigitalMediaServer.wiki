@@ -80,7 +80,7 @@ _same steps as above, just this time_
 * Done!
 
 
-**Note**: You can also have a look on [this forum topic][6].
+**Note**: In case you encounter NetBeans build error, you should have a look at [this forum topic][6].
 
   [1]:https://netbeans.org/downloads/
   [2]:http://sourceforge.net/projects/unimediaserver/files/Official%20Releases/Windows/UMSBuilder-1.6.zip/download
