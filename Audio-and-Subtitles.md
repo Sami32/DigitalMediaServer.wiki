@@ -22,24 +22,24 @@ This enables playback of DTS digital surround sound via optical digital audio ou
 Encoded audio passthrough is used to embed HD Audio data like AC-3 and DTS 
 into a LPCM stream, according to [IEC-61937](https://webstore.iec.ch/preview/info_iec61937-7%7Bed2.0%7Den.pdf), used by [S/PDIF](https://en.wikipedia.org/wiki/S/PDIF).
 
-- **AC-3 re-encoding audio bitrate (in Kbps) (e.g. 384, 448, 576, 640)**  
+- **AC-3 re-encoding audio bitrate (in Kbit/s) (e.g. 384, 448, 576, 640)**  
 Specify the bitrate for AC-3 transcoding; it will not exceed the quality
 supported by the AV receiver or amplifier.
 
 - **Audio language priority**  
-A comma-separated list of language codes ([ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)) that defines the priority for when choosing audio languages.  
+A comma-separated list of language codes [ISO 639-2][4] that defines the priority for when choosing audio languages.  
 Where `und` stand for "undefined", `loc` for locale; if empty, the default values will be overridden.  
 The configuration by default is "eng,fre,jpn,ger,und".
 
 ## 2. Subtitles settings tab
 
 - **Subtitles language priority**  
-A comma separated list of language codes ([ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)) that defines the priority when choosing subtitles languages.  
+A comma separated list of language codes [ISO 639-2][4] that defines the priority when choosing subtitles languages.  
 Where `und` stands for "undefined". If empty, the default values will be overridden.
 The configuration by default is "eng,fre,jpn,ger,und".
 
 - **Forced language**  
-By default this value is empty, which will let UMS pick the subtitles language ([ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)).
+By default this value is empty, which will let UMS pick the subtitles language [ISO 639-2][4].
 
 - **Forced tags**  
 This tag identify the subtitles language that will be forced. By default this value is set to "forced".  
@@ -102,3 +102,4 @@ The depth of the 3D subtitles.
   [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Transcoding
   [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Video-settings
   [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
+  [4]: https://en.wikipedia.org/wiki/List_of_ISO_639-2_codes
