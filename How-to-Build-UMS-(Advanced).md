@@ -21,14 +21,14 @@ I chose ALL because "why not right?"
 
 You can install Netbeans with the commandline argument "--javahome XXX" to use the JDK downloaded with UMSBuilder-1.6. For example:
 
-`netbeans-8.0-windows.exe --javahome C:\path-to-extracted-UMSBuilder-1.6\JDK-1.7.25\`
+`netbeans-8.0-windows.exe --javahome C:\path-to-extracted-UMSBuilder-1.9\JDK-1.7.80\`
 
 ## Configure Netbeans to look to the Code Folder
 * Click on File --> Open Project
 
 ![Open Project](http://www.universalmediaserver.com/images/Wiki/Open_Project.png)
 
-* Find your UMSBuilder-1.6 folder and select the Code Folder
+* Find your UMSBuilder-1.9 folder and select the Code Folder
 
 ![Open Code folder](http://www.universalmediaserver.com/images/Wiki/Open_Code_Folder.png)
 
@@ -80,7 +80,9 @@ _same steps as above, just this time_
 * Done!
 
 
-**Note**: In case you encounter NetBeans build error, you should have a look at [this forum topic][7].
+**Note**: In case you encounter NetBeans build error, many chance are that you will need to upgrade your Maven version to 3.1.1 or newer and apply it in Netbean following steps:
+**Options > Java > Maven > Maven Home: Browse <select> < Open > Apply > OK**
+More detailed informations can be found on [this forum topic][7].
 
   [1]:https://netbeans.org/downloads/
   [2]:http://sourceforge.net/projects/unimediaserver/files/Official%20Releases/Windows/UMSBuilder-1.6.zip/download
