@@ -10,7 +10,7 @@ Below is a list of popular plugins for UMS.
   * [Channels Plugin][8] - [Forum Support Thread][9]
   * [GoogleMusic plugin][17] - [Forum Support Thread][18]
   * [GrooveShark][10] - [Forum Support Thread][11]
-  * [Jumpy][6] - [Forum Support Thread][7] - [Tutorial][13] [How to automatically push media to your renderer][21]
+  * [Jumpy][6] - [Forum Support Thread][7] - [Tutorial][13] - [How to automatically push media to your renderer][21]
   * [Last.fm][1]
   * [MediaMonkey][12]
   * [MovieInfo][15] - [Forum Support Thread][16]
