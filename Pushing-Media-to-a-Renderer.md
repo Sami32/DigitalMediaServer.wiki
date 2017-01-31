@@ -1,4 +1,4 @@
-* Push from gui:
+* Push from GUI:
 ![gui2](https://cloud.githubusercontent.com/assets/1594203/8763775/fde3b16e-2d7b-11e5-80e0-dbb3dd697827.jpg)
 
 * Bump from web interface:
