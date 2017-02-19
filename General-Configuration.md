@@ -38,11 +38,11 @@ Here you will find buttons for the plugins that are installed. See the section [
 * * *
 
   * Next: [Security and Privacy][2]
-  * Previous: [Headless mode][3]
+  * Previous: [Mac OS X issue][3]
   * Top: [Index][4]
 
    [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/plugins
    [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Security-and-Privacy
-   [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Headless-mode
+   [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Mac-OS-X-issue
    [4]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/index
   
