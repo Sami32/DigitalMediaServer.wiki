@@ -7,10 +7,10 @@ https://www.tekrevue.com/tip/gatekeeper-macos-sierra/
 http://www.imore.com/how-open-apps-unidentified-developers-mac
 
 ***
-  * Next: [][1]
-  * Previous: [Mac OS X issue][2]
+  * Next: [General configuration][1]
+  * Previous: [Headless mode][2]
   * Top: [Index][3]
 
-   [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Mac-OS-X-issue
-   [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Linux-install-instructions
+   [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/General-Configuration
+   [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Headless-mode
    [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/index
