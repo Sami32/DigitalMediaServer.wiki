@@ -5,3 +5,12 @@ It's due to Gatekeeper, first introduced in OS X Mountain Lion, that is a Mac se
 You can disable it for all the applications, or more safely only for some. Here are the steps to follow:  
 https://www.tekrevue.com/tip/gatekeeper-macos-sierra/  
 http://www.imore.com/how-open-apps-unidentified-developers-mac
+
+***
+  * Next: [][1]
+  * Previous: [Mac OS X issue][2]
+  * Top: [Index][3]
+
+   [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Mac-OS-X-issue
+   [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Linux-install-instructions
+   [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/index
