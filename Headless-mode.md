@@ -30,7 +30,7 @@ Open a Terminal windows and type the following command lines:
 
    [1]: http://www.slsmk.com/how-to-install-universal-media-server-ums-on-ubuntu-in-headless-mode/
    [2]: http://www.universalmediaserver.com/forum/viewtopic.php?f=3&t=1240&start=10#p7392
-   [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Mac OS X issue
+   [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Mac-OS-X-issue
    [4]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Linux-install-instructions
    [5]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/index
    [6]: https://github.com/tofi86/universalJavaApplicationStub
