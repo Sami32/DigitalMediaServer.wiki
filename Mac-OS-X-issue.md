@@ -1,11 +1,11 @@
-Gatekeeper, was first introduced in OS X Mountain Lion, it's a Mac security feature which prevents the user from launching potentially harmful applications.
+_Gatekeeper_, was first introduced in OS X Mountain Lion, it's a Mac security feature which prevents the user from launching potentially harmful applications.
 
 
 If you received an "**Universal Media Server.app is damaged and can't be opened**..." message at running time, it's just mean that the application is not "authorized" by Apple, not identified as safe.
 
 You can disable it for all the applications, or more safely only for some. Here are the steps to follow:  
-https://www.tekrevue.com/tip/gatekeeper-macos-sierra/  
-http://www.imore.com/how-open-apps-unidentified-developers-mac
+
+**Note**: for more detailed informations check [here][4] and [there][5].
 
 ***
   * Next: [General configuration][1]
@@ -15,3 +15,5 @@ http://www.imore.com/how-open-apps-unidentified-developers-mac
    [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/General-Configuration
    [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Headless-mode
    [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/index
+   [4]: https://www.tekrevue.com/tip/gatekeeper-macos-sierra/
+   [5]: http://www.imore.com/how-open-apps-unidentified-developers-mac
