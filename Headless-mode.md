@@ -24,13 +24,13 @@ Open a Terminal windows and type the following command lines:
 **Note**: The name of the JAR must be adapted to the version used obviously. 
 
 ***
-  * Next: [General configuration][3]
+  * Next: [Mac OS X issue][3]
   * Previous: [Linux install][4]
   * Top: [Index][5]
 
    [1]: http://www.slsmk.com/how-to-install-universal-media-server-ums-on-ubuntu-in-headless-mode/
    [2]: http://www.universalmediaserver.com/forum/viewtopic.php?f=3&t=1240&start=10#p7392
-   [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/General-Configuration
+   [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Mac OS X issue
    [4]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Linux-install-instructions
    [5]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/index
    [6]: https://github.com/tofi86/universalJavaApplicationStub
