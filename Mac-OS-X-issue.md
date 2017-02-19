@@ -16,7 +16,8 @@ The Gatekeeper settings can be found in _System Preferences_ > _Security & Priva
 Click the padlock in the lower-left corner to enter your password and make changes, then select “Anywhere” from the list of _Gatekeeper_ options. The security feature will no longer bug you about apps from unidentified developers.
 
 **Note**: More detailed informations can be found [here][4] and [there][5].  
-An user succeed using that command line: `xattr -rc "/Applications/Universal Media Server.app"`
+An user succeed using that command line:  
+`xattr -rc "/Applications/Universal Media Server.app"`
 
 ***
   * Next: [General configuration][1]
