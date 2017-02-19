@@ -3,9 +3,19 @@ _Gatekeeper_, was first introduced in OS X Mountain Lion, it's a Mac security fe
 
 If you received an "**Universal Media Server.app is damaged and can't be opened**..." message at running time, it's just mean that the application is not "authorized" by Apple, not identified as safe.
 
-You can disable it for all the applications, or more safely only for some. Here are the steps to follow:  
+You can disable it for all the applications, or more safely only for some. Here are the steps to follow:
 
-**Note**: for more detailed informations check [here][4] and [there][5].
+### Temporarily Bypass _Gatekeeper_  
+- To temporarily bypass Gatekeeper, **right-click** (or Control-click) on the app’s icon and select **Open**.  
+You’ll still receive an alert message, but this time it’s only a warning. Clicking **Open** again will launch the app.
+
+### Disable _Gatekeeper_  
+- Open a Terminal windows and enter the following command, followed by your admin password when prompted:  
+`sudo spctl --master-disable`  
+The Gatekeeper settings can be found in _System Preferences_ > _Security & Privacy_ > _General_. The Gatekeeper options are located beneath “All apps downloaded from:”  
+Click the padlock in the lower-left corner to enter your password and make changes, then select “Anywhere” from the list of _Gatekeeper_ options. The security feature will no longer bug you about apps from unidentified developers.
+
+**Note**: More detailed informations can be found [here][4] and [there][5].
 
 ***
   * Next: [General configuration][1]
