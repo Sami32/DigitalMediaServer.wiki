@@ -63,9 +63,9 @@ The character encoding (or code page) that should use for non-Unicode external s
 Determine whether or not MEncoder should use FriBiDi mode, which is needed to display subtitles in languages that read from right to left, like Arabic, Farsi, Hebrew, Urdu, etc.
 
 - **Specify TrueType font**  
-Allow to choose a font already registered in the OS. For Windows users it's mean that the font file should be into the "\Windows\Fonts" folder, that can be done manually or clicking the right mouse button on the font file and choose "Install".
+Allow to choose a font, TTF or OTF, already registered in the OS. For Windows users it's mean that the font file should be into the "\Windows\Fonts" folder, that can be done manually or clicking the right mouse button on the font file and choose "Install".
 For other operational systems the font file must be also put into the font folder or used the specific technique to register it to the OS.
-If not properly specified or not registered in the OS the default font is used.
+If not properly specified or not registered in the OS, the _Universal Media Server_ default font is used.
 
 - **Styled subtitles**  
 Will have effect only if you use FFmpeg video engine and you selected `Use font settings` in _Transcoding Settings --> Video Files Engines --> FFmpeg_ or that you set `ffmpeg_fontconfig=true` in your _UMS.conf_ file.  
