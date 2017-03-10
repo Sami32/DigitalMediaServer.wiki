@@ -103,7 +103,7 @@ This can often be fixed by uninstalling Java, restarting the computer, then inst
 
 Usually this is due to wireless connections being too slow.
 To make the videos use less bandwidth you can go to the Transcoding Settings tab and select a new value in the "Video quality settings" option.
-Try moving down the list (don't forget to click Save before testing) until your video plays smoothly.
+Try moving down the list until your video plays smoothly.
 
 #### [Why aren't Live Subtitles showing up for my language?][22]
 
