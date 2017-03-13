@@ -81,7 +81,7 @@ The margin used for ASS/SRT subtitling.
 The integer value for the subtitles colour. GUI offers palettes to choose from.  
 By default UMS pick the white color.
 
-**Note**: If your subtitles style settings are not taken in consideration as expected, edit your renderer configuration file, and comment (#) or delete the last lines beginning with `SupportedExternalSubtitlesFormats` and/or `SupportedInternalSubtitlesFormats`.
+  **Note**: If your subtitles style settings are not taken in consideration as expected, edit your renderer configuration file, and comment or delete the last lines beginning with `SupportedExternalSubtitlesFormats` and `SupportedInternalSubtitlesFormats`, then restart UMS.
 
 - **Load subtitles**  
 Choose whether UMS should check for external subtitles files with the same name as the media (*.srt, *.sub, *.ass, etc.).
