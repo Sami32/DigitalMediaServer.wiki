@@ -70,11 +70,11 @@ If not properly specified or not registered in the OS, the _Universal Media Serv
 - **Styled subtitles**  
 Will have effect only if you use FFmpeg video engine and you selected `Use font settings` in _Transcoding Settings --> Video Files Engines --> FFmpeg_ or that you set `ffmpeg_fontconfig=true` in your _UMS.conf_ file.  
   - **Font scale**  
-The font scale used for ASS subtitling.  
+The font scale used for ASS/SRT subtitling.  
   - **Font outline**  
-The outline parameter used for ASS subtitling.  
+The outline parameter used for ASS/SRT subtitling.  
   - **Font shadow**  
-The shadow parameter used for ASS subtitling.  
+The shadow parameter used for ASS/SRT subtitling.  
   - **Margin**  
 The margin used for ASS/SRT subtitling.  
   - **Color**  
