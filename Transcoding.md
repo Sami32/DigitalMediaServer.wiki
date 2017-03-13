@@ -68,7 +68,9 @@ Usually the TV or PS3 is used to upscale the video to optimal video resolution. 
   - **Use ASS/SSA subtitles styling**  
     Whether MEncoder should use ASS/SSA subtitles styling.  
   - **Fontconfig/embedded fonts**  
-    
+    Whether fontconfig is enabled, FFmpeg will force the font style with internal/embedded subtitles.  
+    The font style is not used for 3D videos and ASS subtitles, and do not apply to _FlowPlayer_ 
+    subtitles (Flash in the Web interface).
   - **Plaintext subtitles settings**  
     The subfont text scale, outline, blur and subpos parameters used for subtitling without ASS.  
   - **DVD/VOB subtitles quality**  
