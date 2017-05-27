@@ -9,14 +9,14 @@ should work on most Unix distributions.
 #### 1. Install the dependencies (this only needs to be done once):  
   1. UMS requires a **Java Virtual Machine** to run. Which version depends on which binary package was downloaded.  
 UMS for Java 7 would need version 7 or newer, UMS for Java 8 would need version 8 or newer.  
-The most common JVM's to use on Linux is openjdk. Which, if any, of the packages that's available depends on your distro, it's version and what sources are enabled.  
+The most common JVM's to use on Linux is [OpenJDK][15]. Which, if any, of the packages that's available depends on your distro, it's version and what sources are enabled.  
 - Install JVM on **Debian / [Ubuntu][26] / Mint** and derivates: Debian 8 need to use backports to install openjdk-8 at the time of writing. It's not possible to cover all the sources needed for the different versions in this document.  
 If the package isn't found, make sure to run `apt-get update` to make sure the sources are refreshed.  
 To install openjdk-7 run:  
 `sudo apt-get install openjdk-7-jre`  
 To install openjdk-8 run:  
 `sudo apt-get install openjdk-8-jre`  
-- Install JVM on **Fedora, OpenSUSE, Mandriva, Red Hat/Centos** and derivates:  
+- Install JVM on **Fedora, OpenSUSE, Mandriva, Red Hat / Centos** and derivates:  
   The [EPEL][8] (Extra Packages for Enterprise Linux) repository might be needed on some platforms like RHEL or CentOS.  
    To install openjdk-7 run:  
 `sudo yum install java-1.7.0-openjdk`  
@@ -31,7 +31,7 @@ To install openjdk-8 run:
   2. UMS use **MediaInfo** to get information about media files. It can be run without it, but media handling will suffer as UMS won't have a detailed information available.  
 - Install MediaInfo on **Debian / Ubuntu / Mint** and derivates:  
 `sudo apt-get install mediainfo`  
-- Install MediaInfo on **Fedora, OpenSUSE, Mandriva, Red Hat/Centos** and derivates:  
+- Install MediaInfo on **Fedora, OpenSUSE, Mandriva, Red Hat / Centos** and derivates:  
 `sudo yum install mediainfo `  
 - Install MediaInfo on **[Arch][24]** ([community][23] repository must be enabled):  
 `sudo pacman -S mediainfo`  
@@ -40,7 +40,7 @@ To install openjdk-8 run:
 Just omit one if you don't want that.  
 - Install DCRaw and VLC on **Debian / Ubuntu / Mint** and derivates:  
 `sudo apt-get install dcraw vlc`  
-- Install DCRaw and VLC on **Fedora** [(c)](#c)**, OpenSUSE, Mandriva, Red Hat/Centos** [(b)](#b) and derivates:  
+- Install DCRaw and VLC on **Fedora** [(c)](#c)**, OpenSUSE, Mandriva, Red Hat / Centos** [(b)](#b) and derivates:  
 `sudo yum install dcraw vlc`  
 - Install VLC on **Fedora 22 and later** [(a)](#a)  
 `sudo dnf -y install vlc`
@@ -52,7 +52,7 @@ Just omit one if you don't want that.
 `sudo dpkg --add-architecture i386`  
 `sudo apt-get update`  
 `sudo apt-get install lib32z1 lib32ncurses5 libbz2-1.0:i386 libstdc++6:i386`  
-- Install tsMuxeR dependencies on 64 bit **Fedora, OpenSUSE, Mandriva, Red Hat/Centos** and derivates:  
+- Install tsMuxeR dependencies on 64 bit **Fedora, OpenSUSE, Mandriva, Red Hat / Centos** and derivates:  
 `sudo yum install zlib.i686 ncurses-libs.i686 bzip2-libs.i686 libstdc++.i686`  
 - Install tsMuxeR on **Fedora 22 and later** [(a)](#a)  
 `sudo dnf install zlib.i686 ncurses-libs.i686 bzip2-libs.i686 libstdc++.i686`
@@ -132,7 +132,7 @@ You could also have a look on the forum [here][12] and [there][13].
    [12]: http://www.universalmediaserver.com/forum/viewtopic.php?f=10&t=8518
    [13]: http://www.universalmediaserver.com/forum/viewtopic.php?t=2761
    [14]: https://wiki.debian.org/HowToPackageForDebian
-
+   [15]: https://github.com/ojdkbuild/ojdkbuild
    [17]: https://aur.archlinux.org/packages/ums/
    [18]: https://doc.ubuntu-fr.org/p7zip
    [19]: https://wiki.archlinux.org/index.php/Multilib
