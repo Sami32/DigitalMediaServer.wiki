@@ -6,7 +6,7 @@ following commands (replace <version> with the version you're installing):
 **Note**: These instructions have been tested on Ubuntu 12.04 and Fedora 24, but something similar
 should work on most Unix distributions.
 
-#### 1. Install the dependencies (this only needs to be done once):  
+### 1. Install the dependencies (this only needs to be done once):  
   1. UMS requires a **Java Virtual Machine** to run. Which version depends on which binary package was downloaded.  
 UMS for Java 7 would need version 7 or newer, UMS for Java 8 would need version 8 or newer.  
 The most common JVM's to use on Linux is [OpenJDK][15]. Which, if any, of the packages that's available depends on your distro, it's version and what sources are enabled.  
@@ -72,14 +72,14 @@ Just omit one if you don't want that.
 Other distros and/or package managers not covered here will need to have the same/corresponding packages installed.  
 If a package isn't available, the binary must be downloaded and installed or built from source.  
  
-#### 2. Download the tarball:  
+### 2. Download the tarball:  
 If wget isn't installed, run: sudo apt-get install wget  
 `wget https://sourceforge.net/projects/unimediaserver/files/Official%20Releases/Linux/UMS-<version>.tgz/download`
 
-#### 3. Extract the tarball into a ums-<version> directory:  
+### 3. Extract the tarball into a ums-<version> directory:  
 `tar xzvf ums-<version>.tgz`
 
-#### 4. Run (UMS should NOT be run as root):  
+### 4. Run (UMS should NOT be run as root):  
 `cd ums-<version>`  
 `./UMS.sh`
 
@@ -87,7 +87,7 @@ If wget isn't installed, run: sudo apt-get install wget
 If you get some Java error on startup, mixing Java 32-bit and Java 64-bit is generally not a good idea, deleting all your Java versions and reinstall only the one necessary depending on your Linux system and UMS version (some Linux system support only Java 7 or Java 8 version).  
 If after that you get again problem, you can run the following debug command line: `sh -x UMS.sh`
 
-#### 5. The user may have to manually copying these files to his profile folder:   
+### 5. The user may have to manually copying these files to his profile folder:   
 - [ ] _UMS.conf_  
 - [ ] _WEB.conf_  
 - [ ] _ffmpeg.webfilters_  (used for _trailers.apple.com_ and perhaps others) 
