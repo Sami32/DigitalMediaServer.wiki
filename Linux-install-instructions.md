@@ -36,15 +36,15 @@ To install openjdk-8 run:
 - Install MediaInfo on **[Arch][24]** ([community][23] repository must be enabled):  
 `sudo pacman -S mediainfo`  
 
-  3. You can optionally install **dcraw** (to decode raw images from digital cameras) **and VLC** (to use as a transcoding engine).  
+  3. You can optionally install **DCRaw** (to decode raw images from digital cameras) **and VLC** (to use as a transcoding engine).  
 Just omit one if you don't want that.  
-- Install dcraw and VLC on **Debian/Ubuntu** and derivates:  
+- Install DCRaw and VLC on **Debian/Ubuntu** and derivates:  
 `sudo apt-get install dcraw vlc`  
-- Install dcraw and VLC on **Fedora** [(c)](#c)**, OpenSUSE, Mandriva, Red Hat/Centos** [(b)](#b) and derivates:  
+- Install DCRaw and VLC on **Fedora** [(c)](#c)**, OpenSUSE, Mandriva, Red Hat/Centos** [(b)](#b) and derivates:  
 `sudo yum install dcraw vlc`  
 - Install VLC on **Fedora 22 and later** [(a)](#a)  
 `sudo dnf -y install vlc`
-- Install dcraw and VLC on **[Arch][22]** ([extra][21] repository must be enabled):  
+- Install DCRaw and VLC on **[Arch][22]** ([extra][21] repository must be enabled):  
 `sudo pacman -S dcraw vlc`
 
   4. UMS uses **tsMuxeR** as a transcoding engine. tsMuxeR is 32 bit only, so installation of some 32 bit libraries are necessary **on 64 bit platforms** if you want to use tsMuxeR as a transcoding engine.  
