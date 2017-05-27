@@ -10,7 +10,7 @@ should work on most Unix distributions.
   1. UMS requires a **Java Virtual Machine** to run. Which version depends on which binary package was downloaded.  
 UMS for Java 7 would need version 7 or newer, UMS for Java 8 would need version 8 or newer.  
 The most common JVM's to use on Linux is openjdk. Which, if any, of the packages that's available depends on your distro, it's version and what sources are enabled.  
-- Install JVM on **Debian/[Ubuntu][26]** and derivates: Debian 8 need to use backports to install openjdk-8 at the time of writing. It's not possible to cover all the sources needed for the different versions in this document.  
+- Install JVM on **Debian/[Ubuntu][26]/Mint** and derivates: Debian 8 need to use backports to install openjdk-8 at the time of writing. It's not possible to cover all the sources needed for the different versions in this document.  
 If the package isn't found, make sure to run `apt-get update` to make sure the sources are refreshed.  
 To install openjdk-7 run:  
 `sudo apt-get install openjdk-7-jre`  
@@ -29,7 +29,7 @@ To install openjdk-8 run:
 `sudo pacman -S jre8-openjdk`  
 
   2. UMS use **MediaInfo** to get information about media files. It can be run without it, but media handling will suffer as UMS won't have a detailed information available.  
-- Install MediaInfo on **Debian/Ubuntu** and derivates:  
+- Install MediaInfo on **Debian/Ubuntu/Mint** and derivates:  
 `sudo apt-get install mediainfo`  
 - Install MediaInfo on **Fedora, OpenSUSE, Mandriva, Red Hat/Centos** and derivates:  
 `sudo yum install mediainfo `  
@@ -38,7 +38,7 @@ To install openjdk-8 run:
 
   3. You can optionally install **DCRaw** (to decode raw images from digital cameras) **and VLC** (to use as a transcoding engine).  
 Just omit one if you don't want that.  
-- Install DCRaw and VLC on **Debian/Ubuntu** and derivates:  
+- Install DCRaw and VLC on **Debian/Ubuntu/Mint** and derivates:  
 `sudo apt-get install dcraw vlc`  
 - Install DCRaw and VLC on **Fedora** [(c)](#c)**, OpenSUSE, Mandriva, Red Hat/Centos** [(b)](#b) and derivates:  
 `sudo yum install dcraw vlc`  
@@ -48,7 +48,7 @@ Just omit one if you don't want that.
 `sudo pacman -S dcraw vlc`
 
   4. UMS uses **tsMuxeR** as a transcoding engine. tsMuxeR is 32 bit only, so installation of some 32 bit libraries are necessary **on 64 bit platforms** if you want to use tsMuxeR as a transcoding engine.  
-- Install tsMuxeR dependencies on 64 bit **Debian/Ubuntu** and derivates:  
+- Install tsMuxeR dependencies on 64 bit **Debian/Ubuntu/Mint** and derivates:  
 `sudo dpkg --add-architecture i386`  
 `sudo apt-get update`  
 `sudo apt-get install lib32z1 lib32ncurses5 libbz2-1.0:i386 libstdc++6:i386`  
@@ -60,7 +60,7 @@ Just omit one if you don't want that.
 `sudo pacman -S lib32-zlib lib32-ncurses lib32-bzip2 lib32-libstdc++5`  
 
   5. You can optionally install **P7Zip**, UMS will use it for archives browsing.  
- - Install [P7Zip][18] on **Debian/Ubuntu** and derivates:  
+ - Install [P7Zip][18] on **Debian/Ubuntu/Mint** and derivates:  
 `sudo apt-get install p7zip`  
  - Install P7Zip on **Fedora, OpenSUSE, Mandriva, Red Hat, CentOS** and derivates:  
 `sudo yum install p7zip`  
@@ -100,7 +100,7 @@ Other files will be looked for in `~/.config/UMS`
 Packaging instructions can be found [here][1] and [there][14].  
 Many more Linux specific system informations can be found on the [forum][2], as for that, we depend on the knowledge and experiences of our users.  
 
-**WARNING**: On a Linux 32-bit system use files bigger than 2GB is generally not possible by the current default implementation even with file system supporting bigger files size, you will need to add [LFS][3] support.
+**WARNING**: On a Linux 32-bit system use files bigger than 2 GB is generally not possible by the current default implementation even with file system supporting bigger files size, you will need to add [LFS][3] support.
 
 <a name="a"></a>(**a**) Using the [UnitedRPMs][4] (for Fedora 24 and later) or the free [RPM Fusion][5] repository, will allow you to add well maintained libraries that are missing in the official Fedora repositories, as [VLC][6].  
 To enable the free _RPM Fusion_ repository in your system type this command line:  
