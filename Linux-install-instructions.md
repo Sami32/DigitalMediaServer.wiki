@@ -10,7 +10,7 @@ should work on most Unix distributions.
   1. UMS requires a **Java Virtual Machine** to run. Which version depends on which binary package was downloaded.  
 UMS for Java 7 would need version 7 or newer, UMS for Java 8 would need version 8 or newer.  
 The most common JVM's to use on Linux is [OpenJDK][15]. Which, if any, of the packages that's available depends on your distro, it's version and what sources are enabled.  
-- Install JVM on **Debian / [Ubuntu][26] / Mint** and derivates: Debian 8 need to use backports to install openjdk-8 at the time of writing. It's not possible to cover all the sources needed for the different versions in this document.  
+- Install JVM on **Debian / [Ubuntu][26] / Mint** and derivates: Debian 8 need to use backports to install OpenJDK 8 at the time of writing. It's not possible to cover all the sources needed for the different versions in this document.  
 If the package isn't found, make sure to run `apt-get update` to make sure the sources are refreshed.  
 To install openjdk-7 run:  
 `sudo apt-get install openjdk-7-jre`  
