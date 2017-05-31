@@ -25,7 +25,7 @@ Open a Terminal windows and type the following command lines:
 
 ***
   * Next: [Mac OS X issue][3]
-  * Previous: [DVD-issue-with-Linux][4]
+  * Previous: [DVD issue with Linux][4]
   * Top: [Index][5]
 
    [1]: http://www.slsmk.com/how-to-install-universal-media-server-ums-on-ubuntu-in-headless-mode/
