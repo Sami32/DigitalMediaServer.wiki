@@ -9,8 +9,8 @@ TODO
 
 * * *
 
-  * Next: [Installation][2]
-  * Previous: [Networking][1]
+  * Next: [Installation and basic configuration][2]
+  * Previous: [Networking and technical basics][1]
   * Top: [Index][3]
 
    [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Networking
