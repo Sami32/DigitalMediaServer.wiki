@@ -8,6 +8,7 @@ Universal Media Server (UMS) is a [DLNA][1] compliant [UPnP][2] Media Server. Or
   * [[Networking and technical basics|Networking]]
   * [[Installation and basic configuration|Installation]]
     * [[Linux install|Linux-install-instructions]]
+    * [[DVD playing issue with Linux|DVD-issue-with-Linux]]
     * [[Headless mode|]]
     * [[Mac OS X issue|]]
   * [[General configuration|]]
