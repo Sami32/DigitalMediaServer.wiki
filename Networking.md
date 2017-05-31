@@ -54,7 +54,7 @@ Windows only discovers UPnP devices in your home network when [SSDP][28] service
 * * *
 
   * Next: [Installation and basic configuration][31]
-  * Previous: [SSL-issue][32]
+  * Previous: [SSL issue][32]
   * Top: [Index][33]
 
    [1]: http://en.wikipedia.org/wiki/Adsl
