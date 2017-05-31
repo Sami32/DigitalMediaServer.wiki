@@ -1,5 +1,5 @@
 If you get an issue, like pixelated video, while playing DVD/DVDISO, make sure you have installed and updated all your libraries used by _Mplayer_.  
-If your issue still persist, install the latest _MPlayer_ should solve your issue.  
+If your issue still persist, installing the latest _MPlayer_ should solve your issue.  
 
 ***
   * Next: [Headless mode][1]
