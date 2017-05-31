@@ -207,7 +207,7 @@ Examples:
 * * *
 
   * Next: [Linux install instructions][16]
-  * Previous: [Networking and technical basics][17]
+  * Previous: [SSL issue][17]
   * Top: [Index][18]
 
    [1]: http://java.com/en/download/
@@ -226,6 +226,6 @@ Examples:
    [14]: http://www.universalmediaserver.com/forum/
    [15]: http://ps3mediaserver.org/forum/viewtopic.php?f=6&amp;t=3507&amp;p=16952#p16952
    [16]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Linux-install-instructions
-   [17]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Networking
+   [17]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/SSL-issue
    [18]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
    [19]: http://m.wikihow.com/Increase-Java-Memory-in-Windows-7
