@@ -5,4 +5,14 @@ http://www.universalmediaserver.com/forum/viewtopic.php?f=9&t=9621
 http://opentox.ntua.gr/index.php?option=com_content&view=article&id=77:ssl-certificates&catid=25&Itemid=465  
 https://www.howtogeek.com/howto/41382/how-to-use-linux-commands-in-windows-with-cygwin/  
 
-Note: Work need to be done
+TODO
+
+* * *
+
+  * Next: [Installation][2]
+  * Previous: [Networking][1]
+  * Top: [Index][3]
+
+   [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Networking
+   [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Installation
+   [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
