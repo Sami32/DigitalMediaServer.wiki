@@ -76,6 +76,8 @@ You are now able to browse your computer and play media files.
 
 ![ps3-browsing.jpg][9]
 
+## [Launch UMS with a custom profile][20].
+
 ## Attention!
 
 The PlayStation 3 separates "Photo", "Music" and "Video" in different XMB entry points. Even though you see all folders on your media server, you can only see the files that correspond to your XMB entry point.
@@ -229,3 +231,4 @@ Examples:
    [17]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/SSL-issue
    [18]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
    [19]: http://m.wikihow.com/Increase-Java-Memory-in-Windows-7
+   [20]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/faq#wiki-how-can-i-launch-ums-with-a-custom-profile
