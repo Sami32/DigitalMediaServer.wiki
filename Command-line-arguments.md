@@ -13,15 +13,21 @@ UMS can be launched with command line arguments. These arguments can either be u
 
 ## Windows  
 To be able to use the command line arguments on Windows, follow this syntax:  
-`UMS.exe <argument 1> <argument 2> <...argument X>`
+```powershell
+UMS.exe <argument 1> <argument 2> <...argument X>
+```
 
 ## Mac OS X  
 To be able to use the command line arguments on OS X, from the [Terminal][4], follow this syntax:  
-`open -a "Universal Media Server" --args <argument1> <argument2> <...>`
+```powershell
+open -a "Universal Media Server" --args <argument1> <argument2> <...>
+```
 
 ## Linux  
 To be able to use the command line arguments on Linux, follow this syntax:  
-`./UMS.sh <argument 1> <argument 2> <...argument X>`
+```powershell
+./UMS.sh <argument 1> <argument 2> <...argument X>
+```
 
 * * *
 
