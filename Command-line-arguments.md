@@ -11,6 +11,18 @@ UMS can be launched with command line arguments. These arguments can either be u
 * `profile=<path>` or `profile:<path>` - This will start UMS with the profile from the file or folder specified in <path>. This is mostly useful for starting a specific profile from a script or shortcut.
 * `trace` - This will start UMS in "forced trace" mode, where the log level is forced to <trace> level regardless of the log level specified in the profile. It's not possible to change log level in this mode.
 
+## Windows  
+To be able to use the command line arguments on Windows, follow this syntax:  
+`UMS.exe <argument 1> <argument 2> <...argument X>`
+
+## Mac OS X  
+To be able to use the command line arguments on OS X, from the [Terminal][4], follow this syntax:  
+`open -a "Universal Media Server" --args <argument1> <argument2> <...>`
+
+## Linux  
+To be able to use the command line arguments on Linux, follow this syntax:  
+`./UMS.sh <argument 1> <argument 2> <...argument X>`
+
 * * *
 
 * Next: [Plugins][2]
@@ -20,3 +32,4 @@ UMS can be launched with command line arguments. These arguments can either be u
    [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/ChromeCast
    [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Plugins
    [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
+   [4]: http://blog.teamtreehouse.com/introduction-to-the-mac-os-x-command-line
