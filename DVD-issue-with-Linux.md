@@ -1,4 +1,4 @@
-DVD playing is actually done by _MPlayer/MEncoder_ video engine, as _FFmpeg_ is still not able to handle it correctly and don't use `libdvdcss`, `libdvdcss2` or `libdvdread` libraries for encrypted DVDs.
+DVD playing is actually done by _MPlayer/MEncoder_ video engine, as _FFmpeg_ is still not able to handle it correctly and is not able to use tne external `libdvdcss`, `libdvdcss2` or `libdvdread` libraries for encrypted DVDs.
 
 If you get an issue, like pixelated video, while playing DVD / DVDISO, make sure that you have installed and updated all your libraries used by _Mplayer_.  
 If your issue still persist, installing the latest _MPlayer_ should solve your issue.  
