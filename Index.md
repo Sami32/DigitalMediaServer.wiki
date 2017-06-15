@@ -46,7 +46,7 @@ If you like this program, you can donate here. Thank you for your support !
   * Remux H.264/MPEG-2 video and all audio tracks to AC-3/DTS/LPCM in real time with tsMuxeR when H.264 is PS3/Level4.1 compliant
   * Full seeking support when transcoding
   * DVD ISOs images / VIDEO_TS Folder transcoder
-  * OGG/FLAC/MPC/APE audio transcoding
+  * OGG / FLAC / MPC / APE / AAC / M4A / ATRAC / MP3 / AC3 / DTS / DTS-HD / WAV / AIFF / DSD ... audio transcoding
   * Thumbnail generation for Videos
   * You can choose with a virtual folder system your audio/subtitle language on the PS3!
   * Simple streaming of formats PS3 natively supports: MP3/JPG/PNG/GIF/TIFF, all kind of videos (AVI, MP4, TS, M2TS, MPEG)
