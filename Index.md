@@ -58,6 +58,8 @@ If you like this program, you can donate here. Thank you for your support !
   * Basic Xbox360 support
   * FLAC 96kHz/24bits/5.1 support
   * Windows Only: DVR-MS remuxer and AviSynth alternative transcoder support
+  * Chromecast support
+  * Images support (DNG/PPM/PGM/ARW/PEF/RAF/NEF/CR2/RW2/TIFF/JPEG/GIF/PNG/...)
 
 ## Credits
 
