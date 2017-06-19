@@ -114,7 +114,7 @@ For CentOS, you can also use [Nux Dextop][11] repository, it have big choice but
 You could also have a look on the forum [here][12] and [there][13].
 
 ***
-  * Next: [DVD playing issue with Linux][30]
+  * Next: [DVD encryption][30]
   * Previous: [Networking and technical basics][29]
   * Top: [Index][18]
 
@@ -146,4 +146,4 @@ You could also have a look on the forum [here][12] and [there][13].
    [27]: http://sourceforge.net/projects/unimediaserver/files/Official%20Releases/
    [28]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
    [29]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Installation
-   [30]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/DVD-issue-with-Linux
+   [30]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/DVD-encryption
