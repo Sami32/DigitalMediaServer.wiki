@@ -3,10 +3,12 @@
 ## Java
 
 Java programming language is a requirement for UMS. Therefore you need to install Java second edition runtime environment (JRE), at least version 7. You can [get the latest JRE here][1].
+UMS is a Java application, so you need to have Java, Oracle or OpenJDK savor, installed to run it,
 
 ## Installation and start of UMS on Windows
 
-After installing Java Runtime you can install Universal Media Server. Double-click the setup file and follow the instructions.
+On Windows, the UMS installer will download and install Java if it's not already installed.
+If Java is already installed, you can install Universal Media Server. Double-click the setup file and follow the instructions.
 
 ![UMS Welcome Screen](https://raw.githubusercontent.com/Optimusprimeums/UniversalMediaServer/new_images/src/main/external-resources/documentation/images/Welcome.png)
 ![UMS Install Destination](https://raw.githubusercontent.com/Optimusprimeums/UniversalMediaServer/new_images/src/main/external-resources/documentation/images/Install_Destination.png)
