@@ -8,12 +8,12 @@ From the version 5, UMS has a device-specific configuration feature that works l
 
 
 * The new configuration file should open up in your text editor, e.g. Notepad. Add/override any renderer or *UMS.conf* setting for this specific device, for example here we're changing the icon and transcoding settings:
-   ```ini
+```logtalk
 #----------------------------------------------------------------------------
 # Custom Device profile
 # See PS3.conf for descriptions of all possible renderer options
 # and UMS.conf for program options.
-
+#
 # Options in this file override the default settings for the specific XBMC device(s) listed below.
 # Specify devices by uuid (or address if no uuid), separated by commas if more than one.
 
