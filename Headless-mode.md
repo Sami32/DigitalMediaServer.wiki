@@ -21,7 +21,8 @@ Open a Terminal windows and type the following command lines:
 `cd /Applications/Universal\ Media\ Server.app/Contents/Resources`  
 `java -jar /Applications/Universal\ Media\ Server.app/Contents/Java/ums-6.5.1-jar-with-dependencies.jar headless`
 
-**Note**: The name of the JAR must be adapted to the version used obviously. 
+**Note**: The name of the JAR must be adapted to the version used obviously.  
+Running UMS headless and GUI simultaneously is possible, as long as they have different configurations, that mean  different folders with different databases, and different ports configured.
 
 ***
   * Next: [Mac OS X issue][3]
