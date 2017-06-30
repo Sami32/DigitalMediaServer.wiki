@@ -8,6 +8,7 @@ The _General Configuration_ tab of UMS allows you to set general options that de
     Apply if you want UMS start in the system tray (window minimized).  
 - **Install as a windows service**  
     Click if you want to install UMS as a service. Further configuration may be needed to run successfully as a service.  
+    If you run UMS as a service, you have to manually create a firewall rule that allow all incoming traffic to the service executable ("wrapper").
 
 ## Network settings (advanced)
 
