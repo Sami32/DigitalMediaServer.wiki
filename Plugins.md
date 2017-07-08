@@ -20,8 +20,8 @@ Below is a list of popular plugins for UMS.
   * Uitzending Gemist (Dutch TV web streams)  
   * [UMS web interface][14]
 
-**Note**: Most, if not all, of the plugins hasn't been updated for a long time, and are not anymore maintened by their developpers, so you should probably just remove/delete them if issues arise while using them.
-They should still work on old UMS versions though.
+:warning:**Note**: Most, if not all, of the plugins hasn't been updated for a long time, and are not anymore maintened by their developpers, so you should probably just remove/delete them if issues arise while using them.
+They still should work with old UMS versions though.
 
 * * *
 
