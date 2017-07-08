@@ -18,7 +18,7 @@ The _Navigation / share settings_ tab of UMS allow you to determine the details 
     Choose how to get thumbnails for audio files (cover art), none or download them from Cover Art Archive.
 - **Alternate video cover art folder**  
     Select the folder on your filesystem which contains cover art for videos.  
-    The covers art need to be named as the movie with the exact same name but with ".cover.jpg" or ".cover.png" added.
+    The covers art need to be named as the movie with the exact same name but with ".cover.jpg" or ".cover.png" added, or with a new extension named "jpg" or "png". Example: _Moonlight.mkv.cover.jpg_ or _Moonlight.jpg_
 
 ## File sorting / naming
 
