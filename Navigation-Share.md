@@ -17,7 +17,8 @@ The _Navigation / share settings_ tab of UMS allow you to determine the details 
 - **Audio thumbnails import**  
     Choose how to get thumbnails for audio files (cover art), none or download them from Cover Art Archive.
 - **Alternate video cover art folder**  
-    Select the folder on your filesystem which contains cover art for videos.
+    Select the folder on your filesystem which contains cover art for videos.  
+    The covers art need to be named as the movie with the exact same name but with ".cover.jpg" or ".cover.png" added.
 
 ## File sorting / naming
 
