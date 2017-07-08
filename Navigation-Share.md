@@ -2,7 +2,7 @@
 
 The _Navigation / share settings_ tab of UMS allow you to determine the details of how UMS shares the content to your device. Below are the options that are available on this tab.
 
-## Thumbnails
+## Thumbnails, covert art
 
 - **Generate thumbnails**  
     Select the checkbox for automatic creation of thumbnail pictures of your media files.  
@@ -17,10 +17,11 @@ The _Navigation / share settings_ tab of UMS allow you to determine the details 
 - **Audio thumbnails import**  
     Choose how to get thumbnails for audio files (cover art), none or download them from Cover Art Archive.
 - **Alternate video cover art folder**  
-    Select the folder on your filesystem which contains cover art for videos.  
-    **Note**: The cover art need to be named as their movie with the exact same name but with ".cover.jpg" or ".cover.png" added at the end, or with a new "_jpg_" or "_png_" extension.  
-    Example: _Moonlight.mkv.cover.jpg_ or _Moonlight.jpg_  
-    In the case of audio files, _folder.jpg_, _folder.png_, _AudioFileName.jpg_ or with "_albumart_" in the name will also make these files be used as cover art.
+    Select the folder on your filesystem which contains cover art for videos.
+
+**Note**: The cover art need to be named as their movie with the exact same name but with ".cover.jpg" or ".cover.png" added at the end, or with a new "_jpg_" or "_png_" extension. Example: _Moonlight.mkv.cover.jpg_ or _Moonlight.jpg_  
+In the case of audio files, _folder.jpg_, _folder.png_, _AudioFileName.jpg_ or with "_albumart_" in the name will also make these files be used as cover art.  
+In any case, your covers art will be used first, and UMS will generate them only if they are missing.
 
 ## File sorting / naming
 
