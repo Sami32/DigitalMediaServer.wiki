@@ -219,7 +219,7 @@ These lines should be interpreted as [i]"if the 'User-Agent' header contains 'PL
 
 Note that we did not try to match "UPnP/1.0". That string is too generic; another device might use the same string and UMS would wrongly identify it as a PS3. Hence the match for 'PLAYSTATION', which is very specific for the PS3 and no other device. Be sure to look for a specific match for your device as well.
 
-Now UMS will be able to positively match your device to your .conf file. From now on, it will use your .conf file to determine what the device is capable of. Try to determine what formats your device supports, using its manual or Google.
+Now UMS will be able to positively match your device to your .conf file. From now on, it will use your .conf file to determine what the device is capable of. Try to determine what formats your device supports, using its manual or Google.  
   14. Configure the .conf file for your device. Refer to "DefaultRenderer.conf" for a detailed description of each option. At the very least, make sure you configure these settings:
 ```
 Video
@@ -229,8 +229,8 @@ MediaInfo
 TranscodeVideo
 TranscodeAudio
 ```
-You can uncomment other settings if you are not sure they would work for your device.
-**Tip:** If you define "MediaInfo = true" and do not define any "Supported" lines, UMS is forced to transcode everything. This is the best way to find out the correct values for "TranscodeVideo" and "TranscodeAudio" for your device.
+You can uncomment other settings if you are not sure they would work for your device.  
+**Tip:** If you define `MediaInfo = true` and do not define any "Supported" lines, UMS is forced to transcode everything. This is the best way to find out the correct values for `TranscodeVideo =` and `TranscodeAudio =` for your device.
 
 
   15. Start UMS and connect your device to it. UMS should recognize it now. If your device is not recognized, return to step 14
