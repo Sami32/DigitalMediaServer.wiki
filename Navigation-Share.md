@@ -2,7 +2,7 @@
 
 The _Navigation / share settings_ tab of UMS allow you to determine the details of how UMS shares the content to your device. Below are the options that are available on this tab.
 
-## Thumbnails, cover art
+## Thumbnails, covers art, artworks
 
 - **Generate thumbnails**  
     Select the checkbox for automatic creation of thumbnail pictures of your media files.  
