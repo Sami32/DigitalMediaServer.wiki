@@ -20,7 +20,7 @@ The _Navigation / share settings_ tab of UMS allow you to determine the details 
     Select the folder on your filesystem which contains cover art for videos.  
     **Note**: The cover art need to be named as their movie with the exact same name but with ".cover.jpg" or ".cover.png" added at the end, or with a new "_jpg_" or "_png_" extension.  
     Example: _Moonlight.mkv.cover.jpg_ or _Moonlight.jpg_  
-    In the case of audio files, _folder.jpg_, _folder.png_, _AudioFileName.jpg_ or with "_albumart_" in the name will also make it be used as cover art.
+    In the case of audio files, _folder.jpg_, _folder.png_, _AudioFileName.jpg_ or with "_albumart_" in the name will also make these files be used as cover art.
 
 ## File sorting / naming
 
