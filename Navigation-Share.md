@@ -28,7 +28,7 @@ Alternatively, you can also use an external software to tag your media and UMS w
 
 - **File order**  
     Determines the order of listed content when a client browses a folder.  
-    It can be by alphabetical A-Z, by date (newest first), by reverse date (oldest first), by ASCIIbetical (i.e. using ASCII code values), by alphanumeric (AKA natural sort e.g. "Season 2" before "Season 10"), randomly or no sorting at all.  
+    It can be by alphabetical A-Z, by date (newest first), by reverse date (oldest first), by ASCIIbetical (i.e. using ASCII code values), by alphanumeric (a.k.a. natural sort e.g. "Season 2" before "Season 10"), randomly or no sorting at all.  
 - **Ignore articles "a" and "the" while sorting**  
     Controls whether or not to ignore the word "a" and "the" while sorting files.  
 - **Prettify filenames**  
