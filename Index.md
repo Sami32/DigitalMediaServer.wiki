@@ -15,6 +15,7 @@ Universal Media Server (UMS) is a [DLNA][1] compliant [UPnP][2] Media Server. Or
   * [[General configuration|]]
     * [[Security and Privacy|]]
   * [[Navigation / Share settings|Navigation-Share]]
+    * [[Thumbnails, covers art, artworks|Navigation-Share]]
   * [[Transcoding settings|Transcoding]]
     * [[Audio and Subtitles|]]
     * [[Video settings|]]
