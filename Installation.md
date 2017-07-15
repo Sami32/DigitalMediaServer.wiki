@@ -127,7 +127,7 @@ UMS cannot bind to the port/IP on the NIC.
      Some other program is already using that port.
 
   * Check with "netstat -a" through the command line, and change the port in the UMS settings if needed.
-A software firewall is blocking javaw.exe (and wrapper.exe if running as a Windows service) from binding to the port.
+A software firewall is blocking _javaw.exe_ (and _wrapper.exe_ if running as a Windows service) from binding to the port.
 
 
   * Open the firewall settings and make sure the .exe's are allowed or the specific port is open.
