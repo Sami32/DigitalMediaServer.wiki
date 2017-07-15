@@ -146,7 +146,8 @@ UMS is bound to the wrong NIC (e.g. TCP Loopback).
 The host file on your Linux box needs to be corrected.
 
 
-  * [http://ps3mediaserver.org/forum/viewtopic.php?f=6&amp;t=3507&amp;p=16041#p16041][13]. Note: There is no error in the debug.log/trace
+  * [http://ps3mediaserver.org/forum/viewtopic.php?f=6&amp;t=3507&amp;p=16041#p16041][13].  
+**Note**: There is no error in the debug.log/trace
 You do not have proper access or permissions for the UMS install folder.
 
 
@@ -176,11 +177,11 @@ Your router is blocking the traffic
   * Check the router's firewall to see if the traffic is being blocked
   * Check your router's settings to see if there are any settings to allow UDP traffic or multicast traffic
 
-Note 1: Most UPnP settings on routers are to allow the devices on the LAN to dynamically configure the port forwarding and other router settings with minimal user interaction. This should not need to be enabled for the actual UPnP/DLNA traffic in the LAN, and in some cases it actually causes issues when enabled on bad routers.
+**Note 1**: Most UPnP settings on routers are to allow the devices on the LAN to dynamically configure the port forwarding and other router settings with minimal user interaction. This should not need to be enabled for the actual UPnP/DLNA traffic in the LAN, and in some cases it actually causes issues when enabled on bad routers.
 
-Note 2: Port forwarding is not required for standard use of UMS. It is only needed if you're trying to stream web-content.
+**Note 2**: Port forwarding is not required for standard use of UMS. It is only needed if you're trying to stream web-content.
 
-Note 3: Some routers are crap and either a) do not have the proper settings or b) just mishandle traffic regardless of the settings. This can even vary within the same router for wired vs wireless traffic.
+**Note 3**: Some routers are crap and either a) do not have the proper settings or b) just mishandle traffic regardless of the settings. This can even vary within the same router for wired vs wireless traffic.
 
 You may use a switch or a hub which is really cheap as a workaround. Connect your DLNA device, PC and router to the switch/hub and internet connectivity is still there, but you will not have trouble with your routers firewall anymore... This will of course only work with wired connections.
 
