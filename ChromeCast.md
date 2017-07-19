@@ -9,6 +9,7 @@ UMS include [Chromecast](https://en.wikipedia.org/wiki/Chromecast) support since
 If you encounter some issue, add `chromecast_debug = true` in your _UMS.conf_ file inside your profile folder and  select only the _Google-Android-Chromecast.conf_ or force the _Chromecast_ renderer, before posting your "Trace" log file.
 
 **Note**: In case you get issue while using Android devices at the same time, you can disable _Chromecast_ support adding `chromecast_extension = false` in your UMS.conf file found in your profile folder.
+macOS users will find their _UMS.conf_ file in the following path _/home/<username>/Library/Application Support/UMS_.
 
 ***
   * Next: [Command line arguments][2]
