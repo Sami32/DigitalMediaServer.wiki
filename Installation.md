@@ -142,7 +142,8 @@ You opened multiple instances of UMS or a javaw.exe process got hung up.
 UMS is bound to the wrong NIC (e.g. TCP Loopback).
 
 
-  * You forced the wrong NIC in the UMS settings, so force the right NIC or clear the setting. Note: There is no error in the debug.log/trace
+  * You forced the wrong NIC in the UMS settings, so force the right NIC or clear the setting.  
+**Note**: There is no error in the debug.log/trace
 The host file on your Linux box needs to be corrected.
 
 
