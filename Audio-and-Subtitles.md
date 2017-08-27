@@ -56,7 +56,8 @@ GUI offers a navigator to a folder generating an absolute path.
 
 - **Codepage for non-Unicode subtitles**  
 The character encoding (or code page) that should use for non-Unicode external subtitles.  
-"Auto detect" leave UMS choose the right code page. Change it manually only if you have a recognition problem.
+"Auto detect" leave UMS choose the right code page. Change it manually only if you have a recognition problem.  
+**Note**: As the default automatic codepage recognition can sometimes fail, if your subtitles don't display, or even the video with subtitle fail, just select manually the correct codepage.
 
 - **FriBiDi mode**  
 Determine whether or not MEncoder should use FriBiDi mode, which is needed to display subtitles in languages that read from right to left, like Arabic, Farsi, Hebrew, Urdu, etc.
