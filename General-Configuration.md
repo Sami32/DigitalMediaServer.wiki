@@ -19,7 +19,7 @@ The _General Configuration_ tab of UMS allows you to set general options that de
 - **Force port of server**  
     By default UMS uses TCP/IP port 5001. If this port is already in use, set a free alernate port number like 6001  
 - **Use IP-filter**  
-    Set IP-address of allowed streaming client (PS3), all other will fail to connect (not working when HTTP Engine v2 is enabled!)
+    Set IP-address of allowed streaming client (PS3, TV...), all other will fail to connect (not working when HTTP Engine v2 is enabled!)
 
 ## Advanced HTTP and system settings
 
