@@ -13,7 +13,7 @@ The _General Configuration_ tab of UMS allows you to set general options that de
 ## Network settings (advanced)
 
 - **Force networking on interface**  
-    UMS determines the default network to send broadcasts. When UMS does not detect your PS3 and your computer has multiple networks, it may have chosen the wrong default network. Select the correct network from the pulldown.  
+    UMS determines the default network to send broadcasts. When UMS does not detect your renderer and your computer has multiple networks, it may have chosen the wrong default network. Select the correct network from the pulldown.  
 - **Force IP of the server**  
     By default UMS will use the default IP address of the computer it runs on. If your computer has multiple IP addresses, you enter the preferred IP address for UMS to use here.  
 - **Force port of server**  
