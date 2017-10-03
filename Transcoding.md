@@ -20,6 +20,7 @@ If you are not sure, analyze your CPU with the free tool CPU-z on Windows system
 Regardless, UMS should be able to detect automatically and set the correct amount of cores.
 - **Chapters support in the #--TRANSCODE--# folder (interval in minutes)**  
     Enable the creation of chapters automatically every x minutes in #--TRANSCODE--# virtual folder.
+    Very useful when your renderer, like many Samsung, doesn't support the searches in transcoded media.
 - **Disable subtitles**  
     If you do not need subtitles enable this feature.
 
