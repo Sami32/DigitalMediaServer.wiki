@@ -5,7 +5,7 @@ The maximum number of channels used for AC-3 transcoding.
 **Note**: Do not change this value if you use MEncoder, even if you use 2.0 speakers, because of a MEncoder downmixing bug !  
 
 - **Use LPCM for audio**  
-Choose whether or not the Pulse Code Modulation (PCM) audio format should be
+Choose whether or not the Linear Pulse Code Modulation (LPCM) audio format should be
 used instead of AC-3 with the transcoding engine. Offers lossless
 transcoding quality but higher bitrate.  
 Bandwidth requirements are about 1.5 Mbit/s for 2.0 and 4.6 Mbit/s for 5.1 audio.  
