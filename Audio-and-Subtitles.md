@@ -20,7 +20,7 @@ This enables playback of DTS digital surround sound via optical digital audio ou
 
 - **Encoded audio passthrough for AC-3 and DTS**  
 Encoded audio passthrough is used to embed HD Audio data like AC-3 and DTS 
-into a LPCM stream, according to [IEC-61937](https://webstore.iec.ch/preview/info_iec61937-7%7Bed2.0%7Den.pdf), used by [S/PDIF](https://en.wikipedia.org/wiki/S/PDIF).
+into a PCM stream, according to [IEC-61937](https://webstore.iec.ch/preview/info_iec61937-7%7Bed2.0%7Den.pdf), used by [S/PDIF](https://en.wikipedia.org/wiki/S/PDIF).
 
 - **AC-3 re-encoding audio bitrate (in Kbit/s) (e.g. 384, 448, 576, 640)**  
 Specify the bitrate for AC-3 transcoding; it will not exceed the quality
