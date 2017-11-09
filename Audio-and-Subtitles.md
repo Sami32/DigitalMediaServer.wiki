@@ -99,7 +99,7 @@ The depth of the 3D subtitles.
 **Note**: This value should be between "-2" and "+2".
 
 **General note**:  
-For the users using **UMS in headless mode**, all htese parameters can be found, modified into their _UMS.conf_ file.
+For the users using **UMS in headless mode**, all these parameters can be found, modified into their _UMS.conf_ file.
 ***
   * Next: [Video settings][2]
   * Previous: [Transcoding settings][1]
