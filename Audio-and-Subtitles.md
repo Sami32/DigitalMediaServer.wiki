@@ -50,7 +50,8 @@ Example: moviename.en-forced.srt
 Determine the audio language and subtitles language pairs ordered by priority to try to match.  
 Audio language and subtitles language should be comma separated as a pair; individual pairs should be semicolon separated. `*` can be used to match any language. Subtitles language can be defined as `off`.  
 By default the values are `eng,off;*,eng;*,und`; that mean no subtitle for english audio track and all others audio track will get an english subtitle if present or anything else otherwise.  
-**Note**: If you are running UMS in headless mode, edit your _UMS.conf_ file and uncomment the following line as showed in this example:  `audio_subtitles_languages = fre,off;*,eng;*,und`
+**Note**: If you are running UMS in headless mode, edit your _UMS.conf_ file and uncomment the following line as showed in this example:  
+`audio_subtitles_languages = fre,off;*,eng;*,und`
 
 - **Alternate subtitles folder**  
 GUI offers a navigator to a folder generating an absolute path.
