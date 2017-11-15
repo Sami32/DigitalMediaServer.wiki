@@ -79,10 +79,13 @@ Alternatively, you can also use an external software to tag your media and UMS w
 - **Fully played action**  
     What to do with a file after it has been fully played.
     The following options are available:  
-    Do nothing, mark media (add a thumbnail overlay or prefix the media name), hide video, move file to a different folder, move file to recycle/trash bin.  
-Note: It will not do anything if this isn't possible.  
-  - **Fully played output directory**  
-    The directory to move fully played files to if "Fully played action" is "Move file to a different folder".
+    - Do nothing  
+    - Mark media  
+      Add a thumbnail overlay or prefix the media name  
+    - Hide video  
+    - Move file to a different folder  
+      The directory to move fully played files to.
+    - Move file to recycle/trash bin  
 
 ## Shared folders
 
