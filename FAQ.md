@@ -7,6 +7,7 @@ Click on the questions below to see the answer. You can then click on the name o
     2. [Is UMS free?][8]
     3. [What are the reasons for developing UMS instead of PMS?][9]
     4. [How can I donate to the project?][10]
+    5. [Where can i download old UMS versions?][30]
   * #### [Setup][11]
 
     1. [Which codecs or codec packs should I install for the best file-support?][12]
@@ -280,4 +281,5 @@ Home: [Home][23]
    [27]: http://www.universalmediaserver.com/forum/viewforum.php?f=5
    [28]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/btn_donateCC_LG.gif
    [29]: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=86EZ3CGNMZB5G
+   [30]: https://sourceforge.net/projects/unimediaserver/files/Official%20Releases/
   
