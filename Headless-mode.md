@@ -1,5 +1,5 @@
 Headless mode, also called Daemon mode, is a non Graphical User Interface (GUI) mode.  
-Meaning that you can only interact with UMS through interfaces like the web browsers.
+Meaning that you can only interact with UMS through interfaces like the web browsers.  
 Sometimes, GUI, or at least translucency, are not supported by OS, like [Puppy Linux](http://puppylinux.com/) or [X2GO](https://wiki.x2go.org/doku.php), so running UMS headless is the only way.
 ***
 
