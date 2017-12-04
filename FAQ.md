@@ -22,6 +22,7 @@ Click on the questions below to see the answer. You can then click on the name o
 
     1. [My device is not supported by UMS. How can I create a custom renderer.conf to make UMS recognize my device?][20]
     2. [If my PS3 has been on for a while and then I start UMS, they do not connect with eachother][21]
+    3. [My renderer support do not satisfy me][31]
 
 ### General
 
@@ -247,7 +248,12 @@ Be sure to share your working results on the [Alternative Media Renderers][27] f
 #### [If my PS3 has been on for a while and then I start UMS, they do not connect with eachother][22]
 
 This is a bug caused by a PS3 firmware update and was first reported in early June 2012.
-You can fix it by reverting to an older version of the PS3 firmware or just by restarting your PS3.
+You can fix it by reverting to an older version of the PS3 firmware or just by restarting your PS3.  
+
+#### [My renderer support do not satisfy me][31]  
+
+Read carefully your _**DefaultRenderer.conf**_ and _**UMS.conf**_ configuration files, and tweak your renderer as necessary to satisfy your needs.  
+Please, consider taking the time to report your enhancements to UMS communauty. Thank you ;-)
 
 ***
 Home: [Home][23]
@@ -282,4 +288,5 @@ Home: [Home][23]
    [28]: https://raw.github.com/UniversalMediaServer/UniversalMediaServer/master/src/main/external-resources/documentation/images/btn_donateCC_LG.gif
    [29]: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=86EZ3CGNMZB5G
    [30]: https://sourceforge.net/projects/unimediaserver/files/Official%20Releases/
+   [31]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/faq#wiki-my-renderer-support-do-not-satisfy-me
   
