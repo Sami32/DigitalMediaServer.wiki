@@ -99,6 +99,7 @@ Other files will be looked for in `~/.config/UMS`
 **Notes**:  
 Packaging instructions can be found [here][1] and [there][14].  
 Many more Linux specific system informations can be found on the [forum][2], as for that, we depend on the knowledge and experiences of our users.  
+Sometimes, graphical interface, or at least translucency, are not supported by the operating system, like [Puppy Linux](http://puppylinux.com/) or [X2Go](https://wiki.x2go.org/doku.php), so running UMS headless is the only way.  
 
 **WARNING**: On a Linux 32-bit system use files bigger than 2 GB is generally not possible by the current default implementation even with file system supporting bigger files size, you will need to add [LFS][3] support.
 
