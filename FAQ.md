@@ -259,9 +259,11 @@ Please, consider taking the time to report your enhancements to UMS community. T
 #### [My renderer is not recognized][32]  
 
 Disable the firewall(s) and anti-virus running on your computer, your router should protect you but if you are scared you can disconnect your computer from Internet access while doing that test, and then run UMS for a new try.  
-After that, if it work as expected, you will just need to configure your firewall/anti-virus correctly.  
+After that, if it work as expected, you will just need to configure your firewall / anti-virus correctly.  
 If that didn't helped, consider edit your _UMS.conf_ file found into your profile folder, and add this line:  
 `chromecast_extension = false`  
+Then run a new time UMS for an other try.
+
 Note: macOS users will find their UMS.conf file following this path: _/home//Library/Application Support/UMS_  
 
 ***
