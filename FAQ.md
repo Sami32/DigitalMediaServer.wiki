@@ -264,7 +264,7 @@ If that didn't helped, consider edit your _UMS.conf_ file found into your profil
 `chromecast_extension = false`  
 Then run a new time UMS for an other try.
 
-Note: macOS users will find their UMS.conf file following this path: _/home//Library/Application Support/UMS_  
+Note: macOS users will find their _UMS.conf_ file following this path: _/home//Library/Application Support/UMS_  
 
 ***
 Home: [Home][23]
