@@ -6,7 +6,7 @@ This value is empty by default.
 
 And `virtual_folders_file =`  
 
-The location of your virtual folders configuration file, which contains a json-formatted list of virtual folders.  
+Give the location of your virtual folders configuration file, which contains a json-formatted list of virtual folders.  
 The file will be loaded from your profile directory. See _VirtualFolders.conf_ in your profile directory for an example of syntax.
 JSON-validators can be useful for making sure the code of your file is valid, an example of which is jsonlint.com.  
 When this file is used, the string above (virtual_folders) will be ignored. Example: VirtualFolders.conf
