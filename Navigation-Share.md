@@ -100,10 +100,10 @@ Alternatively, you can also use an external software to tag your media and UMS w
 
 * * *
 
-  * Next: [Transcoding Settings][1]
+  * Next: [Combination and location of the folders][1]
   * Previous: [Security and Privacy][2]
   * Top: [Index][3]
 
-   [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/transcoding
+   [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Virtual-Folders
    [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Security-and-Privacy
    [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/index
