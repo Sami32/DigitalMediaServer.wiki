@@ -18,11 +18,11 @@ The _General Configuration_ tab of UMS allows you to set general options that de
 - **Check automatically for updates**  
     Set false by default.
 - **Hide advanced options**  
-    You have selected at install time with the wizard.
+    You have already chosen it at the install time with the wizard.
 - **Run the configuration wizard**  
     It make having to change again some parameters, like the Java memory heap used, more easy for newbies.
 - **Only run a single instance of UMS**  
-    Could avoid issue if only one UMS instance is run at the time.
+    Having only one UMS instance run at the time could be useful to avoid issue.
 - **Edit UMS configuration file manually**  
     Though not confortable as using a good text editor, at least it give you the possibility to edit your _UMS.conf_ configuration file directly from UMS' graphical interface, like Chromecast support or Live subtitles keeping duration and so on.
 
