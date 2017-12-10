@@ -9,6 +9,22 @@ The _General Configuration_ tab of UMS allows you to set general options that de
 - **Install as a windows service**  
     Click if you want to install UMS as a service. Further configuration may be needed to run successfully as a service.  
     If you run UMS as a service, you have to manually create a firewall rule that allow all incoming traffic to the service executable ("wrapper").
+- **Start automatically with Windows**  
+    Set to true by default.
+- **Enable splash screen**  
+    Set to true by default.
+- **Check for updates**  
+    Manually check for update.
+- **Check automatically for updates**  
+    Set false by default.
+- **Hide advanced options**  
+    You have selected at install time with the wizard.
+- **Run the configuration wizard**  
+    It make having to change again some parameters, like the Java memory heap used, more easy for newbies.
+- **Only run a single instance of UMS**  
+    Could avoid issue if only one UMS instance is run at the time.
+- **Edit UMS configuration file manually**  
+    Though not confortable as using a good text editor, at least it give you the possibility to edit your _UMS.conf_ configuration file directly from UMS' graphical interface, like Chromecast support or Live subtitles keeping duration and so on.
 
 ## Network settings (advanced)
 
