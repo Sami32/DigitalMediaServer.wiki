@@ -19,7 +19,7 @@ Click the padlock in the lower-left corner to enter your password and make chang
 An user succeed using that command line:  
 `xattr -rc "/Applications/Universal Media Server.app"`
 
-**Note 2**: In case your settings do not get saved, permissions should be correctly set.
+**Note 2**: In case your settings do not get saved, permissions should be correctly set.  
 See: https://support.apple.com/en-us/HT203538  
 
 ***
