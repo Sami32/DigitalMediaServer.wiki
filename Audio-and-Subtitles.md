@@ -38,7 +38,7 @@ A comma separated list of language codes [ISO 639-2][4] that defines the priorit
 Where `und` stands for "undefined". If empty, the default values will be used. The default depends on the configured GUI language.
 
 - **Forced language**  
-By default this value is empty, which will let UMS pick the subtitles language [ISO 639-2][4].
+By default this field is empty, which will let UMS automatically pick the subtitles language [ISO 639-2][4] as specified by the default or defined language priority.  
 
 - **Forced tags**  
 This tag identify the subtitles language that will be forced. By default this value is set to "forced".  
@@ -58,7 +58,7 @@ By default the values are `eng,off;*,eng;*,und`; that mean no subtitle for engli
 GUI offers a navigator to a folder generating an absolute path.
 
 - **Codepage for non-Unicode subtitles**  
-The character encoding (or code page) that should use for non-Unicode external subtitles.  
+The characters encoding (code page) that should be used for non-Unicode external subtitles.  
 "Auto detect" leave UMS choose the right code page. Change it manually only if you have a recognition problem.  
 **Note**: As the default automatic codepage recognition can sometimes fail, if your subtitles don't display, or even the video with subtitle fail, just select manually the correct codepage.
 
@@ -100,7 +100,8 @@ The depth of the 3D subtitles.
 **Note**: This value should be between "-2" and "+2".
 
 **General note**:  
-For the users using **UMS in headless mode**, all these parameters can be found, modified into their _UMS.conf_ file.
+For the users using **UMS in headless mode**, all these parameters can be found and modified into their _UMS.conf_ file.  
+Users wishing hide the subtitle information from filenames while browsing, will need to add `hide_subs_info` into their _UMS.conf_ file.  
 ***
   * Next: [Video settings][2]
   * Previous: [Transcoding settings][1]
