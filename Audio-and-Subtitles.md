@@ -34,7 +34,7 @@ The configuration by default is "eng,fre,jpn,ger,und".
 ## 2. Subtitles settings tab
 
 - **Subtitles language priority**  
-A comma separated list of language codes [ISO 639-2][4] that defines the priority when choosing Live subtitles languages.  
+A comma separated list of language codes [ISO 639-2][4] that defines the priority when choosing Live subtitles languages. It would give the expected result only if such subtitles are found.  
 Where `und` stands for "undefined". If empty, the default values, that depends on the configured GUI language, will be used.  
 
 - **Forced language**  
