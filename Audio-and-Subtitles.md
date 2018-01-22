@@ -81,7 +81,7 @@ The shadow parameter used for ASS/SRT subtitling.
   - **Margin**  
 The margin used for ASS/SRT subtitling.  
   - **Color**  
-The integer value for the subtitles colour. GUI offers palettes to choose from.  
+The integer or hexadecimal value used for the subtitles colour. The GUI offers a palette to choose from.  
 By default UMS pick the white color.
 
   **Note**: If your subtitles style settings are not taken in consideration as expected, edit your renderer configuration file, and comment or delete the last lines beginning with `SupportedExternalSubtitlesFormats` and `SupportedInternalSubtitlesFormats`, then restart UMS.
