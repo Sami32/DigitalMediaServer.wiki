@@ -34,8 +34,8 @@ The configuration by default is "eng,fre,jpn,ger,und".
 ## 2. Subtitles settings tab
 
 - **Subtitles language priority**  
-A comma separated list of language codes [ISO 639-2][4] that defines the priority when choosing subtitles languages.  
-Where `und` stands for "undefined". If empty, the default values will be used. The default depends on the configured GUI language.
+A comma separated list of language codes [ISO 639-2][4] that defines the priority when choosing Live subtitles languages.  
+Where `und` stands for "undefined". If empty, the default values, that depends on the configured GUI language, will be used.  
 
 - **Forced language**  
 By default this field is empty, which will let UMS automatically pick the subtitles language [ISO 639-2][4] as specified by the default or defined language priority.  
