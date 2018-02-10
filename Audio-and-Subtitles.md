@@ -14,6 +14,7 @@ It's not suitable for Wi-Fi streaming below 802.11AC standard.
 - **Keep AC-3 tracks**  
 Remux AC-3 instead of transcoding it.  
 If Avisynth engine is used, you will need to use [NicAudio](http://avisynth.nl/index.php/FAQ_loading_clips#How_do_I_load_MP1.2FMP2.2FMP3.2FMPA.2FAC3.2FDTS.2FLPCM_into_AviSynth.3F) plugin.
+
 - **Keep DTS tracks**  
 Remux DTS instead of transcoding it.
 This enables playback of DTS digital surround sound via optical digital audio output (toslink) of your PS3. Keep in mind that this increases network traffic. Your AV-receiver or amplifier needs an integrated DTS-decoder for playback.
@@ -34,44 +35,46 @@ The configuration by default is "eng,fre,jpn,ger,und".
 ## 2. Subtitles settings tab
 
 - **Subtitles language priority**  
-A comma separated list of language codes [ISO 639-2][4] that defines the priority when choosing Live subtitles languages. It would give the expected result only if such subtitles are found.  
-Where `und` stands for "undefined". If empty, the default values, that depends on the configured GUI language, will be used.  
+A comma-separated list of language codes [ISO 639-2][4] that defines the priority of subtitles languages. It is used if more than one source of subtitles is detected for the file.
+It also accepts the custom value of `und` which stands for "undefined".
 
 - **Forced language**  
-By default this field is empty, which will let UMS automatically pick the subtitles language [ISO 639-2][4] as specified by the default or defined language priority.  
+By default this field is empty, which will let UMS automatically pick the subtitles language [ISO 639-2][4] as specified by the default or defined language priority.
 
 - **Forced tags**  
 This tag identify the subtitles language that will be forced. By default this value is set to "forced".  
-To detect this keyword in subtitle description, UMS need it to be preceded by a hyphen as delimiter.  
+To detect this keyword in subtitle description, UMS needs it to be preceded by a hyphen as delimiter.  
 Partial search works, so defining "forc" will find also "forcé" or "forced".  
 Example: moviename.en-forced.srt
 
 - **Audio / subtitle language priority**  
-Determine the audio language and subtitles language pairs ordered by priority to try to match.  
-Audio language and subtitles language should be comma separated as a pair; individual pairs should be semicolon separated. `*` can be used to match any language. Subtitles language can be defined as `off`.  
-By default the values are `eng,off;*,eng;*,und`; that mean no subtitle for english audio track and all others audio track will get an english subtitle if present or anything else otherwise.  
-`*,*` will display all the possible combinations.  
-**Note**: If you are running UMS in headless mode, edit your _UMS.conf_ file and uncomment the following line as showed in this example:  
-`audio_subtitles_languages = fre,off;*,eng;*,und`
+Determine the audio and subtitles language pairs ordered by priority to try to match.  
+Audio and subtitles language should be comma-separated as a pair, with each pair semicolon-separated.
+In addition to language codes, there is `und` (undefined, e.g. we couldn't detect the language), `*` which matches everything, and `off` in the subtitles field to disable subtitles for that audio language.
 
-- **Alternate subtitles folder**  
-GUI offers a navigator to a folder generating an absolute path.
+By default the values for English users are `eng,off;*,eng;*,und`, which means:
+If audio is English, disable subtitles, if audio is something else, display English subtitles, or undefined subtitles, in that order.
+
+`*,*` will display all the possible combinations.
+
+- **Alternate subtitles folder**
+The absolute path to a folder containing subtitles, in case you keep them separated.
 
 - **Codepage for non-Unicode subtitles**  
-The characters encoding (code page) that should be used for non-Unicode external subtitles.  
-"Auto detect" leave UMS choose the right code page. Change it manually only if you have a recognition problem.  
-**Note**: As the default automatic codepage recognition can sometimes fail, if your subtitles don't display, or even the video with subtitle fail, just select manually the correct codepage.
+The character encoding (code page) that should be used for non-Unicode external subtitles.  
+"Auto detect" lets UMS choose. Change it manually only if you have a recognition problem.  
+**Note**: The default automatic codepage recognition can sometimes fail, so if your subtitles don't display, or if videos with subtitles fail, you may have success manually selecting the correct codepage.
 
 - **FriBiDi mode**  
 Determine whether or not MEncoder should use FriBiDi mode, which is needed to display subtitles in languages that read from right to left, like Arabic, Farsi, Hebrew, Urdu, etc.
 
 - **Specify TrueType font**  
-Allow to choose a font, TTF or OTF, already registered in the OS. For Windows users it's mean that the font file should be into the "\Windows\Fonts" folder, that can be done manually or clicking the right mouse button on the font file and choose "Install".
-For other operational systems the font file must be also put into the font folder or used the specific technique to register it to the OS.
+Choose a font which is already registered in the OS (`TTF` or `OTF` formats). For Windows users the font file should be in the `\Windows\Fonts` folder, which can be done manually or by clicking the right mouse button on the font file and choosing "Install".
+For other operating systems, the font file must be also put into the `font` folder, or otherwise registered.
 If not properly specified or not registered in the OS, the _Universal Media Server_ default font is used.
 
 - **Styled subtitles**  
-Will have effect only if you use _FFmpeg_ video engine and you selected `Use font settings` in _Transcoding Settings --> Video Files Engines --> FFmpeg_ or that you set `ffmpeg_fontconfig=true` in your _UMS.conf_ file.  
+This will only work if you use the _FFmpeg_ video engine and you have selected `Use font settings` in _Transcoding Settings --> Video Files Engines --> FFmpeg_, or you have set `ffmpeg_fontconfig=true` in your _UMS.conf_ file.  
   - **Font scale**  
 The font scale used for ASS/SRT subtitling.  
   - **Font outline**  
@@ -81,10 +84,10 @@ The shadow parameter used for ASS/SRT subtitling.
   - **Margin**  
 The margin used for ASS/SRT subtitling.  
   - **Color**  
-The integer or hexadecimal value used for the subtitles colour. The GUI offers palettes to choose from.  
-By default UMS pick the white color.
+The integer or hexadecimal value used for the subtitles color. The GUI offers palettes to choose from.  
+By default UMS uses white.
 
-  **Note**: If your subtitles style settings are not taken in consideration as expected, edit your renderer configuration file, and comment or delete the last lines beginning with `SupportedExternalSubtitlesFormats` and `SupportedInternalSubtitlesFormats`, then restart UMS.
+**Note**: If your subtitles style settings are not taken in consideration as expected, edit your renderer configuration file, and comment or delete the last lines beginning with `SupportedExternalSubtitlesFormats` and `SupportedInternalSubtitlesFormats`, then restart UMS.
 
 - **Load subtitles**  
 Choose whether UMS should check for external subtitles files with the same name as the media (*.srt, *.sub, *.ass, etc.).
