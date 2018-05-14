@@ -82,13 +82,13 @@ Be sure to remember the install location.
 
 ### Linux
 
-    sudo apt-get install openjdk-7-jdk
+    sudo apt-get install openjdk-8-jdk
 
 ### Mac OS X
 
-See https://developer.apple.com/downloads/index.action?name=for%20Xcode%20-
+Either download and install from Oracle at http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html, or install using brew cask (`brew tap caskroom/cask`):
 
-Look for the Java Developer Package.
+    brew cask install java8
 
 ## 2. Download and install Git
 
@@ -119,7 +119,7 @@ to do:
 
 ### Windows
 
-See http://maven.apache.org/download.html
+See https://maven.apache.org/download.html
 
 ### Linux
 
@@ -127,9 +127,9 @@ See http://maven.apache.org/download.html
 
 ### Mac OS X
 
-Nothing to do, automatically installed with Java for XCode in step 1.
+Either download and install from https://maven.apache.org/download.html, or install using brew:
 
-Be sure to remember the extract location.
+     brew install maven
 
 ## 4. Set environment variables
 
