@@ -8,9 +8,8 @@ UMS is a DLNA server. Now DLNA is a protocol that doesn't have any real notion o
    IP filtering is the most restrictive method that UMS provides. To use you supply a comma-separated list of IP-addresses that are allowed to connect. A render whose address does not match the entries in the list will simply get its traffic discarded (very early by UMS). It will not be able to access ANY folders (it will not even see a root folder). Use this method to block out the kids altogether. See description of ```ip_filter``` in [UMS.conf](https://github.com/UniversalMediaServer/UniversalMediaServer/blob/master/src/main/external-resources/UMS.conf) for more details.
 
    Example to allow only 2 addresses
-   ```ini
-ip_filter = 192.168.1.4, 192.168.1.32
-   ```
+   
+```ip_filter = 192.168.1.4, 192.168.1.32```
 
 * ### **Whitelist**
 
@@ -18,7 +17,8 @@ ip_filter = 192.168.1.4, 192.168.1.32
 To your *UMS.conf* (currently no GUI options) you add lines of format ```tag.option = value```
 where tag is either an IP address or a render name. The render name should be with spaces changed to **_** (underscore) instead.
    The option is one of 
-   ```ini
+
+```
 folders
 vfolders
 plugins
@@ -58,7 +58,8 @@ hide_video_settings = false
 Add a file called **UMS.deny** into the same directory as your *UMS.conf* file and inside that file add ```tag.[name|file|sys]=regex```  
 For each folder/file that should be added, UMS will apply the regular expression to the folder name or filename and if the regular expression matches the folder/file will NOT be added.  
 For example :  
-   ```ini
+
+```ini
 192.168.1.1.name=.*private.*
 ```
    will remove all folders/files which has the word *private* in it.
@@ -74,7 +75,8 @@ etc.
 
    Control the visibility of the virtual folders. These settings can be found in [UMS.conf](https://github.com/UniversalMediaServer/UniversalMediaServer/blob/master/src/main/external-resources/UMS.conf) file.  
 To hide some folders while browsing, just set their value to true or tick them in the _Navigation/Share Settings_ tab from the advanced GUI mode.
-   ```ini
+   
+```ini
 hide_recently_played_folder =true
 hide_new_media_folder =true
 hide_video_settings =true
@@ -95,7 +97,8 @@ The change(s) made from the GUI will be effective after a restart.
    Add a file called **UMS.code** to the same directory as your *UMS.conf* and to that file add ```regexp,code``` where _regexp_ is a regular expression just like in "UMS.deny" file and _code_ is the code that will grant access to the folder/media.
    There is no length regulation on the code.  
    For example:  
-   ```ini
+   
+```ini
 .*private.*,1234
 ```
    Will force you to enter a code if the folder/media contains the word "private" and the correct code is 1234.
